@@ -2,7 +2,7 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "Robotics and Physical AI Policy 2026-36 approved and released",
+   "text": "Robotics and Physical AI Policy 2026-36 approved by cabinet and released",
    "cites": [
     "Rf466bb64",
     "Re88f3385",
@@ -10,9 +10,11 @@
    ]
   },
   "ai_body": {
-   "status": "none",
-   "text": "",
-   "cites": []
+   "status": "announced",
+   "text": "Special joint AI task force agreed with Google for service delivery",
+   "cites": [
+    "R26ff8f4a"
+   ]
   },
   "funding": {
    "status": "none",
@@ -21,15 +23,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Amaravati Quantum and AI Innovation Centre launched with IBM",
+   "text": "Amaravati Quantum and AI Innovation Centre launched by state with IBM",
    "cites": [
     "R4b4deba7",
     "R550e2fcf"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "53056af68819",
-  "generated_at": "2026-11-27T08:37+00:00"
+  "input_hash": "1a7a503f3f36",
+  "generated_at": "2026-11-29T07:30+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
