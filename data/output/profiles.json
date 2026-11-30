@@ -63,7 +63,7 @@
  "Assam": {
   "ai_policy": {
    "status": "done",
-   "text": "Assam foundational AI roadmap unveiled for inclusive growth and governance in 2026",
+   "text": "Assam foundational AI roadmap unveiled for inclusive growth and governance (2026)",
    "cites": [
     "R4203359c"
    ]
@@ -80,57 +80,55 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "First government-owned eight-node GPU cluster commissioned at state data centre (2026)",
+   "text": "First government-owned L40S GPU cluster commissioned at Assam state data centre (2026)",
    "cites": [
     "R936eb0aa"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "94a510364dc8",
-  "generated_at": "2026-11-25T08:55+00:00"
+  "input_hash": "709e41db9bbd",
+  "generated_at": "2026-11-30T08:24+00:00"
  },
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved by state government",
+   "text": "Bihar AI Policy 2026 approved by state",
    "cites": [
     "R493cca37"
    ]
   },
   "ai_body": {
-   "status": "announced",
-   "text": "Special AI cell for land-revenue work planned in every district",
-   "cites": [
-    "Ra3ee576b"
-   ]
+   "status": "none",
+   "text": "",
+   "cites": []
   },
   "funding": {
    "status": "done",
    "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
    "cites": [
     "R6fdc0aaa",
-    "R68b64920",
-    "Rc9ad64e3"
+    "R68b64920"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Center of Excellence approved by Bihar cabinet",
+   "text": "State AI Centre of Excellence approved; IIT Patna AI Centre inaugurated",
    "cites": [
-    "R791202b9",
-    "R7b37b9dd"
+    "R7b37b9dd",
+    "R84fb3127"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "d34c673c7ab7",
-  "generated_at": "2026-11-28T07:51+00:00"
+  "input_hash": "2d34f52f2b4a",
+  "generated_at": "2026-11-30T08:25+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved in 2026 with Rs 500 crore outlay",
+   "text": "Chhattisgarh AI Mission approved with Rs 500 crore over five years",
    "cites": [
     "R7cc53f61",
+    "R63bfb6f9",
     "R6ae1aafc"
    ]
   },
@@ -141,25 +139,23 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore approved in 2026 for five-year Chhattisgarh AI Mission",
+   "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years",
    "cites": [
     "R7cc53f61",
-    "R63bfb6f9",
-    "R6ae1aafc"
+    "R63bfb6f9"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Nava Raipur AI Data Center Park unveiled, foundation stone laid in 2025",
+   "text": "Rs 1,000 crore AI Data Center Park foundation laid in Nava Raipur",
    "cites": [
     "Rcc6c8e84",
-    "Recb4eed4",
-    "R63bfb6f9"
+    "Recb4eed4"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "97328b2ec5c5",
-  "generated_at": "2026-11-28T07:56+00:00"
+  "input_hash": "b129f386cce1",
+  "generated_at": "2026-11-30T08:26+00:00"
  },
  "Goa": {
   "ai_policy": {
@@ -275,21 +271,21 @@
   },
   "funding": {
    "status": "announced",
-   "text": "Rs 5 crore announced by CM for BTech AI course at HPU (2026)",
+   "text": "Rs 5 crore announced for BTech AI course at HPU (2026)",
    "cites": [
     "R2a909d0d"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated by Chief Minister (2023)",
+   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated (2023)",
    "cites": [
     "R39cd627c"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "9b88488ce57e",
-  "generated_at": "2026-11-27T08:40+00:00"
+  "input_hash": "21862b9db081",
+  "generated_at": "2026-11-30T08:26+00:00"
  },
  "Jharkhand": {
   "ai_policy": {
@@ -362,47 +358,48 @@
  "Kerala": {
   "ai_policy": {
    "status": "done",
-   "text": "Malayalam AI Mission launched in 2026 alongside broader state AI policy plans",
+   "text": "Malayalam AI Mission launched in 2026",
    "cites": [
-    "Re3333cd0",
-    "R219d98d4"
+    "Re3333cd0"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Dedicated AI department created and IT department renamed IT, AI and Future Tech",
+   "text": "Dedicated AI department created; IT department renamed for AI and Future Tech (2026)",
    "cites": [
     "R435f8de7",
-    "R0182578b",
-    "Ref58a154"
+    "Ref58a154",
+    "R0182578b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Funds allocated for Kochi AI city in 2026-27 Kerala budget",
+   "text": "2026-27 state budget allocates funds for Kochi AI city",
    "cites": [
     "R168c19e6"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Kerala AI Centre of Excellence launched in Thiruvananthapuram; two CoEs established (2026)",
+   "text": "AI Centre of Excellence launched in Thiruvananthapuram; two CoEs approved in 2026",
    "cites": [
     "Rd47ca5ca",
-    "R82061b81"
+    "R82061b81",
+    "Rd9a8fa28"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "3f734872c017",
-  "generated_at": "2026-11-27T08:40+00:00"
+  "input_hash": "c4c08cf4d686",
+  "generated_at": "2026-11-30T08:33+00:00"
  },
  "Madhya Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "State AI Mission launched in February 2026 with NVIDIA-Google partnership",
+   "text": "Madhya Pradesh State AI Mission launched in 2026",
    "cites": [
     "R1f2ae7f3",
-    "Rd4a8d7a0"
+    "Rd4a8d7a0",
+    "R36eaafc7"
    ]
   },
   "ai_body": {
@@ -417,20 +414,21 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 500 crore AI data centre foundation stone laid in Pithampur (2024)",
+   "text": "AI labs started and approved in Madhya Pradesh government schools",
    "cites": [
-    "R130dfa49",
-    "R09a6e8a4"
+    "R083c59bf",
+    "R09931c73",
+    "R38e59b75"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8a1c1f3479c9",
-  "generated_at": "2026-11-27T08:44+00:00"
+  "input_hash": "29bb144a3ec5",
+  "generated_at": "2026-11-30T08:34+00:00"
  },
  "Maharashtra": {
   "ai_policy": {
    "status": "done",
-   "text": "Maharashtra AI Policy 2026 approved by Cabinet",
+   "text": "Maharashtra AI Policy 2026 approved by cabinet",
    "cites": [
     "R562864e1",
     "Rdbb33aa8"
@@ -438,7 +436,7 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Independent Department of Electronics, IT and AI cleared by Cabinet",
+   "text": "Cabinet cleared independent Department of Electronics, IT and AI",
    "cites": [
     "Rd7d40f74",
     "Rbff13ca0"
@@ -446,23 +444,22 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore outlay approved for MahaAgri-AI Policy 2025-2029",
+   "text": "Rs 500 crore startup fund cleared under AI Policy 2026",
    "cites": [
-    "Rda0dbcb5",
-    "R5c8784f8"
+    "Rdbb33aa8"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Three AI Centres of Excellence in Nagpur, Mumbai and Pune via Microsoft MoU",
+   "text": "Three AI Centres of Excellence with Microsoft in Nagpur, Mumbai and Pune",
    "cites": [
     "R260b8903",
     "R47ae66d7"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8fcaa39b8ef7",
-  "generated_at": "2026-11-27T08:46+00:00"
+  "input_hash": "989f623c3910",
+  "generated_at": "2026-11-30T08:34+00:00"
  },
  "Manipur": {
   "ai_policy": {
@@ -514,8 +511,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "cefc02d1d3c0",
-  "generated_at": "2026-11-15T06:30+00:00"
+  "input_hash": "0113d5046a7d",
+  "generated_at": "2026-11-30T08:35+00:00"
  },
  "Mizoram": {
   "ai_policy": {
