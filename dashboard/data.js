@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-11-30T08:42:02+00:00",
+  "generated_at": "2026-12-01T16:16:53+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-11-30",
+  "period_end": "2026-12-01",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1957,6 +1957,563 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R95e18568",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "AP Govt, Google Announce New Initiatives Involving AI Hardware Assembly",
+   "summary": "Google will set up a specialised light manufacturing facility in Visakhapatnam for rack-scale AI system integration, which entails assembling complete AI computing systems, rack by rack, close to...",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-google-announce-new-initiatives-involving-ai-hardware-assembly-2009741",
+   "image": "https://www.deccanchronicle.com/h-upload/2025/07/05/1935167-ap-govt.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 9,
+   "also_reported_by": [
+    "TradingView",
+    "NewsBytes",
+    "ET Datacenters",
+    "India Today",
+    "The Times of India",
+    "Urban Acres",
+    "The South First",
+    "PSU Watch"
+   ]
+  },
+  {
+   "id": "R915fd555",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "IndiaAI Mission Organised AIKosh University Engagement Programme at National Institute of Technology, Andhra Pradesh to Strengthen India's AI Talent Ecosystem",
+   "summary": "The IndiaAI Mission, under the Ministry of Electronics & Information Technology (MeitY), Government…",
+   "source": "www.pib.gov.in",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319821",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Reec239d6",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Google AI Hub: Chandrababu-Lokesh Push Gives AP a Global Tech Edge",
+   "summary": "Google plans to expand its Andhra Pradesh partnership across AI hardware, logistics, renewable energy, education and healthcare.",
+   "source": "M9.news",
+   "url": "https://www.m9.news/politics/google-andhra-pradesh-ai-hub-nara-lokesh-expansion-plans/",
+   "image": "https://www.m9.news/wp-content/uploads/2026/12/google-ai-hub-andhra-pradesh-expansion-plans.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "partnership"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R68acb3b7",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana CM Saini Meets UK Mayors, Discusses AI & Film Ties",
+   "summary": "Haryana CM Nayab Singh Saini met UK Mayors Parveen Rani & Tushar Kumar to explore collaborations in AI, film, and creative industries, strengthening Haryana-UK ties.",
+   "source": "Rediff Money",
+   "url": "https://money.rediff.com/news/market/haryana-cm-saini-meets-uk-mayors-discusses-ai-film-ties/59114720261201",
+   "image": "https://im.rediff.com/news/2024/oct/16nayab-singh-saini1.jpg?fr=money",
+   "category": "partnership",
+   "tags": [
+    "partnership"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R0253b322",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UPSIFS Workshop 2026: Securing Uttar Pradesh’s digital future amid AI disruption and quantum risks",
+   "summary": "UPSIFS Workshop 2026 explores AI misuse, emerging cyber threats, quantum technology, secure digital infrastructure and workforce readiness for a cyber-resilient Uttar Pradesh.",
+   "source": "SCC Online",
+   "url": "https://www.scconline.com/blog/post/2026/12/01/upsifs-workshop-2026-securing-uttar-pradeshs-digital-future/",
+   "image": "https://blog-images.scconline.com/blobblogscconl28830c17bf/blog/wp-content/uploads/2026/12/UPSIFS-Workshop-2026.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "skilling"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rc6c0f8a7",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Himachal Pradesh",
+   "title": "Himachal Pradesh CM directs medical colleges to conduct robotic surgeries 7 days a week",
+   "summary": "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu on Saturday announced that robotic surgeries will now be conducted seven days a week across the state.",
+   "source": "Medical Dialogues",
+   "url": "https://medicaldialogues.in/n-184218",
+   "image": "https://medicaldialogues.in/h-upload/2024/07/19/244590-sukhwinder-singh-sukhu.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R8b769041",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Odisha SSB Launches AI-Based Control Room For Real-Time Examination Surveillance",
+   "summary": "The State Selection Board (SSB), Odisha, has introduced an AI-enabled Command Control Room at its Bhubaneswar office to facilitate real-time…",
+   "source": "Ommcom News",
+   "url": "https://ommcomnews.com/odisha-news/odisha-ssb-launches-ai-based-control-room-for-real-time-examination-surveillance/",
+   "image": "https://ommcomnews.com/wp-content/uploads/2026/12/New-Project-13.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "prameyanews.com"
+   ]
+  },
+  {
+   "id": "R26ab7ba6",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Odisha to deploy AI tools to detect GST evasion, plug tax leakages",
+   "summary": "A Memorandum of Understanding (MoU) for the purpose was signed in the presence of Sanjeeb Kumar Mishra, Principal Secretary, Finance Department.",
+   "source": "The Statesman",
+   "url": "https://www.thestatesman.com/bhubaneswar/odisha-to-deploy-ai-tools-to-detect-gst-evasion-plug-tax-leakages-1503669434.html",
+   "image": "https://www.thestatesman.com/wp-content/uploads/2026/02/Untitled-design-25.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R67b4b468",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "Telangana Prioritises Blue-Collar Jobs As AI Reshapes Employment",
+   "summary": "As artificial intelligence (AI) reshapes the employment landscape and raises concerns over the future of white-collar jobs, the Telangana government is stepping up its focus on blue-collar employment, vocational training and overseas job opportunities.Telangana Labour and…",
+   "source": "BW People",
+   "url": "https://www.bwpeople.in/article/telangana-prioritises-blue-collar-jobs-as-ai-reshapes-employment-635982",
+   "image": "https://static.businessworld.in/Labour-reu_lrg.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rae0ed595",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "AI removing first rung of tech career, UP has industries to build new one",
+   "summary": "AI is shrinking entry-level tech roles as automation grows.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/lucknow/ai-removing-first-rung-of-tech-career-up-has-industries-to-build-new-one/amp_articleshow/136335881.cms",
+   "image": "https://static.toiimg.com/thumb/msid-136335880,width-1280,height-720,imgsize-188924,resizemode-75,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rce4480d3",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "6.97 lakh candidates to take assistant teacher exam in UP, monitored by AI-integrated command control room",
+   "summary": "उत्तर प्रदेश में 12,405 सहायक अध्यापक पदों के लिए 3 दिसंबर को 48 जिलों में लिखित परीक्षा होगी। इसमें 6.97 लाख अभ्यर्थी शामिल होंगे।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-up-assistant-teacher-exam-697-lakh-candidates-on-dec-3-40453967.html",
+   "image": "https://www.jagranimages.com/images/2026/12/01/template/image/assistant-teacher-recruitment-exam-2027-1796093967021_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "यूपी में 6.97 लाख अभ्यर्थी देंगे सहायक अध्यापक भर्ती परीक्षा, AI इंटीग्रेटेड कमांड कंट्रोल रूम से होगी निगरानी"
+  },
+  {
+   "id": "R2849dd4a",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Shivhar Engineering College teachers and staff get AI training: Google conducts online program with Geobuckets",
+   "summary": "Google AI educator training program held at Sheohar Engineering College Bihar.",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/amp/local/bihar/shivahar/puranhiya/news/google-ai-training-sheohar-engineering-college-bihar-geobucket-139853288.html",
+   "image": "https://images.bhaskarassets.com/web2images/521/2026/12/01/35298993-fc2a-4936-9635-83274862a1ae_1796114761454.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "partnership"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "शिवहर इंजीनियरिंग कॉलेज के शिक्षक-कर्मियों को AI प्रशिक्षण: गूगल ने जियोबकेट सॉल्यूशन के साथ ऑनलाइन कार्यक्..."
+  },
+  {
+   "id": "Rf304e62b",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "New education initiative in Khagaria, preparation to teach 10 thousand children using AI",
+   "summary": "खगड़िया में शिक्षा, स्वास्थ्य, रोजगार, पर्यटन में हो रहा विकास.",
+   "source": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/state/bihar/khagaria/khagaria-innovative-education-health-initiative/amp",
+   "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/11/30/1796047641539/sizes/30kha_40_30112026_73-c27cad-hero.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "खगड़िया में शिक्षा की नयी पहल, 10 हजार बच्चों को AI से पढ़ाने की तैयारी"
+  },
+  {
+   "id": "Rba56bd7f",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI education mandatory in all engineering and polytechnics, classes from BTech 1st semester, 2 papers in 3rd",
+   "summary": "बिहार के सरकारी इंजीनियरिंग कॉलेजों और पॉलिटेक्निक संस्थानों में एआई की पढ़ाई अनिवार्य होगी। बीटेक के पहले सेमेस्टर में सभी ब्रांच के विद्यार्थियों के लिए एआई अनिवार्य विषय के रूप में शामिल किया गया है।, Career Hindi News - Hindustan…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/career/ai-studies-mandatory-in-all-bihar-engineering-and-polytechnic-colleges-btech-class-from-first-semester-201796085608183.amp.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/smart/2026/12/01/1600x900/logo/college_exam_1796085809844_7XON_1796085813562_xdHM_f53b5f43-453d-4dd2-99ca-73b261e03f52_TQtL.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "regulation_ethics"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "सभी इंजीनियरिंग और पॉलिटेक्निक में AI की पढ़ाई अनिवार्य, बीटेक फर्स्ट सेमेस्टर से ही क्लास, थर्ड में 2 पेपर"
+  },
+  {
+   "id": "Ra3fca76f",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Road and bridge construction monitoring now via AI in MP, CM launches 3 new systems",
+   "summary": "एमपी में सड़क-पुल परियोजनाओं की निगरानी के लिए AI आधारित सिस्टम शुरू हुए। टाइमलाइन मॉड्यूल लॉन्च, 1,483 इंजीनियरों को प्रशिक्षण दिया गया।…",
+   "source": "Dainik Jagran MP CG",
+   "url": "https://www.dainikjagranmpcg.com/state/madhya-pradesh/bhopal/monitoring-of-road-bridge-construction-in-mp-now-done-through-ai/article-75396",
+   "image": "https://www.dainikjagranmpcg.com/media-webp/c600x315/2026-12/mohan-yadav.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "underway",
+   "n_sources": 3,
+   "also_reported_by": [
+    "People's Update",
+    "स्टार समाचार"
+   ],
+   "lang": "hi",
+   "title_original": "एमपी में सड़क-पुल निर्माण की निगरानी अब AI से, सीएम ने लॉन्च किए 3 नए सिस्टम"
+  },
+  {
+   "id": "Rf54f85d9",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "MP PWD to go high-tech, use AI in construction works; online guest house booking soon",
+   "summary": "मध्य प्रदेश के PWD में निर्माण कार्यों की गुणवत्ता सुधारने के लिए AI का इस्तेमाल बढ़ाया जाएगा। विभाग के 1483 इंजीनियर प्रशिक्षण ले चुके हैं। जल्द आम लोग भी PWD गेस्ट हाउस की ऑनलाइन बुकिंग कर सकेंगे।…",
+   "source": "rajexpress.com",
+   "url": "https://rajexpress.com/madhya-pradesh-news/mp-pwd-ai-technology-1483-engineers-training-online-guest-house-booking",
+   "image": "https://rajexpress.com/cdn-cgi/image/width=1200,quality=80,format=auto,height=630,fit=cover,gravity=auto,onerror=redirect/https://storage.googleapis.com/raj-express-raw-media/raj-express-production/images/8861ca82-b5db-4441-b07d-2069104d6bf9.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "MP PWD होगा हाईटेक, निर्माण कार्यों में AI का इस्तेमाल; गेस्ट हाउस की ऑनलाइन बुकिंग जल्द"
+  },
+  {
+   "id": "R8d520a67",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Now criminals won't escape AI's gaze! Web of cameras to be installed in 14 districts of MP",
+   "summary": "रॉयल बुलेटिन: हिंदी में ताज़ा ब्रेकिंग न्यूज़ और समाचार। उत्तर प्रदेश, मुजफ्फरनगर व शामली की स्थानीय खबरें, साथ ही राष्ट्रीय-अंतर्राष्ट्रीय, मनोरंजन, खेल, बिजनेस, कृषि, राशिफल और लाइफस्टाइल की विश्वसनीय अपडेट।…",
+   "source": "Royal Bulletin",
+   "url": "https://royalbulletin.in/desh-pradesh/madhya-pradesh/now-criminals-will-not-escape-from-the-eyes-of-ai/article-263086",
+   "image": "https://royalbulletin.in/media-webp/c600x315/2026-12/screenshot_20261201_183534.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "अब AI की नजर से नहीं बचेंगे अपराधी! MP के 14 जिलों में लगेगा कैमरों का जाल, हर हरकत पर रहेगी नजर"
+  },
+  {
+   "id": "Rf70503c3",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "38 thousand cameras to be installed in 14 districts including Bhopal-Indore, 25 AI features to connect",
+   "summary": "14 जिलों में 21 हजार नए कैमरे लगाए जाएंगे, जबकि स्मार्ट सिटी और अन्य शासकीय योजनाओं के अंतर्गत लगे 17 हजार कैमरों को भी इससे जोड़ा जाएगा। इस तरह कुल 38 हजार कैमरे हो जाएंगे।…",
+   "source": "Nai Dunia",
+   "url": "https://www.naidunia.com/madhya-pradesh/bhopal-38000-cameras-equipped-with-25-ai-features-will-be-installed-across-14-districts-including-bhopal-and-indore-8480493",
+   "image": "https://img.naidunia.com/naidunia/ndnimg/01122026/01_12_2026-mp_safe_city_project_1dec.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "भोपाल-इंदौर समेत 14 जिलों में लगेंगे 38 हजार कैमरे, जुड़ेंगे 25 AI फीचर, अपराध और हादसों पर लगेगी लगाम"
+  },
+  {
+   "id": "Rc738588f",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "New technology opportunity for students! AI innovation hubs to be set up in 13 institutions across the state",
+   "summary": "AI, क्लाउड कॉम्प्युटिंगचे मिळणार धडे, ५ हजार विद्यार्थ्यांसाठी सरकारचा उडान उपक्रम ; डेल…",
+   "source": "Prahaar.in",
+   "url": "https://www.prahaar.in/2026/12/01/a-new-technology-opportunity-for-students/",
+   "image": "https://www.prahaar.in/rppl/wp-content/uploads/2026/12/uDaan-Chandrakant-Patil-768x432.png",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "विद्यार्थ्यांसाठी टेक्नॉलॉजीची नवी संधी ! राज्यातील 13 संस्थांमध्ये उभारणार AI इनोव्हेशन हब"
+  },
+  {
+   "id": "R9e4fc437",
+   "date": "2026-12-01",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Crowd of crores, but zero accidents; administration's 3-phase 'AI' master plan for Nashik Kumbh Mela",
+   "summary": "कुंभमेळ्यासारख्या प्रचंड जनसमुदायाचे नियोजन अधिक शास्त्रोक्त पद्धतीने करण्यासाठी हे संशोधन तीन मुख्य आणि एकमेकांशी जोडलेल्या टप्प्यांत राबवले जाणार आहे…",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/mr/state/nashik-kumbh-mela-2027-ai-based-crowd-management-and-mit-living-lab-plan-for-zero-accidents-mhs26120100566",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/01-12-2026/1200-675-28235404-thumbnail-16x9-kumbh.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "कोट्यवधींची गर्दी, पण शून्य अपघात; नाशिक कुंभमेळ्यासाठी प्रशासनाचा 3 टप्प्यांत 'AI' मास्टरप्लॅन"
+  },
+  {
+   "id": "R532d1dda",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "Gujarat Launches Massive Drive To Equip 5 Lakh Youth With AI Skills",
+   "summary": "The Gujarat government has launched a major AI skilling initiative aimed at training 5 lakh youth and 4.5 lakh government employees within a year, utilizing three-tier committees to ensure effective implementation and workforce preparedness.",
+   "source": "Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/india/gujarat-launches-massive-drive-to-equip-5-lakh-youth-with-ai-skills-articleshow-7gvkk9o",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-external,imgname-image-e3f84f15-6ff4-47fd-802e-39f11f45b89c.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 13,
+   "also_reported_by": [
+    "The Blunt Times",
+    "ET Government",
+    "www.thesamaja.com",
+    "The News Mill",
+    "Indian Masterminds",
+    "Dainik Jagran MP CG",
+    "ETHRWorld.com",
+    "Inshorts",
+    "Ahmedabad Mirror",
+    "The Times of India",
+    "Social News XYZ",
+    "Bilkul Online"
+   ]
+  },
+  {
+   "id": "R0b3f561a",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UPSIFS Workshop 2026: Fireside chat explores how AI, cybersecurity and digital governance can drive MSME growth in Uttar Pradesh",
+   "summary": "Fireside chat on AI adoption, cybersecurity and digital governance to strengthen MSME growth in Uttar Pradesh.",
+   "source": "SCC Online",
+   "url": "https://www.scconline.com/blog/post/2026/11/30/upsifs-workshop-2026-fireside-chat-ai-cybersecurity-digital-governance-msme-growth/",
+   "image": "https://blog-images.scconline.com/blobblogscconl28830c17bf/blog/wp-content/uploads/2026/11/UPSIFS-Workshop-2026-Fireside-Chat.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Industry & startups",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R9d0066bd",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "Jharkhand CM bats for AI, digital laboratories to deal with cybercrime cases",
+   "summary": "Jharkhand Chief Minister Hemant Soren emphasized the critical role of cutting-edge technology in combating the surge of cybercrime.",
+   "source": "ET Government",
+   "url": "https://government.economictimes.indiatimes.com/news/technology/jharkhand-cm-bats-for-ai-digital-laboratories-to-deal-with-cybercrime-cases/136301365",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136301365,imgsize-4375617,width-1200,height=627,overlay-etgovernment,resizemode-75/news/technology/jharkhand-cm-bats-for-ai-digital-laboratories-to-deal-with-cybercrime-cases.jpg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Ra2195a84",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "पुलिस ड्यूटी मीट में पहुंचे हेमंत सोरेन, AI और साइबर अपराध पर दिया बड़ा संदेश | Jharkhand Police",
+   "summary": "रांची के डोरंडा स्थित जैप-1 परिसर में आयोजित 21वीं झारखंड राज्य पुलिस ड्यूटी मीट-2026 के समापन समारोह में मुख्यमंत्री हेमंत सोरेन शामिल हुए। इस दौरान...",
+   "source": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/video/ai-or-jharkhand-police-34ww7GYTUTM",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 5,
+   "also_reported_by": [
+    "Jagran",
+    "Head Topics",
+    "Hindustan",
+    "NYOOOZ"
+   ]
+  },
+  {
+   "id": "R7d71ae74",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "BMC To Inaugurate Mumbai’s First AI And Robotics Laboratory At Juhu-Gandhigram Municipal School On December 2",
+   "summary": "BMC To Inaugurate Mumbai’s First AI And Robotics Laboratory At Juhu-Gandhigram Municipal School On December 2 - The newly constructed school will feature several technology-focused facilities, including a dedicated Artificial Intelligence and Robotics Laboratory, a fully…",
+   "source": "Lokmat Times",
+   "url": "https://www.lokmattimes.com/mumbai/bmc-to-inaugurate-mumbais-first-ai-and-robotics-laboratory-at-juhu-gandhigram-municipal-school-on-december-2-a525/",
+   "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/images/1200x900/ai-robotics-lab-bmc_2026111194133.jpg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R23681966",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Tripura",
+   "title": "Tripura builds momentum towards a research-led, AI-enabled technology economy",
+   "summary": "Mumbai / Agartala, 30 November 2026: Tripura is advancing an integrated technology agenda focused on strengthening indigenous research, fostering innovation-led entrepreneurship and expanding digital infrastructure.",
+   "source": "Newspatrolling.com",
+   "url": "https://newspatrolling.com/tripura-builds-momentum-towards-a-research-led-ai-enabled-technology-economy/",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "Rf0f229a2",
    "date": "2026-11-30",
    "date_precision": "day",
@@ -2086,6 +2643,139 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "mr",
    "title_original": "अभियांत्रिकीच्या पदविका अभ्यासक्रमात आता चॅट जीपीटीचे धडे; एआय चॅटबॉट, गिटहबचा समावेश; ३२ विषयांच्या अभ्यासक्रमात बदल"
+  },
+  {
+   "id": "R09a7f00b",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Immediately fact-check rumors spreading on social media using AI tools - CM Yogi",
+   "summary": "लखनऊ: भारतीय जनता पार्टी की प्रदेश मीडिया कार्यशाला सोमवार को राजधानी लखनऊ में सम्पन्न हुई। कार्यशाला में मुख्यमंत्री योगी आदित्यनाथ ने कहा कि पहले वर्ष…",
+   "source": "Panchjanya",
+   "url": "https://panchjanya.com/2026/11/30/500810/bharat/uttar-pradesh/instantly-fact-check-rumours-spreading-on-social-media-using-ai-tools-cm-yogi/",
+   "image": "https://panchjanya.com/wp-content/uploads/2026/11/CM-Yogi-3.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "सोशल मीडिया पर फैलती अफवाहों का एआई टूल्स से तुरंत करें फैक्ट चेक- CM योगी"
+  },
+  {
+   "id": "Rea9b807f",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UPExam News: Exam in all 75 districts of UP on December 6, 8.79 lakh candidates; monitoring through AI and CCTV",
+   "summary": "मुख्य सचिव एस.पी.",
+   "source": "INA NEWS",
+   "url": "https://inanews.org/up-exam-6-december-2026-879-lakh-candidates-cctv-ai-monitoring",
+   "image": "https://inanews.org/uploads/images/202611/image_1280x720_6b0db1030f82d.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "UPExam News: 6 दिसंबर को यूपी के सभी 75 जिलों में होगी परीक्षा, 8.79 लाख अभ्यर्थी होंगे शामिल; AI और CCTV से होगी निगरानी"
+  },
+  {
+   "id": "R02ca8688",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Patna Municipal Corporation's big decisions: Waste collection to be monitored via AI, 'School on Wheels' for deprived children",
+   "summary": "पटना नगर निगम अब आर्टिफिशियल इंटेलिजेंस और डेटा आधारित निगरानी से कचरा प्रबंधन को बेहतर बनाएगा, जिसमें 75 वार्डों में कचरा संग्रहण और निस्तारण पर नजर रखी जाएगी।\nइसके साथ ही, वंचित बच्चों के लिए 'स्कूल ऑन व्हील्स' परियोजना भी शुरू की जाएगी और गीले-सूखे कचरे के पृथक्करण पर जोर…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/bihar/patna-city-patna-municipal-corp-to-use-ai-for-waste-management-school-on-wheels-40453759.html",
+   "image": "https://www.jagranimages.com/images/2026/11/30/template/image/PMC-Meeting-1796059292625_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "Samacharnama",
+    "Dainik Bhaskar",
+    "Lalluram"
+   ],
+   "lang": "hi",
+   "title_original": "पटना नगर निगम के बड़े फैसले: AI से रखी जाएगी कचरा उठाव पर नजर, वंचित बच्चों के लिए चलेगा 'स्कूल ऑन व्हील्स'"
+  },
+  {
+   "id": "R99893b5a",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Bihar's first AI university to be built on 10 acres, classes may start from December; preparation for appointment on 34 posts",
+   "summary": "भागलपुर में श्यामा प्रसाद मुखर्जी AI एवं कंप्यूटर साइंस विश्वविद्यालय की स्थापना की तैयारी तेज हो गई है, जिसका संचालन दिसंबर से शुरू हो सकता है।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/bihar/bhagalpur-bihar-first-ai-university-in-bhagalpur-to-start-by-dec-40453787.html",
+   "image": "https://www.jagranimages.com/images/2026/11/30/article/image/Bhagalpur-Engeenirig-collage-1796060844151_v.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "10 एकड़ में बनेगी बिहार की पहली AI यूनिवर्सिटी, दिसंबर से शुरू हो सकती है पढ़ाई; 34 पदों पर नियुक्ति की तैयारी"
+  },
+  {
+   "id": "Ra71169b2",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Rajasthan Police hackathon focuses on AI solutions for cybercrime",
+   "summary": "Rajasthan Police hackathon focuses on AI solutions for cybercrime",
+   "source": "News18 Hindi",
+   "url": "https://hindi.news18.com/news/rajasthan/jaipur-rajasthan-police-cyber-security-hackathon-2026-35-teams-ai-cyber-crime-solutions-11023543.html",
+   "image": "",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "skilling"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Hackathon 2026: साइबर ठगों की अब खैर नहीं, एआई से एटीएम फुटेज तक, राजस्थान पुलिस के हैकाथॉन में मिले 5 बड़े..."
+  },
+  {
+   "id": "R99ab0555",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Mumbai: AI-based ward to be set up; emphasis on digital health system",
+   "summary": "मुंबई : निरोगी मुंबई आणि भविष्यकालीन सज्जतेसाठी बृहन्मुंबई महानगरपालिकेने नागरी आरोग्य धोरणाचा मसुदा निर्मितीचा महत्त्वाचा टप्पा गाठला आहे.",
+   "source": "NavShakti",
+   "url": "https://marathi.freepressjournal.in/amp/story/mumbai/mumbai-bmc-to-establish-ai-based-healthcare-cell-new-civic-health-policy-focuses-on-digital-health-services-and-vision-2047",
+   "image": "https://media.assettype.com/freepressjournal-marathi%2F2026-11-30%2Fnf0ghvgw%2Fmumbai-bmc-to-establish-ai-based-healthcare-cell-new-civic-health-policy-focuses-on-digital-health-services-and-vision-2047?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Mumbai : एआय आधारित कक्ष स्थापन होणार; डिजिटल आरोग्य व्यवस्थेवर भर"
   },
   {
    "id": "R8fd092d1",
@@ -2226,8 +2916,9 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
+    "Royal Bulletin",
     "Nai Dunia"
    ],
    "lang": "hi",
@@ -2672,14 +3363,14 @@ window.TRACKER_DATA = {
    "title_original": "AI के बब्बर शेर ने धार में मचाया हड़कंप, रातभर दहशत में रहे ग्रामीण, वन विभाग में भी मचा हड़कंप"
   },
   {
-   "id": "Rd2ef100b",
+   "id": "R4f89b295",
    "date": "2026-11-28",
    "date_precision": "day",
    "state": "Madhya Pradesh",
-   "title": "Decline in maternal and infant mortality rate through AI-based monitoring in Shahdol, MP: Deputy CM Shukla",
-   "summary": "AI-based monitoring helps reduce maternal, infant deaths in MP's Shahdol: Dy CM Shukla: .",
+   "title": "AI-based monitoring helped reduce maternal and infant mortality in Shahdol, MP: Deputy CM Shukla",
+   "summary": "AI-based monitoring helps reduce maternal and infant deaths in Madhya Pradesh&#039;s Shahdol: Dy CM Shukla: .",
    "source": "Lokmat News Hindi",
-   "url": "https://www.lokmatnews.in/health/ai-based-monitoring-helps-reduce-maternal-infant-deaths-in-mps-shahdol-dy-cm-shukla-a001-w02/",
+   "url": "https://www.lokmatnews.in/india/ai-based-monitoring-helps-reduce-maternal-and-infant-deaths-in-madhya-pradeshs-shahdol-dy-cm-shukla-a001-w02/amp/",
    "image": "https://d3pc1xvrcw35tl.cloudfront.net/sm/feedImages/686x514/202611284028283_202611.jpg",
    "category": "deployment",
    "tags": [
@@ -2690,7 +3381,7 @@ window.TRACKER_DATA = {
    "n_sources": 1,
    "also_reported_by": [],
    "lang": "hi",
-   "title_original": "एमपी के शहडोल में एआई आधारित मॉनिटरिंग से मातृ और शिशु मृत्यु दर में आई कमी: डिप्टी सीएम शुक्ला"
+   "title_original": "एमपी के शहडोल में एआई-आधारित निगरानी से मातृ और शिशु मृत्यु दर घटाने में मिली मदद: डिप्टी सीएम शुक्ला"
   },
   {
    "id": "Re2add106",
@@ -3538,12 +4229,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "announced",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "The Hindu",
     "NYOOOZ",
     "NewsBytes",
-    "The420"
+    "The420",
+    "MediaNama"
    ]
   },
   {
@@ -23244,10 +23936,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "TRIPURA STAR NEWS",
-    "India Education Diary"
+    "India Education Diary",
+    "www.pib.gov.in"
    ]
   },
   {
@@ -26275,15 +26968,15 @@ window.TRACKER_DATA = {
    ]
   },
   {
-   "id": "Rd7d2be91",
+   "id": "R07499e55",
    "date": "2026-08-24",
    "date_precision": "day",
    "state": "Punjab",
-   "title": "Mohali set to become major IT, AI and Digital Innovation Hub: Punjab CM Mann",
-   "summary": "Mohali set to become major IT, AI and Digital Innovation Hub: Punjab CM Mann…",
-   "source": "Babushahi.com",
-   "url": "https://www.babushahi.com/view-news.php?id=225811",
-   "image": "https://www.babushahi.com/upload/image/CM-1-178757107009.jpg",
+   "title": "Mohali Set To Become Major AI, Digital Innovation Hub: Punjab CM Mann",
+   "summary": "Mohali Set To Become Major AI, Digital Innovation Hub: Punjab CM Mann",
+   "source": "The Weekend Leader",
+   "url": "https://www.theweekendleader.com/Headlines/81386/mohali-set-to-become-major-ai-digital-innovation-hub-punjab-cm-mann.html",
+   "image": "",
    "category": "strategy_policy",
    "tags": [
     "strategy_policy",
@@ -26291,8 +26984,9 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
+    "Babushahi.com",
     "The Statesman",
     "ThePrint"
    ]
@@ -27424,6 +28118,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R6f4647bb",
+   "date": "2026-08-19",
+   "date_precision": "day",
+   "state": "Sikkim",
+   "title": "Sikkim begins work on local-language AI with BHASHINI workshop",
+   "summary": "Sikkim begins work on local-language AI with BHASHINI workshop",
+   "source": "Sikkimexpress",
+   "url": "https://sikkimexpress.com/news-details/sikkim-begins-work-on-local-language-ai-with-bhashini-workshop",
+   "image": "",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R687405a3",
    "date": "2026-08-19",
    "date_precision": "day",
@@ -27524,6 +28238,27 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R2cc41320",
+   "date": "2026-08-18",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "Rs 100cr AI push: Gujarat inks 10-year pact, targets students, startups and MSMEs",
+   "summary": "Gujarat govt on Monday signed a memorandum of understanding (MoU) with automation and artificial intelligence company Automation Anywhere to strengthen the state’s AI ecosystem, with the company committing around Rs 100 crore over the next 10 years towards youth training,…",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/ahmedabad/rs-100cr-ai-push-gujarat-inks-10-year-pact-targets-students-startups-and-msmes/articleshow/133305241.cms",
+   "image": "https://static.toiimg.com/thumb/msid-133305234,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "funding_budget",
+    "skilling"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -27710,10 +28445,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 2,
-   "also_reported_by": [
-    "The Times of India"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R28ccc09b",
@@ -35507,26 +36240,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R4f009de3",
-   "date": "2026-07-09",
-   "date_precision": "day",
-   "state": "Jharkhand",
-   "title": "Hemant Soren Engages Google, AWS And Oracle To Build An AI-Powered Jharkhand",
-   "summary": "Jharkhand just held a meeting with the world's biggest tech companies and walked away with proposals to put AI in charge of everything from ambulances to mining.",
-   "source": "ABP Live English",
-   "url": "https://news.abplive.com/cities/hemant-soren-engages-google-aws-and-oracle-to-build-an-ai-powered-jharkhand-1855373",
-   "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2024/09/05/9f743b264c9fb464f2ed4de9d30cdc2b1725542380193926_original.jpg?impolicy=abp_cdn&imwidth=1200",
-   "category": "partnership",
-   "tags": [
-    "partnership",
-    "strategy_policy"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "R27011f3a",
    "date": "2026-07-09",
    "date_precision": "day",
@@ -36806,7 +37519,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 18,
+   "n_sources": 20,
    "also_reported_by": [
     "Hindustan Times",
     "News18 Hindi",
@@ -36816,6 +37529,8 @@ window.TRACKER_DATA = {
     "India TV News",
     "The Mooknayak English",
     "Telegraph India",
+    "The Jharkhand Story",
+    "ABP Live English",
     "The Avenue Mail",
     "News On AIR",
     "Hindustan",
@@ -37819,24 +38534,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R61e5504f",
+   "id": "R891f9351",
    "date": "2026-06-27",
    "date_precision": "day",
    "state": "Himachal Pradesh",
-   "title": "In a first, Himachal's Bilaspur to launch AI-enabled mobile drug detection system",
-   "summary": "The Bilaspur district in Himachal Pradesh administration has initiated the procurement of an advanced SoToxa Mobile Drug Testing System to strengthen the state's fight against chitta and other narcotic substances.",
-   "source": "Greater Kashmir",
-   "url": "https://www.greaterkashmir.com/national/in-a-first-himachals-bilaspur-to-launch-ai-enabled-mobile-drug-detection-system-12110647",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/greater-kashmir/media/media_files/2026/06/27/himachals-bilaspur-to-launch-ai-enabled-mobile-drug-detection-system-2026-06-27-08-47-56.png",
+   "title": "Bilaspur gets Himachal's first AI drug detection unit",
+   "summary": "In a first-of-its-kind initiative in Himachal Pradesh, the Bilaspur district administration has initiated the procurement of an advanced SoToxa Mobile Drug Testing System to strengthen the state's fight against chitta (adulterated heroin) and other narcotic substances.",
+   "source": "Awaz The Voice",
+   "url": "https://www.awazthevoice.in/india-news/bilaspur-gets-himachal-s-first-ai-drug-detection-unit-62387.html",
+   "image": "https://www.awazthevoice.in/upload/news/1782531243images_(4).webp",
    "category": "deployment",
    "tags": [
     "deployment"
    ],
-   "sector": "Policing & safety",
+   "sector": "Health",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "ThePrint Hindi"
+    "ThePrint Hindi",
+    "Greater Kashmir"
    ]
   },
   {
@@ -40344,25 +41060,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R877612e8",
-   "date": "2026-06-08",
-   "date_precision": "day",
-   "state": "Odisha",
-   "title": "Odisha launches AI skills initiative to build future-ready women workforce",
-   "summary": "As part of the initiative, the Higher Education Department has signed a Memorandum of Understanding (MoU) with Edunet Foundation to implement the AI Careers for Women (AICW) programme across higher education institutions in the state.",
-   "source": "ET Enterprise AI",
-   "url": "https://enterpriseai.economictimes.indiatimes.com/amp/news/industry/odisha-launches-ai-skills-initiative-to-build-future-ready-women-workforce/131582937",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-131582937,imgsize-65670,width-1200,height=627,overlay-etenterpriseai,resizemode-75/news/industry/odisha-launches-ai-skills-initiative-to-build-future-ready-women-workforce.jpg",
-   "category": "skilling",
-   "tags": [
-    "skilling"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "R0e3c8976",
    "date": "2026-06-08",
    "date_precision": "day",
@@ -40702,8 +41399,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "ET Enterprise AI"
+   ]
   },
   {
    "id": "R3d37f8b4",
@@ -46259,15 +46958,15 @@ window.TRACKER_DATA = {
    ]
   },
   {
-   "id": "Rb7d1d850",
+   "id": "Rd69f34ec",
    "date": "2026-04-29",
    "date_precision": "day",
    "state": "Nagaland",
-   "title": "WORKSHOP ON CAPACITY BUILDING PLAN DEVELOPMENT USING AI TOOLS HELD AT ATI KOHIMA",
-   "summary": "WORKSHOP ON CAPACITY BUILDING PLAN DEVELOPMENT USING AI TOOLS HELD AT ATI KOHIMA",
-   "source": "DIPR Nagaland",
-   "url": "https://ipr.nagaland.gov.in/WORKSHOP-ON-CAPACITY-BUILDING-PLAN-DEVELOPMENT-USING-AI-TOOLS-HELD-AT-ATI-KOHIMA",
-   "image": "",
+   "title": "Nagaland Commences AI-Driven Capacity Building Plans (CBPs) Workshop at ATI Kohima",
+   "summary": "In a significant stride toward modernizing governance and administrative efficiency, the Department of Personnel & Administrative Reforms (P&AR), in strategic collaboration with the Administrative Tra…",
+   "source": "www.pib.gov.in",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256690&reg=34&lang=1",
+   "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/WhatsAppImage2026-04-29at5.45.00PM(1)72B3.jpeg",
    "category": "skilling",
    "tags": [
     "skilling",
@@ -46275,8 +46974,9 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
+    "DIPR Nagaland",
     "Nagaland Post"
    ]
   },
@@ -49501,6 +50201,25 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rb61ddd6c",
+   "date": "2026-03-25",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Punjab Minister Highlights Role of AI and Innovation in Future Farming",
+   "summary": "Punjab Agriculture Minister Gurmeet Singh Khudian emphasised the importance of innovation, technology adoption, and artificial intelligence in shaping the future of farming at the Smart Agri Summit 2026.",
+   "source": "Rediff.com",
+   "url": "https://www.rediff.com/business/report/ai-tech-adoption-future-of-punjab-agriculture/20260325.htm",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Agriculture",
+   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -59382,9 +60101,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "Press Information Bureau",
+    "KNN India",
     "ET Government"
    ]
   },
@@ -79346,8 +80066,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "ETGovernment"
+   ]
   },
   {
    "id": "Rb7731a15",
@@ -85899,6 +86621,26 @@ window.TRACKER_DATA = {
    ]
   },
   {
+   "id": "Rc36760eb",
+   "date": "2023-11-23",
+   "date_precision": "day",
+   "state": "Himachal Pradesh",
+   "title": "Conve Genius Partners with Himachal Pradesh to Spearhead AI-Powered Education Reform",
+   "summary": "Shimla – In a groundbreaking collaboration aimed at revolutionizing education in Himachal Pradesh, Conve Genius, a leading EdTech social enterprise, has joined forces with the state government to…",
+   "source": "The News Himachal",
+   "url": "https://thenewshimachal.com/2023/11/conve-genius-partners-with-himachal-pradesh-to-spearhead-ai-powered-education-reform/",
+   "image": "https://thenewshimachal.com/wp-content/uploads/2023/11/Conve-Genius.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R150fd096",
    "date": "2023-11-14",
    "date_precision": "day",
@@ -87514,6 +88256,29 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "Rfe1d0c00",
+   "date": "2023-07-05",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Uttar Pradesh STF to soon have AI-based Criminal Data System",
+   "summary": "The U.P. STF has initiated the process of acquiring the Artificial Intelligence (AI)-based Criminal Data Creation and Retrieval System.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/other-states/uttar-pradesh-stf-to-soon-have-ai-based-criminal-data-system/article67048768.ece",
+   "image": "https://th-i.thgim.com/public/incoming/zso1d/article67048864.ece/alternates/LANDSCAPE_1200/PTI06_28_2023_000227A.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "Dainik Bhaskar",
+    "India TV Hindi",
+    "ETV Bharat"
+   ]
+  },
+  {
    "id": "Re91aa4c2",
    "date": "2023-07-05",
    "date_precision": "day",
@@ -87529,13 +88294,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 5,
-   "also_reported_by": [
-    "Dainik Bhaskar",
-    "India TV Hindi",
-    "The Hindu",
-    "ETV Bharat"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rc84b8aba",
