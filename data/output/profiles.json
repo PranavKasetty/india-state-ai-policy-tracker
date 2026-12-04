@@ -90,47 +90,45 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved for sovereign AI, data centres, and training",
+   "text": "Bihar AI Policy 2026 approved by state government",
    "cites": [
     "R493cca37"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Special AI cell planned in every district for land-revenue work (2026)",
+   "text": "Special AI cell announced in every district for land-revenue work",
    "cites": [
     "Ra3ee576b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission (2026)",
+   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
    "cites": [
     "R6fdc0aaa",
-    "R68b64920",
-    "Rc9ad64e3"
+    "R68b64920"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence approved by Bihar cabinet (2026)",
+   "text": "AI Centre of Excellence approved by Bihar cabinet in 2026",
    "cites": [
     "R791202b9",
     "R7b37b9dd"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "01215a258261",
-  "generated_at": "2026-12-02T21:42+00:00"
+  "input_hash": "e02ae436b56c",
+  "generated_at": "2026-12-04T01:13+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved with Rs 500 crore over five years",
+   "text": "Chhattisgarh AI Mission approved with Rs 500 crore in 2026",
    "cites": [
     "R7cc53f61",
-    "R63bfb6f9",
-    "R6ae1aafc"
+    "Rf9db4cfb"
    ]
   },
   "ai_body": {
@@ -148,15 +146,16 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 1,000 crore AI Data Center Park foundation laid in Nava Raipur",
+   "text": "Foundation stone laid for Rs 1,000 crore Nava Raipur AI Data Center Park",
    "cites": [
     "Rcc6c8e84",
-    "Recb4eed4"
+    "Recb4eed4",
+    "R63bfb6f9"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "b129f386cce1",
-  "generated_at": "2026-11-30T08:26+00:00"
+  "input_hash": "3cba7727dcfe",
+  "generated_at": "2026-12-04T01:14+00:00"
  },
  "Goa": {
   "ai_policy": {
@@ -195,14 +194,14 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV formed in 2026",
+   "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "AI infrastructure and security tech measures funded in 2026-27 budget",
+   "text": "2026-27 state budget allocates funds for AI infrastructure and security tech",
    "cites": [
     "Rf2c1bca3",
     "R95877a42"
@@ -210,15 +209,16 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence at GIFT City inaugurated in 2025",
+   "text": "AI Centre of Excellence inaugurated at GIFT City in 2025",
    "cites": [
     "R1841ffbd",
+    "Ra9ed9573",
     "R8f2c57a6"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "bf5c5c03a173",
-  "generated_at": "2026-12-02T21:43+00:00"
+  "input_hash": "49e4a26cfdcb",
+  "generated_at": "2026-12-04T01:14+00:00"
  },
  "Haryana": {
   "ai_policy": {
