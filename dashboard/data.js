@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-06T07:50:06+00:00",
+  "generated_at": "2026-12-07T08:33:33+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-06",
+  "period_end": "2026-12-07",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -188,61 +188,50 @@ window.TRACKER_DATA = {
   "briefs": {
    "states": {
     "Andhra Pradesh": {
-     "text": "Andhra Pradesh has prioritized large-scale AI compute and data centre infrastructure through land allotments and project approvals for Google’s $15 billion AI data centre hub in Visakhapatnam, Reliance’s 1-GW AI data centre in Bhogapuram, a 512 MW green AI data centre in Visakhapatnam, and a 2 GW green compute factory power investment in Kurnool, backed by the cabinet-approved Robotics and Physical AI Policy 2026-36 [R37f1fbdf, R064e3178, R355de8d4, R1349768b, Ra3f43300, R3eefbde9, R97e47a11, R78ad8544, Rf466bb64]. To build its broader AI ecosystem, the state government has targeted developing Amaravati and Visakhapatnam as AI hubs by establishing an AI Living Labs Foundation in Amaravati, launching AI Centres of Excellence, and partnering with BharatGen, NxtGen, and IBM on a statewide AI tech hub focused on Telugu and multilingual digital services [Rf43640a5, R0d9170d9, Rd8c953d4, Raaed8ca2, Rf765e00e, R15ddd6c9, Rc27c77a4]. In education and workforce development, Andhra Pradesh inaugurated a transit campus in Guntur for India's first dedicated Quantum and AI University alongside plans for a ₹730 crore permanent campus in Amaravati, partnered with NVIDIA and BITS Pilani on AI university campuses, and topped states under FutureSkills PRIME while signing training agreements with Oracle, IBM, and Microsoft and integrating AI into school, pharmacy, and higher education curricula [Rd12a076f, R278c90f7, R53a89139, R2d894836, R2e72b1d4, R5237da05, R04b95e25, Rb7d37144, R859716ec, R9fe15d9b, R06697b72, Ra4163b0a, R889b6ff9, Rbf1eaac1, Red027018]. Across public administration and service delivery, state agencies have deployed AI for GST enforcement—detecting ₹743 crore in tax evasion—as well as healthcare initiatives like 'AI Doctor' and 'Shishu Maapan', Vijayawada flood forecasting, police drone monitoring and SafeStay, multilingual tourism assistance, legislative attendance, legal and e-governance platforms, and small-business accounting tools [R6e71a6d9, R26cd9654, R6fad34e6, R4b520bbf, R1e515ffc, Rb4490cf5, R37bbf64f, R67d2b731, Ra460605d, R84d949ed, Rccf3ba89, R4c752cfa, R90059e0e, R7d3c690e, R95a9e7cb, R3e8f3589, R2dd63022].",
+     "text": "Andhra Pradesh has prioritized AI infrastructure and industrial policy by clearing a Robotics and Physical AI Policy 2026-36, establishing AI hubs and centres of excellence, and allotting land for major AI data centres—including Google's $15 billion Visakhapatnam project, a Reliance 1-GW facility, and green energy-backed campuses [R1349768b, R37f1fbdf, R78ad8544, Ra3f43300, Rf43640a5, Rf765e00e, R3eefbde9, R03843dd2, Rf466bb64, R064e3178, R355de8d4, R15ddd6c9]. In education and workforce development, the state has moved to establish India's first dedicated Quantum and AI University in Amaravati with partners such as NVIDIA and NIELIT alongside a BITS Pilani AI+ campus, while integrating AI into school and pharmacy curricula and partnering with Microsoft, IBM, and Oracle as well as launching Vidya Vahini to train students and youth [R2d894836, R278c90f7, R2e72b1d4, R04b95e25, Ra4163b0a, R889b6ff9, R06697b72, R9fe15d9b, R859716ec, Red027018]. For governance and public administration, Andhra Pradesh has deployed AI in GST enforcement—detecting ₹743 crore in tax evasion and earning GST Council praise—and pursued an AI property-tax system, an AI legal platform, legislative digital attendance, police drone monitoring, and an urban flood forecasting system [R6e71a6d9, R26cd9654, R6fad34e6, R8e3eca93, R7d3c690e, R90059e0e, R84d949ed, Ra460605d]. Across public and commercial services, the government has introduced healthcare initiatives such as the statewide AI Doctor service and the Shishu Maapan newborn health app, alongside multilingual Telugu AI models, AI-powered tourism services across over 100 destinations, and AI accounting tools for businesses [R1e515ffc, Rb4490cf5, Rc27c77a4, Rccf3ba89, R4c752cfa, R3e8f3589, R2dd63022].",
      "cited": [
+      "R1349768b",
       "R37f1fbdf",
+      "R78ad8544",
+      "Ra3f43300",
+      "Rf43640a5",
+      "Rf765e00e",
+      "R3eefbde9",
+      "R03843dd2",
+      "Rf466bb64",
       "R064e3178",
       "R355de8d4",
-      "R1349768b",
-      "Ra3f43300",
-      "R3eefbde9",
-      "R97e47a11",
-      "R78ad8544",
-      "Rf466bb64",
-      "Rf43640a5",
-      "R0d9170d9",
-      "Rd8c953d4",
-      "Raaed8ca2",
-      "Rf765e00e",
       "R15ddd6c9",
-      "Rc27c77a4",
-      "Rd12a076f",
-      "R278c90f7",
-      "R53a89139",
       "R2d894836",
+      "R278c90f7",
       "R2e72b1d4",
-      "R5237da05",
       "R04b95e25",
-      "Rb7d37144",
-      "R859716ec",
-      "R9fe15d9b",
-      "R06697b72",
       "Ra4163b0a",
       "R889b6ff9",
-      "Rbf1eaac1",
+      "R06697b72",
+      "R9fe15d9b",
+      "R859716ec",
       "Red027018",
       "R6e71a6d9",
       "R26cd9654",
       "R6fad34e6",
-      "R4b520bbf",
+      "R8e3eca93",
+      "R7d3c690e",
+      "R90059e0e",
+      "R84d949ed",
+      "Ra460605d",
       "R1e515ffc",
       "Rb4490cf5",
-      "R37bbf64f",
-      "R67d2b731",
-      "Ra460605d",
-      "R84d949ed",
+      "Rc27c77a4",
       "Rccf3ba89",
       "R4c752cfa",
-      "R90059e0e",
-      "R7d3c690e",
-      "R95a9e7cb",
       "R3e8f3589",
       "R2dd63022"
      ],
-     "n_records": 260,
+     "n_records": 271,
      "model": "gemini-4-hydrogen",
-     "input_hash": "2520efe93b16",
-     "generated_at": "2026-11-24T10:41+00:00"
+     "input_hash": "50267595d6aa",
+     "generated_at": "2026-12-07T08:22+00:00"
     },
     "Bihar": {
      "text": "Bihar has advanced its artificial intelligence framework by formulating the proposed Bihar AI Policy 2026, passing AI-related legislation in the Legislative Council, and approving a Rs 190 crore Bihar Artificial Intelligence Mission in collaboration with Singapore-based GFTN to train 7,000 youth and support over 100 startups [R4af400f2, R919fdf32, R6fdc0aaa, Rb70e845b]. To build infrastructure and partnerships, the state signed a Rs 10,000 crore MoU with CtrlS Datacenters for a 150-MW AI-ready data centre, saw a Rs 400 crore research park and AI center inaugurated at IIT Patna, and entered agreements with technology firms including Google, Microsoft, CoRover, Sarvam AI, ConveGenius, and CIPL [R633dacb5, Ra1c1694e, R57e2c2ec, Rbc0f7b3c, R771b1fe3]. In education and skilling, the government is expanding youth AI training under the Kushal Yuva programme and a NASSCOM partnership, mandating university course committees that include AI experts, and partnering with 11 IT firms including Google Education to train school teachers and build digital learning spaces [Rfc35f314, Rf3ab0e70, R58770e4d, Reb7bfdb3, R3beb3201]. Across public administration, Bihar is deploying AI systems for hospital OPD booking and bed tracking, land-revenue work, ration card and fertiliser sales monitoring, water scheme grievance redressal, traffic and urban monitoring in Patna, police station CCTV surveillance, and teacher recruitment verification [R79e87d3a, R6e6fb2b1, Ra3ee576b, Rd55e6338, Rdec40f7a, Refbe031d, Rf5a14e8f, R1c32aa92, R129aede2, Raee1302a].",
@@ -530,37 +519,40 @@ window.TRACKER_DATA = {
      "generated_at": "2026-11-15T08:37+00:00"
     },
     "Assam": {
-     "text": "Assam has pursued an AI-driven governance push by unveiling a state AI roadmap, mapping 343 proposals across 50 departments, partnering with Google to set up an AI Centre of Excellence, and commissioning its first government-owned eight-node GPU cluster [R4203359c, R416e5d33, Red858166, R936eb0aa]. In education and skilling, the state signed MoUs with six firms and IIT Madras to introduce AI in schools, deployed an AI-based attendance system across government schools, and launched teacher training programs with IIT Guwahati, Google, and UNICEF alongside laying the foundation for a Technology and Vocational Education and Training university [R49bc3f02, R9c3a4d8c, Ra2c26e62, R39b50ddb, Re167bad2, R0a629da1]. Across public services and environmental management, Assam introduced the 'Jal Raksha' WhatsApp AI flood rescue platform, deployed AI and satellite monitoring for deforestation and forest encroachment, implemented AI alerts to avert train-elephant collisions, and expanded AI-enabled healthcare, robotic surgeries, and Assamese language integration via BHASHINI and BharatGen [R9c52da90, Rc2490b65, Rddd6a227, Ra093ebca, Rdc188dd0, R97060465, R72ecf09e]. Additionally, the state deployed AI news anchors and the 'ALISA' legislative information system, attracted a Rs 50,000 crore investment pledge from Reliance in AI and nuclear energy, and took police and legal action against AI-enabled cyber extortion, deepfake videos, and vehicle speed-limit tampering [R5836195f, R68e89c81, R5a187c0b, R4b7670c5, Rc47febed, Rf972ff43, Ra0a10b04].",
+     "text": "Assam has pursued an AI-driven governance strategy by unveiling a statewide AI roadmap, mapping 343 proposals across 50 departments, commissioning its first government-owned GPU cluster, and partnering with Google to establish an AI Centre of Excellence alongside BHASHINI and BharatGen integrations for the Assamese language [R4203359c, R416e5d33, R936eb0aa, Red858166, Rd93fd9de, R72ecf09e]. In education and skilling, the state signed a Rs 2,440 crore agreement with TATA-NELCO and MoUs with IIT Madras and six firms to bring AI into schools, partnered with Google, UNICEF, and IIT Guwahati to train teachers, deployed an AI-based school attendance system, and saw the foundation laid for a Rs 415 crore technology and vocational university focusing on AI [R48514f39, R49bc3f02, R39b50ddb, Ra2c26e62, R9c3a4d8c, R0a629da1]. Public service and environmental deployments include introducing AI anchors and the 'ALISA' legislative information system, operationalizing contactless AI patient monitoring at Gauhati Medical College, launching the 'Jal Raksha' WhatsApp flood-rescue platform, and using AI with satellite imagery and alerts to curb deforestation, detect forest encroachment, and avert train-elephant collisions [R5836195f, R68e89c81, R5a187c0b, Re7f68cab, R9c52da90, Rddd6a227, Rc2490b65, R037e76ac, Ra093ebca]. Authorities have also addressed AI-related misuse and crime by arresting suspects for AI-generated image extortion and unauthorized facial biometric collection, taking legal action against deepfake videos and manipulated images, and digitally preserving singer Zubeen Garg's voice to prevent unauthorized replication [Rc47febed, R9ec75fae, Rf972ff43, R0d485f73, Ra6fc3f1f, Rf9e2217a].",
      "cited": [
       "R4203359c",
       "R416e5d33",
-      "Red858166",
       "R936eb0aa",
-      "R49bc3f02",
-      "R9c3a4d8c",
-      "Ra2c26e62",
-      "R39b50ddb",
-      "Re167bad2",
-      "R0a629da1",
-      "R9c52da90",
-      "Rc2490b65",
-      "Rddd6a227",
-      "Ra093ebca",
-      "Rdc188dd0",
-      "R97060465",
+      "Red858166",
+      "Rd93fd9de",
       "R72ecf09e",
+      "R48514f39",
+      "R49bc3f02",
+      "R39b50ddb",
+      "Ra2c26e62",
+      "R9c3a4d8c",
+      "R0a629da1",
       "R5836195f",
       "R68e89c81",
       "R5a187c0b",
-      "R4b7670c5",
+      "Re7f68cab",
+      "R9c52da90",
+      "Rddd6a227",
+      "Rc2490b65",
+      "R037e76ac",
+      "Ra093ebca",
       "Rc47febed",
+      "R9ec75fae",
       "Rf972ff43",
-      "Ra0a10b04"
+      "R0d485f73",
+      "Ra6fc3f1f",
+      "Rf9e2217a"
      ],
-     "n_records": 66,
+     "n_records": 72,
      "model": "gemini-4-hydrogen",
-     "input_hash": "7445a908a174",
-     "generated_at": "2026-11-24T10:41+00:00"
+     "input_hash": "4fdd02f1bda9",
+     "generated_at": "2026-12-07T08:28+00:00"
     },
     "Chhattisgarh": {
      "text": "Chhattisgarh approved a Rs 500 crore, five-year AI Mission to establish five Centres of Excellence and 20 data labs alongside an AI-powered digital transformation roadmap, while advancing major infrastructure commitments including an AI-based data center park and AI SEZ in Nava Raipur and a Rs 41,750 crore AI data center investment by Singapore's Energy Capital Global [R7cc53f61, R6ae1aafc, R32faad8c, Rcc6c8e84, Rd28b546d, Recb4eed4, R28218dab]. To support research, startups, and industrial transition, the state signed MoUs with STPI and between NIT Raipur and CMDC for mining-sector AI, laid the foundation stone for an Rs 88.76 crore Center of Excellence at NIT Raipur, and promoted investments in AI, semiconductors, and critical minerals [R5210e88c, R31638b73, Rbc24715a, Rabc73e75, Re9881137, Re1303474]. In education and workforce capacity, the government partnered with Google India to train over 2 lakh teachers, introduced AI and robotics across government schools, tribal institutions, and ITIs, and launched AI training initiatives for 1.5 lakh government employees [Rd2fe75d0, R398fad0d, Rf7c7fd70, R8ae280e0, R1445ea1e, R5fcb3ecb, R6ae1aafc, R53c0378a, Ra62f16c1]. Across public administration and conservation, Chhattisgarh has deployed an AI-powered Dial 112 service, applied AI to criminal investigations, salary fraud audits, rural road monitoring, and paddy procurement oversight, and implemented AI elephant-alert systems and smart camera surveillance in tiger reserves [R71e1d0ae, Re3198684, R43eb7ffb, R1dec6260, Reb028d74, R40149ccf, R149a8f82, R96ea213d, R6c86e7f3, R41a1bb34].",
@@ -909,6 +901,25 @@ window.TRACKER_DATA = {
      "model": "gemini-3.5-flash-lite",
      "input_hash": "3b4b6da2d5c3",
      "generated_at": "2026-11-07T00:23+00:00"
+    },
+    "Arunachal Pradesh": {
+     "text": "Arunachal Pradesh became the first state in Northeast India to integrate AI into its governance and signed an MoU with NIT Arunachal to establish an AI Centre of Excellence under its Digital Arunachal vision [R90c46eae, Rc2b51146]. For skill development and digital awareness, the state launched its first 10-day AI boot camp and hackathon for 40 participants at IIT Guwahati and held an AI and cyber security workshop for students at DNGC in Itanagar [Rc119f335, R1ce4c003, R7e913c3d]. In healthcare and agriculture, the state launched AI-driven healthcare solutions via the National Health Mission in collaboration with Wadhwani AI, introduced AI-enabled newborn monitoring in East Siang, and unveiled an agri bot for precision farming [R3bff5525, R93ba67d7, Rb7cedc80]. Additionally, the state government decided to install AI-based CCTV cameras at 22 check gates, while the Governor called for an AI-powered anti-drug command centre to combat drug trafficking [R6e1585df, Rfc2ddeca].",
+     "cited": [
+      "R90c46eae",
+      "Rc2b51146",
+      "Rc119f335",
+      "R1ce4c003",
+      "R7e913c3d",
+      "R3bff5525",
+      "R93ba67d7",
+      "Rb7cedc80",
+      "R6e1585df",
+      "Rfc2ddeca"
+     ],
+     "n_records": 10,
+     "model": "gemini-4-hydrogen",
+     "input_hash": "2210cdf12ac9",
+     "generated_at": "2026-12-07T08:28+00:00"
     }
    },
    "categories": {
@@ -1078,45 +1089,64 @@ window.TRACKER_DATA = {
     }
    },
    "overall": {
-    "text": "Multiple states have launched dedicated AI policies, missions, and large-scale infrastructure projects, including Maharashtra’s ₹10,000 crore AI Policy 2026, Rajasthan’s AI-ML Policy 2026, Chhattisgarh’s ₹500 crore AI Mission and Nava Raipur AI data center park, and Tamil Nadu’s planned AI city and ₹10,000 crore Sovereign AI Park [R562864e1, R6a6bee70, R7cc53f61, Rcc6c8e84, R1b6cbab3, R472c3c1a]. States are also attracting major compute, hardware, and startup investments, such as Telangana’s planned 1 GW TCS HyperVault AI data center campus, Odisha’s ₹730 crore HCLTech AI data centre, Andhra Pradesh’s rack-scale AI hardware assembly facility with Google, Uttar Pradesh’s ₹25,000 crore MoU with PUCH-AI and Lucknow startup target, and Karnataka’s AI University [R5b4a7a80, R31b27cb7, R95e18568, Rfbc41323, R3cf60d9f, R6abb0164]. Education and workforce skilling form a central pillar of state activity, led by Gujarat’s drive to train 5 lakh youth and 4.5 lakh government employees, Bihar’s proposed policy to train 5 lakh students, Punjab’s introduction of AI across Classes I to XII, and school-level AI programmes or skilling centres in Assam, Sikkim, Mizoram, Himachal Pradesh, and Nagaland [R532d1dda, R4af400f2, Rf6319e99, R49bc3f02, R27258895, Rdf96f436, Rb23a865a, R6f55ee54]. In public administration and service delivery, states are deploying AI across governance, policing, healthcare, and regional languages—including Odisha’s ₹122.6 crore OSWAS 3.0 contract, Andhra Pradesh’s ₹27 crore AI legal platform, Haryana’s multi-sector AI sandbox pilots, policing initiatives in Maharashtra, Telangana, and West Bengal, and health or language programmes in Bihar, Tripura, Jharkhand, Manipur, and Uttarakhand—alongside emerging governance risks highlighted when the Madhya Pradesh High Court reprimanded the state for citing AI-generated fictitious case law [Rd731fc75, R7d3c690e, R127f881c, R04592b70, R506c2fd7, Re268e526, R66c0af89, R2235629e, Rb7cd9ee5, Rad868781, R3158dd4a, Rc5f24dd5].",
+    "text": "Indian state governments have launched dedicated AI policies, missions, and large-scale infrastructure projects, including ₹10,000 crore commitments for Maharashtra's AI Policy 2026 and Tamil Nadu's Sovereign AI Park, alongside AI policy or mission approvals in Rajasthan, Bihar, and Chhattisgarh, and major data centre, hardware, supercomputer, or university initiatives in Telangana, Odisha, Andhra Pradesh, Uttar Pradesh, Karnataka, Nagaland, and Goa [R562864e1, R472c3c1a, R6a6bee70, R4af400f2, R7cc53f61, Rcc6c8e84, R5b4a7a80, R31b27cb7, R95e18568, Rfbc41323, R3cf60d9f, R6abb0164, Rc16dddf8, Ra8c17a13, R65df1ee3]. Education and workforce skilling represent another major focus, highlighted by Punjab integrating AI as a mainstream subject for Classes I to XII, Bihar mandating AI training for 5.24 lakh government school teachers and proposing training for 5 lakh students, Gujarat launching a drive to skill 5 lakh youth and 4.5 lakh government employees, and school, medical education, or skilling programmes launched across Assam, Sikkim, Mizoram, Kerala, Himachal Pradesh, West Bengal, Nagaland, Manipur, and Meghalaya [Rf6319e99, R7d1018e5, R2de78428, R4af400f2, R532d1dda, R49bc3f02, R27258895, Rdf96f436, R0689eb15, Rb23a865a, R60d85513, Rb8a58fa2, R6f55ee54, Rbb7d36a7, R582c33b0]. States are also deploying AI in governance and law enforcement through initiatives such as Odisha's ₹122.6 crore AI-enabled OSWAS 3.0 contract, Andhra Pradesh's ₹27 crore AI legal platform, Haryana's governance sandboxes, Uttarakhand's digital governance push, Manipur's multilingual AI partnership with BHASHINI, and specialised policing tools or cells in Maharashtra, Telangana, West Bengal, Haryana, and Arunachal Pradesh, while Madhya Pradesh faced High Court scrutiny for citing fictitious AI-generated case law [Rd731fc75, R7d3c690e, R127f881c, Rc3774d2e, Ra815160c, Rad868781, R04592b70, R506c2fd7, Re268e526, Ra6b5d331, Rfc2ddeca, Rc5f24dd5]. Sector-specific deployments and ecosystem outreach further span healthcare, drug monitoring, transport, agriculture, and lake conservation—including AI X-ray units in Tripura, newborn monitoring in Arunachal Pradesh, medicine-tracking portals in Jharkhand, traffic management in Sikkim, and farmer and lake-cleaning initiatives in Rajasthan and Meghalaya—alongside investment summits and stakeholder consultations in Karnataka, Gujarat, Jharkhand, Goa, and Tripura [R2235629e, R93ba67d7, Rb7cd9ee5, Re7e20a6f, Rf2021859, Rac5495f0, R6abb0164, R65d2a417, Rf73e4f3d, R2bcc9b53, R54529a59].",
     "cited": [
      "R562864e1",
+     "R472c3c1a",
      "R6a6bee70",
+     "R4af400f2",
      "R7cc53f61",
      "Rcc6c8e84",
-     "R1b6cbab3",
-     "R472c3c1a",
      "R5b4a7a80",
      "R31b27cb7",
      "R95e18568",
      "Rfbc41323",
      "R3cf60d9f",
      "R6abb0164",
-     "R532d1dda",
-     "R4af400f2",
+     "Rc16dddf8",
+     "Ra8c17a13",
+     "R65df1ee3",
      "Rf6319e99",
+     "R7d1018e5",
+     "R2de78428",
+     "R532d1dda",
      "R49bc3f02",
      "R27258895",
      "Rdf96f436",
+     "R0689eb15",
      "Rb23a865a",
+     "R60d85513",
+     "Rb8a58fa2",
      "R6f55ee54",
+     "Rbb7d36a7",
+     "R582c33b0",
      "Rd731fc75",
      "R7d3c690e",
      "R127f881c",
+     "Rc3774d2e",
+     "Ra815160c",
+     "Rad868781",
      "R04592b70",
      "R506c2fd7",
      "Re268e526",
-     "R66c0af89",
+     "Ra6b5d331",
+     "Rfc2ddeca",
+     "Rc5f24dd5",
      "R2235629e",
+     "R93ba67d7",
      "Rb7cd9ee5",
-     "Rad868781",
-     "R3158dd4a",
-     "Rc5f24dd5"
+     "Re7e20a6f",
+     "Rf2021859",
+     "Rac5495f0",
+     "R65d2a417",
+     "Rf73e4f3d",
+     "R2bcc9b53",
+     "R54529a59"
     ],
     "n_records": 56,
     "model": "gemini-4-hydrogen",
-    "input_hash": "a7b813cbc141",
-    "generated_at": "2026-12-05T08:10+00:00"
+    "input_hash": "d0693c68a4d7",
+    "generated_at": "2026-12-07T08:20+00:00"
    }
   },
   "profiles": {
@@ -1436,23 +1466,24 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "AI Committee formed for ethical use of AI in governance",
+     "text": "AI Committee for Ethical Use of AI in Governance formed",
      "cites": [
       "R9b3c768e"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 997.50 crore approved for BRAINZ AI innovation zone",
+     "text": "Rs 997.50 crore approved by Cabinet for AI and robotics zone BRAINZ",
      "cites": [
       "Recdfe018"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Cabinet approved Rs 997.50 crore BRAINZ AI innovation zone in Devanahalli",
+     "text": "Cabinet approves Rs 997.50 crore BRAINZ AI zone and Bengaluru AI University",
      "cites": [
-      "Recdfe018"
+      "Recdfe018",
+      "R7c0e6963"
      ]
     }
    },
@@ -1539,14 +1570,15 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore AI startup fund cleared under AI Policy 2026",
+     "text": "Rs 500 crore outlay approved for MahaAgri-AI Policy 2025-2029",
      "cites": [
-      "Rdbb33aa8"
+      "Rda0dbcb5",
+      "R5c8784f8"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Three AI Centres of Excellence sanctioned in Navi Mumbai, Pune, Nagpur",
+     "text": "Three state-funded AI Centres of Excellence sanctioned in Navi Mumbai, Pune and Nagpur",
      "cites": [
       "R4e3fc0b9",
       "R8cfdfa85",
@@ -1700,7 +1732,7 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "State-of-the-art AI lab inaugurated at Khanna government school in 2026",
+     "text": "First state-of-the-art AI lab inaugurated at Khanna government school in 2026",
      "cites": [
       "R865b1a49"
      ]
@@ -1723,7 +1755,7 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 35 crore approved for AI-powered energy management system",
+     "text": "Rs 35 crore investment for AI-powered energy management approved",
      "cites": [
       "R84a8a61a",
       "R5af2b318"
@@ -1731,9 +1763,9 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rajasthan's first high-tech AI lab built in Bikaner",
+     "text": "Rs 20-crore AI Centre of Excellence approved at Bikaner agriculture university",
      "cites": [
-      "R8fecdd3d"
+      "Rfa3fe8a9"
      ]
     }
    },
@@ -1849,7 +1881,7 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "announced",
-     "text": "Agartala AI City planned under Tripura Budget 2026",
+     "text": "Agartala AI City announced in Tripura Budget 2026",
      "cites": [
       "Rf775cace"
      ]
@@ -1858,7 +1890,7 @@ window.TRACKER_DATA = {
    "Uttar Pradesh": {
     "ai_policy": {
      "status": "done",
-     "text": "UP Artificial Intelligence Mission approved by Cabinet in 2026",
+     "text": "UP Artificial Intelligence Mission approved by cabinet in 2026",
      "cites": [
       "Rb312992b",
       "R297b1b1d"
@@ -1866,23 +1898,23 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Two committees formed for AI implementation across state universities in 2026",
+     "text": "Two committees formed for AI policy and implementation in UP universities",
      "cites": [
       "R7e3f0b21"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 2,000 crore UP AI Mission approved by Cabinet in 2026",
+     "text": "Rs 2,000 crore UP AI Mission approved by cabinet in 2026",
      "cites": [
-      "Rb312992b",
       "R297b1b1d",
+      "Rb312992b",
       "R77645065"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "69.52-acre robotics and AI park in Greater Noida approved by Cabinet in 2026",
+     "text": "69.52-acre robotics and AI park in Greater Noida approved by cabinet in 2026",
      "cites": [
       "Rb1cbd4df"
      ]
@@ -1891,7 +1923,7 @@ window.TRACKER_DATA = {
    "Uttarakhand": {
     "ai_policy": {
      "status": "done",
-     "text": "Uttarakhand AI Mission-2025 policy launched by Governor",
+     "text": "Uttarakhand AI Mission-2025 policy launched by Governor in November 2025",
      "cites": [
       "R6ff3204d",
       "R15c2c88b"
@@ -1899,21 +1931,21 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Uttarakhand AI Task Force active, orders State Data Lake (2026)",
+     "text": "Uttarakhand AI Task Force orders State Data Lake in November 2026",
      "cites": [
       "Ra118e869"
      ]
     },
     "funding": {
      "status": "announced",
-     "text": "Rs 25 crore for AI mission in 2026 Uttarakhand budget",
+     "text": "Rs 25 crore announced for AI mission in 2026 state budget",
      "cites": [
       "Rf99328af"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "AI labs approved for four Uttarakhand polytechnics (2025)",
+     "text": "State government approved AI labs in four polytechnics in 2025",
      "cites": [
       "Ra5275568"
      ]
@@ -1950,22 +1982,179 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
-   "id": "R5054f25d",
+   "id": "R5168e576",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "GST AI tax officer helps Andhra flag tax gaps with evidence",
+   "summary": "GST AI tax officer tools help Andhra Pradesh flag suspected GST irregularities while officials retain control over notices and legal decisions.",
+   "source": "Urban Acres",
+   "url": "https://urbanacres.in/andhra-pradesh-uses-jaipur-s-ua287727f7ef6c088b/",
+   "image": "https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-329251.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rc0003f20",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI to Make Oral Cancer Detection Easier: Bihar Plans Free Screening Facilities in Every District",
+   "summary": "Artificial intelligence (AI) is expected to make early oral cancer detection more accurate and dental treatment more accessible…",
+   "source": "Patna Press",
+   "url": "https://patnapress.com/bihar-ai-oral-cancer-detection-free-screening-all-districts/",
+   "image": "https://patnapress.com/wp-content/uploads/2026/12/ai-2.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 3,
+   "also_reported_by": [
+    "Jagran",
+    "Deshaj Times"
+   ]
+  },
+  {
+   "id": "Ra81021f0",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "AIIMS Raipur & IIT Bhilai Launch AI-Powered Intelligent Emergency Care System for Heart Attack Management",
+   "summary": "AIIMS Raipur and IIT Bhilai jointly launch Intelligent Emergency Care System (iECS) on 6 December 2026.",
+   "source": "PSU Connect",
+   "url": "https://www.psuconnect.in/education-news/aiims-raipur-iit-bhilai-launch-ai-powered-intelligent-emergency-care-system-for-heart-attack-management/68961",
+   "image": "https://images.psuconnect.in/1796624841737_AIIMS_Raipur_IIT_Bhilai_Launch_AI_Powered_Intelligent_Emergency_Care_System_for_Heart_Attack_Management.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rd21ef22d",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Rajasthan adopts Gujarat’s AI model to track school performance, identify students at risk of dropping out",
+   "summary": "Rajasthan will adopt Gujarat’s artificial intelligence-driven Vidya Samiksha Kendra model to monitor school performance, track student learning and identify chi…",
+   "source": "EdexLive",
+   "url": "https://www.edexlive.com/amp/story/news/rajasthan-adopts-gujarats-ai-model-to-track-school-performance-identify-students-at-risk-of-dropping-out",
+   "image": "https://cf-images.assettype.com/edexlive%2F2026-12-07%2Fgexvqaxx%2FANI_20250623183833.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Ra539a2e3",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka govt's AI education policy from Class 3 raises concern among experts",
+   "summary": "The Karnataka government has been hurtling, with breakneck speed, at adopting and embedding artificial intelligence (AI) into every inch of human int…",
+   "source": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/07/karnataka-govts-ai-education-policy-from-class-3-raises-concern-among-experts",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2026-11-27%2Fg1465s7d%2FMadhu-Bangarappa.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R7c0e6963",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Bengaluru AI university gets Karnataka government framework",
+   "summary": "The Bengaluru AI university framework outlines public courses, research centres, governance and funding powers after Karnataka Cabinet approval.",
+   "source": "Urban Acres",
+   "url": "https://urbanacres.in/karnataka-unveils-framework-ua75ad837b9babd254/",
+   "image": "https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-329388.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rfd01af34",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "TCG's Cortex Data Centers To Invest Rs 60,000 Cr In Maharashtra AI Campuses",
+   "summary": "TCG-backed company plans over 510 MW of computing capacity across Mumbai Metropolitan Region and Pune, with first phase targeted for September 2028…",
+   "source": "BW Businessworld",
+   "url": "https://www.businessworld.in/article/tcg-s-cortex-data-centers-to-invest-rs-60-000-cr-in-maharashtra-ai-campuses-636988",
+   "image": "https://static.businessworld.in/1712221756_6fLkqo_data_centres_1_.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rb28c1e75",
+   "date": "2026-12-07",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "From AI to healthcare, 12 river-themed venues to drive discussions on Invest Telangana Global Summit’s op",
+   "summary": "Invest Telangana Global Summit day 1 features 32 sessions across 12 river-named venues, covering AI, healthcare, EVs, startups, education and green energy.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/hyderabad/from-ai-to-healthcare-12-river-themed-venues-to-drive-discussions-on-invest-telangana-global-summits-opening-day/amp_articleshow/136508313.cms",
+   "image": "https://static.toiimg.com/thumb/msid-33486062,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R82452f9a",
    "date": "2026-12-06",
    "date_precision": "day",
    "state": "Rajasthan",
-   "title": "Wadhwani AI showcases AI-powered agriculture solutions for the Government of Rajasthan",
-   "summary": "The Department of Agriculture is taking significant initiatives to connect the agriculture sector of the state with modern technology, innovation, and data-driven decision-making systems.",
+   "title": "Rajasthan agriculture department partners with Wadhwani AI to deploy AI-Driven systems across state agriculture ecosystem",
+   "summary": "Collaboration aims to scale AI-based advisory, pest surveillance, digitization, and quality assessment to improve farmer productivity and strengthen delivery systems…",
    "source": "AgroSpectrum India",
-   "url": "https://agrospectrumindia.com/news/67/34880/wadhwani-ai-showcases-ai-powered-agriculture-solutions-for-the-government-of-rajasthan.html",
-   "image": "https://agrospectrumindia.com/uploads/articles/wadhwani_ai-34880.jpg",
+   "url": "https://agrospectrumindia.com/news/24/34081/rajasthan-agriculture-department-partners-with-wadhwani-ai-to-deploy-ai-driven-systems-across-state-agriculture-ecosystem.html",
+   "image": "https://agrospectrumindia.com/uploads/2026/05/1769086330348-7122c0f6-9766-4afa-b347-eb7a975b1518-fjzdyn.webp",
    "category": "partnership",
    "tags": [
     "partnership",
     "deployment"
    ],
    "sector": "Agriculture",
-   "stage": "underway",
+   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -1986,6 +2175,105 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R22e648b9",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Rajasthan to use AI-based Vidya Samiksha Kendra to improve school learning",
+   "summary": "Rajasthan has adopted Gujarat’s AI-driven Vidya Samiksha Kendra model to track learning outcomes, attendance and school performance, while identifying students at risk of dropping out.",
+   "source": "ET Education",
+   "url": "https://education.economictimes.indiatimes.com/news/school-education/rajasthan-to-use-ai-based-vidya-samiksha-kendra-to-improve-school-learning/136496727",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136496727,imgsize-56856,width-1200,height=627,overlay-eteducation,resizemode-75/news/school-education/rajasthan-to-use-ai-based-vidya-samiksha-kendra-to-improve-school-learning.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rf87d637a",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Maharashtra's ₹10,000 Crore AI Push & Roadmap Ahead | Ashish Shelar | Fortune India: In Conversation",
+   "summary": "<div><p>📈What will it take for Maharashtra to become a leading hub for AI, deep tech, drone manufacturing and global capability centres (GCCs)?</p><p>In this episode of Fortune India In Conversation, Ashish Shelar, Maharashtra’s Cabinet Minister for IT, AI, Electronics and…",
+   "source": "Fortune India",
+   "url": "https://www.fortuneindia.com/videos/maharashtras-indian-rupee10000-crore-ai-push-and-roadmap-ahead-or-ashish-shelar-or-fortune-india-in-conversation/174168",
+   "image": "https://media.fortuneindia.com/fortune-india/2026-12-06/xcs4bxwm/5fZjPFWMop8.jpg?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "funding_budget"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R8a96703d",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "PSCA’s AI system flags 382 environmental violations across Punjab in 24 Hours",
+   "summary": "The Punjab Safe Cities Authority’s (PSCA) AI-based monitoring system identified 382 environmental violations across Punjab...",
+   "source": "ARYnews.tv",
+   "url": "https://arynews.tv/pscas-ai-system-flags-382-environmental-violations-across-punjab-in-24-hours",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/PSCA-1.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rfa3fe8a9",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Rajasthan approves ₹20-crore AI Centre of Excellence at Bikaner agriculture university",
+   "summary": "The Union government approved ₹20 crore for an artificial intelligence (AI) Centre of Excellence at Swami Keshwanand Rajasthan Agricultural University in Bikaner.",
+   "source": "GK Today",
+   "url": "https://www.gktoday.in/rajasthan-approves-%E2%82%B920-crore-ai-centre-of-excellence-at-bikaner-agriculture-university/",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Agriculture",
+   "stage": "decided",
+   "n_sources": 2,
+   "also_reported_by": [
+    "News18 Hindi"
+   ]
+  },
+  {
+   "id": "Rc33a5df8",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "Telangana commission orders refund after AI chapati machine fails",
+   "summary": "A Telangana Army colonel’s AI chapati machine stopped making edible rotis within a month, and the consumer commission ordered a refund.",
+   "source": "NYOOOZ",
+   "url": "https://www.nyoooz.com/hyderabad/telangana-commission-orders-refund-after-ai-chapati-machine-2026-12-05",
+   "image": "https://www.nyoooz.com/api/og?kind=story&city=hyderabad&lang=en&id=telangana-commission-orders-refund-after-ai-chapati-machine-2026-12-05",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -2027,12 +2315,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "Head Topics",
     "Prabhat Khabar",
     "Deshaj Times",
-    "FirstBihar"
+    "FirstBihar",
+    "Lagatar.in"
    ],
    "lang": "hi",
    "title_original": "122 करोड़ से हाईटेक होंगे बिहार के 46 पॉलीटेक्निक कॉलेज; अब छात्रों को मिलेगी AI और ड्रोन बनाने की ट्रेनिंग"
@@ -2220,23 +2509,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R24d2afe7",
+   "id": "Rd25b95ab",
    "date": "2026-12-05",
    "date_precision": "day",
    "state": "Tripura",
-   "title": "Tripura CM urges teachers to use AI, robotics to promote innovation among students",
-   "summary": "Addressing a programme organised by the State Council of Educational Research and Training (SCERT) at Rabindra Bhavan, Saha said the state government had taken several steps to improve the quality of school education.",
-   "source": "ET Education",
-   "url": "https://education.economictimes.indiatimes.com/news/industry/tripura-cm-urges-teachers-to-use-ai-robotics-to-promote-innovation-among-students/136475654",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136475654,imgsize-55688,width-1200,height=627,overlay-eteducation,resizemode-75/news/industry/tripura-cm-urges-teachers-to-use-ai-robotics-to-promote-innovation-among-students.jpg",
+   "title": "Tripura CM urges teachers to use AI robotics to promote innovation among students",
+   "summary": "Tripura CM urges teachers to use AI robotics to promote innovation among students",
+   "source": "The Week",
+   "url": "https://www.theweek.in/wire-updates/national/2026/12/05/tripura-cm-urges-teachers-to-use-ai-robotics-to-promote-innovation-among-students.amp.html",
+   "image": "",
    "category": "skilling",
    "tags": [
     "skilling"
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "ET Education"
+   ]
   },
   {
    "id": "Rcdd61da5",
@@ -2407,7 +2698,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 19,
+   "n_sources": 22,
    "also_reported_by": [
     "Kashish News",
     "FirstBihar",
@@ -2426,7 +2717,10 @@ window.TRACKER_DATA = {
     "Lagatar.in",
     "Insider Live",
     "TV9 Hindi",
-    "knewsindia.in"
+    "knewsindia.in",
+    "GK Today",
+    "Howl.Link",
+    "ABP News"
    ]
   },
   {
@@ -2528,28 +2822,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R9996bcea",
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "state": "Uttarakhand",
-   "title": "Uttarakhand to leverage AI for local jobs, better governance, curb migration: CM Dhami",
-   "summary": "Addressing the 'Uttarakhand AI-Viksit Bharat Summit 2047' virtually, Uttarakhand Chief Minister Pushkar Singh Dhami said AI should not be limited to technological advancement but used to improve the lives of ordinary citizens, simplify government services and generate new…",
-   "source": "ET Government",
-   "url": "https://government.economictimes.indiatimes.com/news/technology/uttarakhand-to-leverage-ai-for-local-jobs-better-governance-curb-migration-cm-dhami/136459422",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-136459422,imgsize-196377,width-1200,height=627,overlay-etgovernment,resizemode-75/news/technology/uttarakhand-to-leverage-ai-for-local-jobs-better-governance-curb-migration-cm-dhami.jpg",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 3,
-   "also_reported_by": [
-    "ThePrint Hindi",
-    "Daily Excelsior"
-   ]
-  },
-  {
    "id": "Rc3774d2e",
    "date": "2026-12-04",
    "date_precision": "day",
@@ -2565,11 +2837,18 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 4,
+   "n_sources": 11,
    "also_reported_by": [
+    "Dainik Bhaskar",
+    "ET Government",
+    "ThePrint Hindi",
     "Amar Ujala",
     "हिन्दुस्थान समाचार",
-    "Head Topics"
+    "Head Topics",
+    "Janta Se Rishta",
+    "Bansal News",
+    "Daily Excelsior",
+    "Asianet Newsable"
    ]
   },
   {
@@ -2722,27 +3001,6 @@ window.TRACKER_DATA = {
    ],
    "lang": "hi",
    "title_original": "दिल्ली के बाद अब राजस्थान एनसीआर में प्रदूषण पर सख्ती, पेट्रोल पंपों पर AI कैमरे से होगी PUC की जांच, नहीं होने पर मिलेगा 4 घंटे का समय"
-  },
-  {
-   "id": "R12d4bb9f",
-   "date": "2026-12-04",
-   "date_precision": "day",
-   "state": "Uttarakhand",
-   "title": "Government services in Uttarakhand will now be easy with AI: 5 new digital facilities started; access to many services via mobile",
-   "summary": "Uttarakhand launches AI-based digital services and mobile apps for easy public access.",
-   "source": "Dainik Bhaskar",
-   "url": "https://www.bhaskar.com/amp/local/uttarakhand/dehradun/news/uttarakhand-government-launch-ai-digital-services-apuni-sarkar-app-139887554.html",
-   "image": "https://images.bhaskarassets.com/web2images/521/2026/12/04/cover_1796400337226.jpg",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Revenue & citizen services",
-   "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "अब AI से आसान होंगी उत्तराखंड में सरकारी सेवाएं: ,5 नई डिजिटल सुविधाएं शुरू; मोबाइल से मिलेगी कई सेवाओं तक ..."
   },
   {
    "id": "R4863ab67",
@@ -3029,9 +3287,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "JK MONITOR",
+    "IT Voice Media",
     "Mena FN"
    ]
   },
@@ -3431,10 +3690,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "announced",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "LiveChennai",
-    "Construction World India"
+    "Construction World India",
+    "PropNewsTime"
    ]
   },
   {
@@ -3890,7 +4150,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 22,
+   "n_sources": 23,
    "also_reported_by": [
     "Moneycontrol.com",
     "Country and Politics",
@@ -3902,6 +4162,7 @@ window.TRACKER_DATA = {
     "Rediff MoneyWiz",
     "urbanacres.in",
     "Urban Acres",
+    "Rediff.com",
     "The South First",
     "ET Education",
     "The Times of India",
@@ -21715,6 +21976,25 @@ window.TRACKER_DATA = {
    ]
   },
   {
+   "id": "R894126ad",
+   "date": "2026-09-30",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Bihar Tourism Gets an AI Makeover: From Religious Circuits to Heli-Tourism, State Eyes Global Map",
+   "summary": "Bihar tourism gets an AI-led push with heli-tourism, homestays, major projects and a target of 20 lakh jobs in five years.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/bihar-tourism-ai-heli-tourism-homestay-237871/",
+   "image": "https://indianmasterminds.com/wp-content/uploads/2026/09/bihar-tourism.jpeg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "Rd79fe6fb",
    "date": "2026-09-30",
    "date_precision": "day",
@@ -25247,10 +25527,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "Dainik Bhaskar",
-    "Jagran"
+    "Jagran",
+    "ETV Bharat"
    ]
   },
   {
@@ -25319,29 +25600,6 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "एनबीए मेरठ नें दृष्टिबाधित युवाओं के लिए यूपी का फ्री AI, आधुनिक टेक्नोलॉजी ट्रेनिंग सेंटर खोला, मिलेगा कंप..."
-  },
-  {
-   "id": "R8d4750a5",
-   "date": "2026-09-12",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "CSJMU to start AI Manthan 2.0 today, AIIMS and IIT experts will discuss artificial intelligence",
-   "summary": "सीएसजेएमयू कानपुर में आज से दो दिवसीय 'एआई मंथन 2.0' शुरू हो रहा है, जिसमें देशभर के विशेषज्ञ कृत्रिम बुद्धिमत्ता के वर्तमान और भविष्य पर चर्चा करेंगे।\nयह आयोजन शिक्षा, स्वास्थ्य, कृषि, प्रशासन और उद्योग सहित विभिन्न क्षेत्रों में एआई के उपयोग और संभावनाओं पर केंद्रित होगा।…",
-   "source": "Jagran",
-   "url": "https://www.jagran.com/uttar-pradesh/kanpur-city-ai-manthan-20-experts-gather-at-csjmu-kanpur-for-ai-future-40370633.html",
-   "image": "https://www.jagranimages.com/images/2026/09/12/template/image/ai-manthan-1789191799878_v.webp",
-   "category": "events_outreach",
-   "tags": [
-    "events_outreach"
-   ],
-   "sector": "Education",
-   "stage": "underway",
-   "n_sources": 2,
-   "also_reported_by": [
-    "ETV Bharat"
-   ],
-   "lang": "hi",
-   "title_original": "CSJMU में आज से शुरू होगा AI मंथन 2.0, AIIMS और IIT के विशेषज्ञ करेंगे आर्टिफिशियल इंटेलिजेंस पर चर्चा"
   },
   {
    "id": "Rce8edeb6",
@@ -25706,28 +25964,6 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "AI का अनोखा कारनामा! बिहार में 44 लाख का घोटाला निकला फर्जी"
-  },
-  {
-   "id": "R3a182e2b",
-   "date": "2026-09-11",
-   "date_precision": "day",
-   "state": "Bihar",
-   "title": "Google will make teachers 'smart' in Bihar, teaching method to change with AI",
-   "summary": "गूगल की टीम बिहार के माध्यमिक और प्लस टू स्कूलों के शिक्षकों का क्षमतावर्धन करेगी। शिक्षक दिवस पर शिक्षा विभाग और गूगल एजुकेशन के बीच हुए करार के तहत शिक्षकों को एआई के माध्यम से उनके विषयों में दक्ष किया जाएगा।…",
-   "source": "Jagran",
-   "url": "https://www.jagran.com/bihar/patna-city-bihar-teachers-to-get-ai-training-from-google-education-40369981.html",
-   "image": "https://www.jagranimages.com/images/2026/09/11/article/image/15_01_2024-bihar_teacher_23629826_154513755_m-1789126831167_v.webp",
-   "category": "partnership",
-   "tags": [
-    "partnership",
-    "skilling"
-   ],
-   "sector": "Education",
-   "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "बिहार में शिक्षकों को 'स्मार्ट' बनाएगा गूगल, AI से बदल जाएगा पढ़ाई का तरीका"
   },
   {
    "id": "R29084889",
@@ -27424,25 +27660,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R1b5b6306",
+   "id": "R73647e18",
    "date": "2026-09-04",
    "date_precision": "day",
    "state": "Bihar",
-   "title": "Bihar Finalises Google MoU To Train Teachers In AI, Develop Modern Education Ecosystem With Microsoft And",
-   "summary": "Bihar CM Samrat Choudhary said the state has finalised an MoU with Google to train teachers in AI tools.",
-   "source": "Free Press Journal",
-   "url": "https://www.freepressjournal.in/education/bihar-finalises-google-mou-to-train-teachers-in-ai-develop-modern-education-ecosystem-with-microsoft-and-sarvam-ai-watch",
-   "image": "https://media.assettype.com/freepressjournal/2026-09-05/y5jzj9cx/Untitled-design-2026-09-05T153740.824.jpg",
+   "title": "Bihar to Sign MoU with Google India to Boost Teachers’ AI Skills",
+   "summary": "Bihar will partner with Google India to boost teachers’ AI skills and strengthen technology-based learning across schools.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/bihar-teachers-ai-skills-google-india-230354/",
+   "image": "https://indianmasterminds.com/wp-content/uploads/2026/09/Bihar-to-Sign-MoU-with-Google-India-to-Boost-Teachers-AI-Skills.jpeg",
    "category": "partnership",
    "tags": [
     "partnership",
     "skilling"
    ],
    "sector": "Education",
-   "stage": "decided",
-   "n_sources": 6,
+   "stage": "announced",
+   "n_sources": 7,
    "also_reported_by": [
     "Jagran",
+    "Free Press Journal",
     "Moneycontrol.com",
     "theprint",
     "Navbharat Times",
@@ -30277,6 +30514,25 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6c665a36",
+   "date": "2026-08-18",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Bihar’s roads in 10 districts to be monitored by AI to prevent accidents",
+   "summary": "Electronic Monitoring of Bihar's roads will be done under the Capital Investment Scheme 2025-26 of the Central Government.",
+   "source": "The CSR Journal",
+   "url": "https://thecsrjournal.in/bihar-roads-monitored-artificial-intelligence-prevent-accident",
+   "image": "https://thecsrjournal.in/wp-content/uploads/2025/07/National_Highway_333B.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -33258,6 +33514,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "Rea751693",
+   "date": "2026-08-05",
+   "date_precision": "day",
+   "state": "Assam",
+   "title": "India’s First AI-Powered Phygital Banking Branch in Assam, Inaugurated by CM Himanta Biswa Sarma",
+   "summary": "Assam Chief Minister Himanta Biswa Sarma inaugurated India’s first AI-powered phygital banking branch of Slice Small Finance Bank in Guwahati on August 5, 2026.",
+   "source": "Thekanal",
+   "url": "https://thekanal.in/en-IN/details/indias-first-ai-powered-phygital-banking-branch-in-assam-inaugurated-by-cm-himanta-biswa-sarma-55676",
+   "image": "https://assets.thekanal.in/assets/4660f459-3ccb-4a5f-8881-08389ce2599c.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R0d936680",
    "date": "2026-08-05",
    "date_precision": "day",
@@ -35674,7 +35949,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 41,
+   "n_sources": 42,
    "also_reported_by": [
     "Odisha TV",
     "Outlook Business",
@@ -35691,6 +35966,7 @@ window.TRACKER_DATA = {
     "GK Today",
     "OdishaPlus",
     "The Times of India",
+    "Daily Excelsior",
     "CNBC TV18",
     "Fortune India",
     "Economic Times",
@@ -42769,9 +43045,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "ET Enterprise AI"
+    "ET Enterprise AI",
+    "ET Government"
    ]
   },
   {
@@ -44043,8 +44320,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "The New Indian Express"
+   ]
   },
   {
    "id": "R58d85130",
@@ -47384,13 +47663,14 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "underway",
-   "n_sources": 9,
+   "n_sources": 10,
    "also_reported_by": [
     "Pratidin Time",
     "Northeast Today",
     "The News Mill",
     "Telangana Today",
     "Northeast Live",
+    "The Assam Tribune",
     "Swarajya",
     "NDTV",
     "Daily Pioneer"
@@ -49832,26 +50112,27 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R5c2eec42",
+   "id": "R682dc8da",
    "date": "2026-04-17",
    "date_precision": "day",
    "state": "Punjab",
-   "title": "Punjab to integrate AI as core subject in schools, marks to reflect on Board certificates",
-   "summary": "Punjab to integrate AI as core subject in schools, marks to reflect on Board certificates",
-   "source": "Economic Times",
-   "url": "https://m.economictimes.com/industry/services/education/punjab-to-integrate-ai-as-core-subject-in-schools-marks-to-reflect-on-board-certificates/articleshow/130339080.cms",
-   "image": "",
+   "title": "How Punjab Schools Plan To Integrate AI Into Education",
+   "summary": "Punjab School Education Board announces integration of Artificial Intelligence as a core component of the school curriculum, with learning outcomes reflected on student certificates.",
+   "source": "Rediff.com",
+   "url": "https://www.rediff.com/news/report/punjab-schools-to-integrate-ai-as-core-subject/20260417.htm",
+   "image": "https://im.rediff.com/1200-630/getahead/2017/apr/artificial-intelligence.jpg",
    "category": "skilling",
    "tags": [
-    "skilling",
-    "strategy_policy"
+    "skilling"
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 3,
+   "n_sources": 5,
    "also_reported_by": [
+    "Economic Times",
     "Free Press Journal",
-    "Education Times"
+    "Education Times",
+    "Hindustan Times"
    ]
   },
   {
@@ -49947,25 +50228,6 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
-   "id": "R682dc8da",
-   "date": "2026-04-17",
-   "date_precision": "day",
-   "state": "Punjab",
-   "title": "How Punjab Schools Plan To Integrate AI Into Education",
-   "summary": "Punjab School Education Board announces integration of Artificial Intelligence as a core component of the school curriculum, with learning outcomes reflected on student certificates.",
-   "source": "Rediff.com",
-   "url": "https://www.rediff.com/news/report/punjab-schools-to-integrate-ai-as-core-subject/20260417.htm",
-   "image": "https://im.rediff.com/1200-630/getahead/2017/apr/artificial-intelligence.jpg",
-   "category": "skilling",
-   "tags": [
-    "skilling"
-   ],
-   "sector": "Education",
-   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -71753,6 +72015,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R8995edab",
+   "date": "2025-08-24",
+   "date_precision": "day",
+   "state": "Manipur",
+   "title": "AI a foundational step towards Manipur’s digital governance journey: Officials",
+   "summary": "Manipur is actively laying the groundwork for the integration of artificial intelligence in areas such as legal case management and GIS-based habitation mapping of villages, said Thokchom Kiran...",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/news/national/ai-a-foundational-step-towards-manipurs-digital-governance-journey-officials-1000113",
+   "image": "https://assets.thehansindia.com/h-upload/2025/08/24/1579151-ai.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R5057ca8c",
    "date": "2025-08-23",
    "date_precision": "day",
@@ -75960,7 +76241,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 10,
+   "n_sources": 11,
    "also_reported_by": [
     "Dainik Bhaskar",
     "Jagran",
@@ -75969,6 +76250,7 @@ window.TRACKER_DATA = {
     "The Times of India",
     "AffairsCloud",
     "KNN India",
+    "Business Standard",
     "GK Today",
     "Adda247"
    ]
@@ -88278,6 +88560,25 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R8943eb1d",
+   "date": "2024-01-10",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "Yotta's AI data centre in GIFT City to be commissioned before March: Nvidia",
+   "summary": "Yotta's AI data centre in GIFT City to be commissioned before March: Nvidia",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/yotta-s-ai-data-centre-in-gift-city-to-be-commissioned-before-march-nvidia-124011000293_1.html",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
