@@ -127,10 +127,10 @@
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved for five years in 2026",
+   "text": "Chhattisgarh AI Mission approved in 2026 with Rs 500 crore outlay",
    "cites": [
     "R7cc53f61",
-    "Rf9db4cfb",
+    "R63bfb6f9",
     "R6ae1aafc"
    ]
   },
@@ -141,24 +141,22 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore approved for Chhattisgarh AI Mission over 5 years",
+   "text": "Rs 500 crore approved in 2026 for 5-year AI Mission",
    "cites": [
     "R7cc53f61",
-    "R63bfb6f9"
+    "R6ae1aafc"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur with foundation laid",
+   "text": "MeitY-IndiaAI Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur",
    "cites": [
-    "Rcc6c8e84",
-    "Recb4eed4",
-    "R63bfb6f9"
+    "Rcf15d28b"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "558b28891a63",
-  "generated_at": "2026-12-05T07:51+00:00"
+  "input_hash": "dd264f12611c",
+  "generated_at": "2026-12-09T11:24+00:00"
  },
  "Goa": {
   "ai_policy": {
@@ -190,37 +188,36 @@
  "Gujarat": {
   "ai_policy": {
    "status": "done",
-   "text": "Action Plan for AI implementation approved by CM in 2025",
+   "text": "Action Plan for AI implementation approved by Chief Minister (2025)",
    "cites": [
     "Rf50fa7d9"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV established by Gujarat in 2026",
+   "text": "Indian AI Research Organization (IAIRO) SPV established by state government (2026)",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
    "status": "announced",
-   "text": "Proposed Rs 20 crore AI training mission for 5 lakh students in 2026",
+   "text": "Rs 20 crore AI training mission proposed for 5 lakh students (2026)",
    "cites": [
     "Ra6932da2"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence inaugurated at GIFT City in 2025",
+   "text": "AI Centre of Excellence at GIFT City inaugurated by Chief Minister (2025)",
    "cites": [
     "R1841ffbd",
-    "Ra9ed9573",
     "R8f2c57a6"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "bf5c5c03a173",
-  "generated_at": "2026-12-05T07:52+00:00"
+  "input_hash": "0fe3fce627f9",
+  "generated_at": "2026-12-09T11:26+00:00"
  },
  "Haryana": {
   "ai_policy": {
@@ -436,10 +433,10 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Department of Electronics, IT and AI cleared by cabinet",
+   "text": "Independent Department of Electronics, IT and AI cleared by cabinet",
    "cites": [
-    "Rd7d40f74",
-    "Rbff13ca0"
+    "Rbff13ca0",
+    "Rd7d40f74"
    ]
   },
   "funding": {
@@ -460,8 +457,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "560c932e8108",
-  "generated_at": "2026-12-08T11:11+00:00"
+  "input_hash": "0ef02ae248f7",
+  "generated_at": "2026-12-09T11:27+00:00"
  },
  "Manipur": {
   "ai_policy": {
@@ -696,42 +693,40 @@
  },
  "Tamil Nadu": {
   "ai_policy": {
-   "status": "announced",
-   "text": "Deep Tech and AI policies, AI roadmap and Tamil Nadu AI Mission announced",
+   "status": "done",
+   "text": "Tamil Nadu AI Mission (TNAIM) and AI deep-tech initiatives launched in 2026",
    "cites": [
-    "R95171e6a",
-    "R8fa4a6b6",
-    "Raca6023a"
+    "R35a5a198",
+    "R5e1dd5d6",
+    "R8fa4a6b6"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Dedicated AI Ministry with cabinet minister for AI set up in 2026",
+   "text": "Dedicated AI ministry and cabinet minister for Artificial Intelligence established in 2026",
    "cites": [
-    "Rb2e378a6",
     "R3150774a",
+    "R90cb32d5",
     "Ra5e72d45"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 50 crore AI and deep-tech fund launched in 2026",
+   "text": "Rs 50 crore AI and deep-tech fund launched in August 2026",
    "cites": [
     "R35a5a198"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 10,000 crore Sovereign AI Park and IIT Madras AI Data Centre (2026)",
+   "text": "Rs 10,000 crore Sovereign AI Park partnered with Sarvam AI in 2026",
    "cites": [
-    "R472c3c1a",
-    "R305828a2",
-    "R4d335ec0"
+    "R472c3c1a"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "f0b3155bbb7d",
-  "generated_at": "2026-12-08T11:11+00:00"
+  "input_hash": "fa7d8be0ed3c",
+  "generated_at": "2026-12-09T11:27+00:00"
  },
  "Telangana": {
   "ai_policy": {
@@ -798,24 +793,24 @@
  "Uttar Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "UP Artificial Intelligence Mission approved by state cabinet in 2026",
+   "text": "UP Artificial Intelligence Mission approved by cabinet in 2026",
    "cites": [
-    "Rb312992b"
+    "Rb312992b",
+    "R297b1b1d"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Two committees formed for AI implementation in UP universities in 2026",
+   "text": "Two committees formed for AI implementation across state universities",
    "cites": [
     "R7e3f0b21"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 2,000 crore UP AI Mission approved by state cabinet in 2026",
+   "text": "Rs 5 crore allocated in 2025 UP budget for Lucknow AI City",
    "cites": [
-    "R297b1b1d",
-    "Rb312992b"
+    "R5efd6e14"
    ]
   },
   "infrastructure": {
@@ -826,8 +821,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "9b93bb83ae4c",
-  "generated_at": "2026-12-08T11:15+00:00"
+  "input_hash": "9d3bcf85c9c4",
+  "generated_at": "2026-12-09T11:28+00:00"
  },
  "Uttarakhand": {
   "ai_policy": {
