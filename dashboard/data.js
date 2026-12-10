@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-09T11:33:55+00:00",
+  "generated_at": "2026-12-10T14:48:21+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-09",
+  "period_end": "2026-12-10",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1955,24 +1955,196 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
-   "id": "R3899b4db",
-   "date": "2026-12-09",
+   "id": "Rd075ef26",
+   "date": "2026-12-10",
    "date_precision": "day",
-   "state": "Gujarat",
-   "title": "Education must blend AI, skills with Indian values: Gujarat CM",
-   "summary": "Gujarat CM Bhupendra Patel says education should blend AI and skills with Indian values, citing NEP 2020, at KMP International School inauguration in Gandhinagar.",
-   "source": "The Times of India",
-   "url": "https://timesofindia.indiatimes.com/city/ahmedabad/education-must-blend-ai-skills-with-indian-values-gujarat-cm/articleshow/136572322.cms",
-   "image": "https://static.toiimg.com/thumb/msid-136572321,width-1280,height-720,imgsize-277748,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "state": "Andhra Pradesh",
+   "title": "AI Avatar 'Khanija' Welcomes Investors at Stone Fest in Vizag",
+   "summary": "Click to know more...",
+   "source": "Yo Vizag",
+   "url": "https://www.yovizag.com/ai-avatar-khanija-welcomes-investors-at-stone-fest-in-vizag/",
+   "image": "https://www.yovizag.com/wp-content/uploads/2026/12/4-2.png",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "deployment"
+   ],
+   "sector": "Industry & startups",
+   "stage": "underway",
+   "n_sources": 3,
+   "also_reported_by": [
+    "Deccan Chronicle",
+    "Urban Acres"
+   ]
+  },
+  {
+   "id": "R8f051072",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Bengaluru to get India’s first AI University: What to study, courses and future job prospects",
+   "summary": "Karnataka approved the Karnataka Artificial Intelligence University Bill 2026 to establish India's first dedicated AI university in Bengaluru.",
+   "source": "CNBC TV18",
+   "url": "https://www.cnbctv18.com/education/bengaluru-to-get-india-first-ai-university-what-to-study-courses-and-future-job-prospects-20052258.htm",
+   "image": "https://images.cnbctv18.com/uploads/2026/12/shiva-ai-uni-2026-12-3c4ccbd5960f968361ef996da05e75c9.jpg?im=FitAndFill,width=1200,height=675",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R55f381d0",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Manipur",
+   "title": "AI Training for Youths Govt Officials of Manipur 20261209",
+   "summary": "AI Training for Youths Govt Officials of Manipur 20261209",
+   "source": "E-Pao.net",
+   "url": "https://e-pao.net/epSubPageSelector.asp?src=AI_Training_for_Youths_Govt_Officials_of_Manipur_20261209&ch=news_section&sub1=Job_Posting&sub2=Job_2026",
+   "image": "",
    "category": "skilling",
    "tags": [
-    "skilling",
-    "strategy_policy"
+    "skilling"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R7092cdcf",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Digit AI-Ready Education Conclave: Don't Blindly Trust AI, Says UP Deputy CM Brajesh Pathak",
+   "summary": "Uttar Pradesh Deputy CM Brajesh Pathak urged people not to fear AI but warned against trusting it blindly.",
+   "source": "Times Now",
+   "url": "https://www.timesnownews.com/technology-science/digit-ai-ready-education-conclave-dont-blindly-trust-ai-says-up-deputy-cm-brajesh-pathak-article-156646612",
+   "image": "https://images.timesnownews.com/thumb/msid-156647098,thumbsize-1620291,width-1280,height-720,resizemode-75/156647098.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "ET Now Swadesh",
+    "Times Now Navbharat",
+    "Digit"
+   ]
+  },
+  {
+   "id": "Rcb39c318",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Taj Mahal security now guarded by AI, night vision cameras to be installed at 90 black spots",
+   "summary": "Highlights:ताजमहल परिसर में पर्यटकों के बीच मारपीट और हंगामे की घटनाएंप्रतिबंध के बावजूद स्मारक और उसके आसपास ड्रोन उड़ते दिखाई देते हैंविश्वप्रसिद्ध धरोहर की न…",
+   "source": "Navbharat Live",
+   "url": "https://navbharatlive.com/uttar-pradesh/agra/ai-now-guards-the-agra-taj-mahal-night-vision-camera-installed-ssp12",
+   "image": "https://media.assettype.com/navbharatlive%2F2026-12-10%2Fxnwxjiox%2Fagra.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "ताजमहल की सुरक्षा में अब AI की पहरेदारी, 90 ब्लैक स्पॉट पर लगेंगे नाइट विजन कैमरे"
+  },
+  {
+   "id": "R816b4334",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Yogi government's Skill Mahotsav tomorrow, students to showcase talent in AI quiz and technical competitions",
+   "summary": "लखनऊ के इंदिरा गांधी प्रतिष्ठान में 11 दिसंबर को कौशल महोत्सव होगा। विद्यार्थी एआई क्विज और हैंड्स-ऑन प्रैक्टिस में प्रतिभा दिखाएंगे।…",
+   "source": "Newstrack",
+   "url": "https://newstrack.com/uttar-pradesh/lucknow/uttarpradesh-lucknow-project-praveen-skill-festival-ai-quiz-school-students-654133",
+   "image": "https://static.newstrack.com/h-upload/2026/12/10/2072173-ai-quiz.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "skilling"
    ],
    "sector": "Education",
    "stage": "announced",
    "n_sources": 1,
-   "also_reported_by": []
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "योगी सरकार का कौशल महोत्सव कल, AI क्विज और तकनीकी प्रतियोगिताओं में दम दिखाएंगे विद्यार्थी | News Track..."
+  },
+  {
+   "id": "Rcc8471a3",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "National workshop on AI-based online curriculum creation at BBAU on December 17-18! Teachers nationwide can participate",
+   "summary": "National workshop on AI-based online curriculum creation at BBAU on December 17-18! Teachers nationwide can participate",
+   "source": "The Lucknow Tribune",
+   "url": "https://thelucknowtribune.com/national-workshop-on-ai-based-online-course-creation-to-be-held-at-bbau-on-december-17-18-educators-from-across-the-country-can-participate/",
+   "image": "",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बीबीएयू में एआई आधारित ऑनलाइन पाठ्यक्रम निर्माण पर राष्ट्रीय कार्यशाला 17-18 दिसंबर को! देशभर के शिक्षक ले सकेंगे हिस्सा"
+  },
+  {
+   "id": "R8d38dd17",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Bagru Murder Case: Decapitated body found in ruin; police took help of AI for identification, in surrounding police stations...",
+   "summary": "Bagru Murder Case: Decapitated body found in ruin; police took help of AI for identification, in surrounding police stations...",
+   "source": "News18 Hindi",
+   "url": "https://hindi.news18.com/news/rajasthan/jaipur-bagru-murder-case-jaipur-police-have-used-ai-to-get-help-recognition-unidentified-body-ws-k-11045878.html",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Bagru Murder Case: खंडहर में मिला था सिर कटा शव; पहचान के लिए पुलिस ने लिया AI का सहारा, आसपास के थानों में..."
+  },
+  {
+   "id": "Rfd030197",
+   "date": "2026-12-10",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Haldwani NCW Chief Vijaya Rahatkar discusses women's safety and AI awareness",
+   "summary": "राष्ट्रीय महिला आयोग (एनसीडब्ल्यू) की अध्यक्ष विजया रहाटकर ने गुरुवार को उत्तराखंड के हल्द्वानी में महिलाओं से जुड़े मुद्दों पर जनसुनवाई की। इस दौरान उन्होंने कानून-व्यवस्था से जुड़े अधिकारियों को...",
+   "source": "दैनिक भास्कर हिन्दी",
+   "url": "https://www.bhaskarhindi.com/other/hindi-haldwani-ncw-chief-vijaya-rahatkar-discusses-women-security-ai-awareness-20261210150003-1404529",
+   "image": "https://d2lnbwhcsmj8tp.cloudfront.net/images/202612104041961.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हल्द्वानी एनसीडब्ल्यू प्रमुख विजया रहाटकर ने महिलाओं की सुरक्षा और एआई जागरूकता पर की चर्चा"
   },
   {
    "id": "R682b9289",
@@ -2050,6 +2222,69 @@ window.TRACKER_DATA = {
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "R996a75c2",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Filed a complaint in Andhra? New AI portal promises a 10-working-day resolution timeline",
+   "summary": "Andhra sets 10-working-day deadline for grievance redressal via new AI portal MMATRIX…",
+   "source": "NewsMeter",
+   "url": "https://newsmeter.in/tech-startups/filed-a-complaint-in-andhra-new-ai-portal-promises-a-10-working-day-resolution-timeline-780946",
+   "image": "https://newsmeter.in/h-upload/2026/12/09/449484-whatsapp-image-2026-12-09-at-165303.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rcfea400d",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Tamil Nadu",
+   "title": "Tamil Nadu releases draft curriculum on AI, robotics for Classes 6 to 10; invites public feedback",
+   "summary": "Tamil Nadu Education Minister Rajmohan has released the draft TN-SPARK curriculum on AI, robotics and digital learning for Classes 6 to 10, inviting public feedback.",
+   "source": "Careers360",
+   "url": "https://news.careers360.com/tamil-nadu-releases-tn-spark-ai-robotics-digital-learning-draft-curriculum-schools-classes-6-to-10-public-feedback-tn-arivu-in-2027",
+   "image": "https://cache.careers360.mobi/media/article_images/2026/12/9/tamil-nadu-releases-tn-spark-ai-robotics-digital-learning-draft-curriculum-classes-6-to-10-public-feedback-featured-image.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "regulation_ethics"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Reb3a620b",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "SETL GScale Energy MoU Telangana AI Datacenter Investment",
+   "summary": "Standard Engineering Technology (NSE:SETL) subsidiary GScale Energy signs Rs 1,000 crore MoU with Telangana for AI datacenter manufacturing.",
+   "source": "Kalkine India",
+   "url": "https://www.kalkine.co.in/article/announcements/standard-engineering-technology-nsesetl-did-gscale-sign-a-rs-1000-cr-mou-with-telangana",
+   "image": "https://www.kalkine.co.in",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "decided",
+   "n_sources": 4,
+   "also_reported_by": [
+    "Multibagg AI",
+    "Sahi",
+    "varindia"
+   ]
   },
   {
    "id": "R4559557e",
@@ -2137,6 +2372,114 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "mr",
    "title_original": "100th Marathi Sahitya Sammelan: शंभराव्या मराठी साहित्य संमेलनात एआय, विज्ञान, शेती आणि दुष्काळावर होणार मंथन"
+  },
+  {
+   "id": "R6d365ea3",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Kishanganj: Jeevika Didis given AI training",
+   "summary": "किशनगंज के ठाकुरगंज स्थित चुरली में जीविका और प्रोजेक्ट पोटेंशियल ने जीविका दीदियों के लिए दो दिवसीय आवासीय प्रशिक्षण आयोजित किया। जिले के सातों प्रखंडों की 70 दीदियों ने एआई टूल्स के इस्तेमाल और डिजिटल लाइब्रेरी संचालन की चुनौतियों पर प्रशिक्षण लिया। इन पुस्तकालयों से ग्रामीण…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/bihar/bhagalpur/kishanganj-jeevika-women-receive-ai-tools-training-for-digital-libraries-201796818080463.amp.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/smart/2025/08/27/1600x900/logo/bhagalpur_1756328307145_1756328312024.png",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "किशनगंज: जीविका दीदियों को मिला एआई का प्रशिक्षण"
+  },
+  {
+   "id": "R8c94351d",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "This government girls school in Khandwa competes with private schools! 4 modern labs, from AI to beauty-health...",
+   "summary": "This government girls school in Khandwa competes with private schools! 4 modern labs, from AI to beauty-health...",
+   "source": "News18 Hindi",
+   "url": "https://hindi.news18.com/amp/news/madhya-pradesh/khandwa-maharani-laxmibai-girls-school-rivals-private-schools-modern-laboratories-ai-health-education-local18-11044945.html",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "खंडवा का यह सरकारी गर्ल्स स्कूल देता है प्राइवेट स्कूलों को टक्कर! 4 आधुनिक लैब, AI से लेकर ब्यूटी-हेल्थ की..."
+  },
+  {
+   "id": "Rcc05ddc7",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Photo created using AI to identify headless body: Probable face of corpse created for the first time in Rajasthan; found in Bagru",
+   "summary": "Bagru police uses AI technology to identify headless body victim in Jaipur.",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/bagru-police-uses-ai-identify-headless-body-jaipur-murder-case-139935756.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/09/cover16__7_1796815016924.gif",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "सिर-कटी लाश की पहचान के लिए AI से बनाई फोटो: राजस्थान में पहली बार बनाया शव का संभावित चेहरा; बगरू में मिली..."
+  },
+  {
+   "id": "Raec7ec63",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Kumbh: AI cameras to prevent human-wildlife conflict, awaiting budget",
+   "summary": "देहरादून। कुंभ मेला-2027 के दौरान मानव-वन्यजीव संघर्ष की रोकथाम के लिए राजाजी टाइगर रिजर्व और हरिद्वार वन प्रभाग में…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/dehradun/ai-cameras-to-prevent-human-wildlife-conflict-dehradun-news-c-5-hld1006-1129066-2026-12-09",
+   "image": "https://staticimg.amarujala.com/assets/images/2021/10/13/dehradun_1634126026.jpeg?w=1200&dpr=1.0",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "deployment",
+    "funding_budget"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "कुंभ : एआई कैमरों से रुकेगा मानव वन्यजीव संघर्ष, बजट का इंतजार"
+  },
+  {
+   "id": "R7368d248",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "AI Training: Balrampur women taking training in Mumbai, Collector calls it a matter of pride",
+   "summary": "Balrampur women AI Training: बलरामपुर व रामचंद्रपुर विकासखंड के स्व-सहायता गु्रप से जुड़ी 2 महिलाएं ले रही हैं 15 दिवसीय प्रशिक्षण, कलेक्टर ने दोनों के सुपरवाइजर के पद पर चुने जाने पर की सराहना…",
+   "source": "Patrika News",
+   "url": "https://www.patrika.com/amp/balrampur-chattisgarh-news/balrampur-women-taking-ai-training-in-mumbai-21170364",
+   "image": "https://cms.patrika.com/wp-content/uploads/2026/12/AI-Training.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "AI Training: एआई की दुनिया में बलरामपुर की दीदियों की उड़ान, मुंबई में ले रहीं ट्रेनिंग, कलेक्टर बोलीं- यह गर्व की बात"
   },
   {
    "id": "Rf1864ab2",
@@ -2393,9 +2736,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 4,
    "also_reported_by": [
-    "The Hans India"
+    "The Hans India",
+    "Cityairnews",
+    "The Times of India"
    ]
   },
   {
@@ -2818,25 +3163,6 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
-   "id": "R7c0e6963",
-   "date": "2026-12-07",
-   "date_precision": "day",
-   "state": "Karnataka",
-   "title": "Bengaluru AI university gets Karnataka government framework",
-   "summary": "The Bengaluru AI university framework outlines public courses, research centres, governance and funding powers after Karnataka Cabinet approval.",
-   "source": "Urban Acres",
-   "url": "https://urbanacres.in/karnataka-unveils-framework-ua75ad837b9babd254/",
-   "image": "https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-329388.webp",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy"
-   ],
-   "sector": "Education",
-   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -3747,7 +4073,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 22,
+   "n_sources": 23,
    "also_reported_by": [
     "Kashish News",
     "FirstBihar",
@@ -3769,7 +4095,8 @@ window.TRACKER_DATA = {
     "knewsindia.in",
     "GK Today",
     "Howl.Link",
-    "ABP News"
+    "ABP News",
+    "India Today"
    ]
   },
   {
@@ -4653,7 +4980,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 28,
+   "n_sources": 32,
    "also_reported_by": [
     "ThePrint",
     "www.thesamaja.com",
@@ -4681,7 +5008,11 @@ window.TRACKER_DATA = {
     "Deccan Herald",
     "The New Indian Express",
     "PropNewsTime",
-    "The Hindu"
+    "YourStory.com",
+    "The Indian Express",
+    "The Hindu",
+    "Convergence Now",
+    "Ceylon Daily News"
    ]
   },
   {
@@ -7405,25 +7736,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "Rc92168ef",
-   "date": "2026-11-26",
-   "date_precision": "day",
-   "state": "Mizoram",
-   "title": "IRRI Explores Strategic Collaboration With Government Of Mizoram To Promote Regenerative And Climate-resilient Agriculture",
-   "summary": "IRRI Explores Strategic Collaboration With Government Of Mizoram To Promote Regenerative And Climate-resilient Agriculture…",
-   "source": "Global Agriculture",
-   "url": "https://www.global-agriculture.com/ag-tech-research-news/irri-explores-strategic-collaboration-with-government-of-mizoram-to-promote-regenerative-and-climate-resilient-agriculture/",
-   "image": "https://www.global-agriculture.com/wp-content/uploads/2026/11/IRRI-Explores-Strategic-Collaboration-With-Government-Of-Mizoram-To-Promote-Regenerative-And-Climate-resilient-Agriculture.jpg",
-   "category": "partnership",
-   "tags": [
-    "partnership"
-   ],
-   "sector": "Agriculture",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "Ra6dc41e0",
    "date": "2026-11-26",
    "date_precision": "day",
@@ -7974,6 +8286,27 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "Rc5d73a77",
+   "date": "2026-11-25",
+   "date_precision": "day",
+   "state": "Mizoram",
+   "title": "IRRI explores strategic collaboration with Government of Mizoram to promote regenerative and climate-resilient agriculture | International Rice Research Institute",
+   "summary": "The proposed pilot project aims to transform farming systems, enhance productivity, and strengthen farmers' livelihoods across the Indian state.",
+   "source": "International Rice Research Institute (IRRI)",
+   "url": "https://www.irri.org/news-and-events/news/irri-explores-strategic-collaboration-government-mizoram-promote-regenerative",
+   "image": "https://www.irri.org/sites/default/files/2026-11/irri-explores-strategic-collaboration-with-government-of-mizoram-to-promote-regenerative-and-climate-resilient-agriculture-banner.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership"
+   ],
+   "sector": "Agriculture",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Global Agriculture"
+   ]
   },
   {
    "id": "R68354961",
@@ -27905,26 +28238,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R8ecd0900",
-   "date": "2026-09-07",
-   "date_precision": "day",
-   "state": "Karnataka",
-   "title": "Karnataka AI University sets education roadmap",
-   "summary": "The committee, chaired by Infosys co-founder and Axilor Ventures chairman Kris Gopalakrishnan and co-chaired by IT-BT and Science and Technology Department secretary Dr N Manjula, discussed a phased...",
-   "source": "The Hans India",
-   "url": "https://www.thehansindia.com/news/cities/bengaluru/karnataka-ai-university-sets-education-roadmap-1118935",
-   "image": "https://assets.thehansindia.com/h-upload/2026/09/07/1699187-karnataka.jpg",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy",
-    "infrastructure"
-   ],
-   "sector": "Education",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "Re71562c3",
    "date": "2026-09-07",
    "date_precision": "day",
@@ -28372,13 +28685,14 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "ET Education",
     "ANI News",
     "BusinessLine",
     "The Siasat Daily",
     "Deccan Herald",
+    "The Hans India",
     "YourStory.com"
    ]
   },
@@ -29628,6 +29942,7 @@ window.TRACKER_DATA = {
    "stage": "decided",
    "n_sources": 15,
    "also_reported_by": [
+    "ET Government",
     "ET CIO",
     "GK Today",
     "Republic World",
@@ -29636,7 +29951,6 @@ window.TRACKER_DATA = {
     "The Hindu",
     "NDTV",
     "The Indian Express",
-    "ET Government",
     "ET Education",
     "Biltrax Media",
     "The Financial Express",
@@ -31094,10 +31408,10 @@ window.TRACKER_DATA = {
     "Siliconindia",
     "ET Enterprise AI",
     "indiagazette.com",
+    "ANI News",
     "Tripura Chronicle",
     "ET Government",
     "Economic Times",
-    "ANI News",
     "Awaz The Voice",
     "Ahmedabad Mirror"
    ]
@@ -34752,9 +35066,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "The Pioneer",
+    "Metro Vaartha",
     "GK Today",
     "Utkarsh Classes",
     "BusinessLine"
@@ -51126,25 +51441,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R1b3d135b",
-   "date": "2026-04-18",
-   "date_precision": "day",
-   "state": "Madhya Pradesh",
-   "title": "Madhya Pradesh Govt Launches AI & FinTech Certificate Courses in 68 Colleges for 2026-27",
-   "summary": "MP govt launches AI and FinTech courses in 68 colleges with IIT Delhi to boost youth skills, digital learning, and job opportunities.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/news/mp-ai-fintech-courses-68-colleges-iit-delhi-2026-198779/",
-   "image": "https://indianmasterminds.com/wp-content/uploads/2025/11/mohan-3.jpg",
-   "category": "skilling",
-   "tags": [
-    "skilling"
-   ],
-   "sector": "Education",
-   "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "Rf4e7c26f",
    "date": "2026-04-18",
    "date_precision": "day",
@@ -51883,6 +52179,27 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "Rfe1b5349",
+   "date": "2026-04-11",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Madhya Pradesh Introduces AI And FinTech Certificate Courses In 68 Colleges",
+   "summary": "Madhya Pradesh Introduces AI And FinTech Certificate Courses In 68 Colleges",
+   "source": "NDTV",
+   "url": "https://www.ndtv.com/education/madhya-pradesh-introduces-fintech-certificate-courses-in-68-colleges-starting-this-academic-session-11343967",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Indian Masterminds"
+   ]
   },
   {
    "id": "Rc8e73d05",
@@ -56535,6 +56852,26 @@ window.TRACKER_DATA = {
    "category": "deployment",
    "tags": [
     "deployment"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R490d1982",
+   "date": "2026-03-02",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "CM Unveils Haryana Budget With Agri Discom, AI Mission, Rs 500 Cr City Fund",
+   "summary": "Haryana Budget 2026–27: CM Nayab Singh Saini announces Rs 2.23 lakh crore outlay, Agri DISCOM, AI training, climate fund and infrastructure push.",
+   "source": "BW Businessworld",
+   "url": "https://www.businessworld.in/article/cm-unveils-haryana-budget-with-agri-discom-ai-mission-rs-500-cr-city-fund-595791",
+   "image": "https://static.businessworld.in/nayab singh saini_20260302160116_ogImage_37.png",
+   "category": "funding_budget",
+   "tags": [
+    "funding_budget",
+    "strategy_policy"
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
@@ -70125,12 +70462,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "Swarajya",
     "ET Enterprise AI",
     "Indian Masterminds",
     "PIB",
+    "www.pib.gov.in",
     "pib.gov.in",
     "GK Today"
    ]
@@ -91217,12 +91555,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "announced",
-   "n_sources": 6,
+   "n_sources": 7,
    "also_reported_by": [
     "NENow.in",
     "ET Government",
     "NDTV",
     "IndiaAI",
+    "The Sentinel - of this Land, for its People",
     "ET TravelWorld"
    ]
   },
