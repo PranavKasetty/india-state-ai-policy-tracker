@@ -288,9 +288,10 @@
  "Jharkhand": {
   "ai_policy": {
    "status": "announced",
-   "text": "Draft Jharkhand AI Policy 2026 unveiled",
+   "text": "Draft Jharkhand AI Policy 2026 and AI Vision-2050 roadmap unveiled",
    "cites": [
     "R93418e63",
+    "R927ec078",
     "R7694c76a"
    ]
   },
@@ -310,14 +311,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 23 crore AI Centre of Excellence approved in Palamu",
+   "text": "Rs 23 crore AI Centre of Excellence approved at Palamu engineering college",
    "cites": [
     "Re6d71311"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "aca597e612a6",
-  "generated_at": "2026-12-12T14:52+00:00"
+  "input_hash": "23b0beda56f8",
+  "generated_at": "2026-12-13T13:52+00:00"
  },
  "Karnataka": {
   "ai_policy": {
@@ -327,30 +328,30 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "AI Committee for Ethical Use of AI in Governance formed",
+   "text": "AI Committee for ethical use of AI in governance formed in 2026",
    "cites": [
     "R9b3c768e"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 997.50 crore approved by Cabinet for BRAINZ AI innovation zone",
+   "text": "Rs 997.50 crore approved for Bengaluru Robotics and AI Innovation Zone (BRAINZ)",
    "cites": [
     "Recdfe018"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Karnataka Artificial Intelligence University Bill 2026 approved for Bengaluru",
+   "text": "India's first government-run AI University opened in Bengaluru in 2026",
    "cites": [
+    "Rcdabce51",
     "R8f051072",
-    "Recdfe018",
-    "R4c21df74"
+    "Recdfe018"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "e734eb3625c1",
-  "generated_at": "2026-12-12T14:53+00:00"
+  "input_hash": "42181d95b99f",
+  "generated_at": "2026-12-13T13:54+00:00"
  },
  "Kerala": {
   "ai_policy": {
@@ -506,8 +507,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "0113d5046a7d",
-  "generated_at": "2026-11-30T08:35+00:00"
+  "input_hash": "69b53de2f469",
+  "generated_at": "2026-12-13T13:55+00:00"
  },
  "Mizoram": {
   "ai_policy": {
@@ -629,7 +630,7 @@
  "Rajasthan": {
   "ai_policy": {
    "status": "done",
-   "text": "Rajasthan AI-ML Policy 2026 approved and launched",
+   "text": "Rajasthan AI-ML Policy 2026 approved by cabinet and launched in January 2026",
    "cites": [
     "R6a6bee70",
     "Rb81332ff"
@@ -642,7 +643,7 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 35 crore for AI-powered energy portfolio management system",
+   "text": "Rs 35 crore approved for AI-powered energy portfolio management system",
    "cites": [
     "R84a8a61a",
     "R5af2b318"
@@ -656,8 +657,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "60d816b02e9c",
-  "generated_at": "2026-12-11T15:24+00:00"
+  "input_hash": "f8c1812d1510",
+  "generated_at": "2026-12-13T13:57+00:00"
  },
  "Sikkim": {
   "ai_policy": {
@@ -791,37 +792,38 @@
  "Uttar Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "UP Artificial Intelligence Mission approved by state Cabinet in 2026",
+   "text": "UP Artificial Intelligence Mission approved by state cabinet in 2026",
    "cites": [
-    "Rb312992b"
+    "Rb312992b",
+    "R297b1b1d"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Two committees formed for university AI policy and implementation (2026)",
+   "text": "Two committees formed in 2026 for AI policy and university implementation",
    "cites": [
     "R7e3f0b21"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 2,000 crore UP AI Mission cleared by Cabinet in 2026",
+   "text": "Rs 512 crore approved in 2026 for UPSDC 2.0 AI data centre",
    "cites": [
-    "R297b1b1d",
-    "Rb312992b",
-    "R77645065"
+    "R0d14ec0d",
+    "R183bb993"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "69.52-acre robotics and AI park in Greater Noida approved by Cabinet (2026)",
+   "text": "UPSDC 2.0 AI data centre in Lucknow approved by cabinet in 2026",
    "cites": [
-    "Rb1cbd4df"
+    "R0d14ec0d",
+    "R183bb993"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "20ea96a59b22",
-  "generated_at": "2026-12-12T14:55+00:00"
+  "input_hash": "ed688ba154c5",
+  "generated_at": "2026-12-13T13:58+00:00"
  },
  "Uttarakhand": {
   "ai_policy": {
