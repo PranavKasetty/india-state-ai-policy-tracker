@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-15T20:16:01+00:00",
+  "generated_at": "2026-12-16T11:56:24+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-15",
+  "period_end": "2026-12-16",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1292,14 +1292,14 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Indian AI Research Organization (IAIRO) SPV established in 2026",
+     "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
      "cites": [
       "Ra9ed9573"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "AI infrastructure and security allocations in 2026-27 state budget",
+     "text": "AI security upgrade and AI infrastructure funded in 2026-27 state budget",
      "cites": [
       "Rf2c1bca3",
       "R95877a42"
@@ -1475,7 +1475,7 @@ window.TRACKER_DATA = {
    "Madhya Pradesh": {
     "ai_policy": {
      "status": "done",
-     "text": "Madhya Pradesh State AI Mission launched in 2026",
+     "text": "State AI Mission launched in 2026 with predictive governance focus",
      "cites": [
       "R1f2ae7f3",
       "Rd4a8d7a0",
@@ -1494,11 +1494,11 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "AI labs set up in government schools in Damoh and Khandwa",
+     "text": "AI labs opened in government schools and approved for 14 districts",
      "cites": [
       "R083c59bf",
       "R38e59b75",
-      "R8c94351d"
+      "R6748f1e9"
      ]
     }
    },
@@ -1943,23 +1943,150 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
-   "id": "R4e6e25ab",
-   "date": "2026-12-15",
+   "id": "R6f780d23",
+   "date": "2026-12-16",
    "date_precision": "day",
-   "state": "Andhra Pradesh",
-   "title": "AP govt launches AI agent ‘SHIGRA’. It converts complaints into time-bound tasks, monitors action",
-   "summary": "CM Naidu, Dy CM Kalyan also launched ‘legal AI stack’ app, which uses AI to analyse pending court cases, assist officials in drafting petitions, speeds up filing of counter-affidavits.",
-   "source": "ThePrint",
-   "url": "https://theprint.in/india/governance/ap-govt-launches-ai-agent-shigra-it-converts-complaints-into-time-bound-tasks-monitors-action/3127440/",
-   "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/Chandrababu-Shigra.jpg",
+   "state": "Assam",
+   "title": "Assam launches project ASPIRE with live classes, AI support; 32,000 students to benefit",
+   "summary": "The initiative, implemented with Samagra Shiksha and Physics Wallah, will provide recorded lessons, mock tests, live classes and AI-powered academic assistance…",
+   "source": "The Assam Tribune",
+   "url": "https://assamtribune.com/assam/assam-launches-project-aspire-with-live-classes-ai-support-32000-students-to-benefit-1623970",
+   "image": "https://assamtribune.com/h-upload/2026/12/16/1814837-hzlrmmrauaatjxr.jfif",
    "category": "deployment",
    "tags": [
-    "deployment"
+    "deployment",
+    "skilling"
    ],
-   "sector": "Revenue & citizen services",
+   "sector": "Education",
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "R911d42cc",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "AI Revolution: Gujarat Targets Intelligent Governance, 7.5 GW Data Centre Capacity",
+   "summary": "Bhupendra Patel inaugurates Gujarat AI Summit at GIFT City, announces AI-driven governance, five lakh AI training target and 7.5 GW data centre capacity.",
+   "source": "The Blunt Times",
+   "url": "https://theblunttimes.in/ai-revolution-gujarat-targets-intelligent-governance-7-5-gw-data-centre-capacity/79346/",
+   "image": "https://theblunttimes.in/wp-content/uploads/2026/12/gujarataisummmit.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R9b655e04",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UP Board New Courses 2026: 11 Tech Courses for Class 9-12, Including Drone, Robotics, 3D Printing & AR/VR",
+   "summary": "The UP Board plans 11 new-age tech courses for classes 9 to 12, covering 3D printing, drones, robotics, and VR/AR.",
+   "source": "Jagran Josh",
+   "url": "https://www.jagranjosh.com/news/up-board-new-courses-2026-11-tech-courses-for-class-912-including-drone-robotics-3d-printing-arvr-189526",
+   "image": "https://img.jagranjosh.com/images/2026/12/16/article/image/UP-Board--1797408662267.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Prabhat Khabar"
+   ]
+  },
+  {
+   "id": "Rf20718b6",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "MeitY sets up IGNITE incubation centre in Dehradun to support AI, IoT and automation startups",
+   "summary": "Spread across 5,000 square feet, the facility houses a 2,500-square-foot plug-and-play incubation space with high-speed internet, conference rooms and meeting facilities.",
+   "source": "Zee Business",
+   "url": "https://www.zeebiz.com/startups/news-meity-sets-up-ignite-incubation-centre-in-dehradun-to-support-ai-iot-and-automation-startups-407141",
+   "image": "https://cdn.zeebiz.com/sites/default/files/2026/12/16/419649-startups.png",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R9f32d711",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Special 402 to strike down addiction in Madhya Pradesh, monitoring via AI tech, special centres in 8 cities",
+   "summary": "एमपी में एंटी नारकोटिक्स टास्क फोर्स के गठन को कैबिनेट की मंजूरी.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/hi/state/402-member-special-anti-narcotics-task-force-to-formed-in-madhya-pradesh-to-end-drug-trade-mps26121506165",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/16-12-2026/1200-675-28353731-thumbnail-16x9-drugs.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "मध्य प्रदेश में नशे पर प्रहार करेंगे स्पेशल 402, AI तकनीक से होगी मॉनिटरिंग, 8 शहरों में बनेंगे विशेष केन्द्र"
+  },
+  {
+   "id": "R86f21676",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Jaipur: Rajasthan Police to now take help of forensic university in investigating AI and deepfake related crimes",
+   "summary": "राजस्थान पुलिस ने साइबर अपराधों की रोकथाम और जांच को आधुनिक तकनीक से मजबूत करने के लिए नेशनल फॉरेंसिक साइंस यूनिवर्सिटी…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/rajasthan/jaipur/rajasthan-police-partners-with-forensic-university-to-tackle-cybercrime-and-deepfakes-2026-12-16",
+   "image": "https://staticimg.amarujala.com/assets/images/2026/12/16/rajasthan-police-partners-with-forensic-university_35949546657fbf33bafe2289ded0cb09.jpeg?w=1200&dpr=1.0",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "जयपुर: राजस्थान पुलिस अब एआई और डीपफेक से जुड़े अपराधों की जांच में लेगी फॉरेंसिक यूनिवर्सिटी की मदद"
+  },
+  {
+   "id": "Rc4764ee1",
+   "date": "2026-12-16",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Devendra Fadnavis: Nirbhaya squads under strict watch of AI-based tracking for women's safety",
+   "summary": "मुख्यमंत्री देवेंद्र फडणवीस; महिला सुरक्षेसाठी मुंबईला अडीचशे कोटींचा निधी वितरित…",
+   "source": "Prahaar.in",
+   "url": "https://www.prahaar.in/2026/12/16/ai-based-tracking-to-keep-a-close-watch-on-nirbhaya-squads-for-womens-safety/",
+   "image": "https://www.prahaar.in/rppl/wp-content/uploads/2026/12/Devendra-Fadnavis-2-768x432.png",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "strategy_policy"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Devendra Fadnavis : महिलांच्या सुरक्षेसाठी निर्भया पथकांवर 'एआय' आधारित ट्रॅकिंगची करडी नजर"
   },
   {
    "id": "R94e7d23c",
@@ -2036,10 +2163,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "Mena FN",
-    "EdexLive"
+    "EdexLive",
+    "The Hawk"
    ]
   },
   {
@@ -2106,6 +2234,29 @@ window.TRACKER_DATA = {
    ]
   },
   {
+   "id": "Rf8b2b1ef",
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Patna Municipal Corporation Approves Five Proposals in Board Meeting; AI-Based Monitoring Of Waste Management Gets Nod",
+   "summary": "The Patna Municipal Corporation (PMC) has unanimously approved five proposals aimed at improving basic civic amenities, strengthening drinking water…",
+   "source": "Patna Press",
+   "url": "https://patnapress.com/patna-municipal-corporation-approves-five-civic-projects-ai-waste-monitoring/",
+   "image": "https://patnapress.com/wp-content/uploads/2026/12/Patna-PMC-Boarding-Meeting.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "decided",
+   "n_sources": 4,
+   "also_reported_by": [
+    "FirstBihar",
+    "Kashish News",
+    "livecities.news"
+   ]
+  },
+  {
    "id": "R9f19608f",
    "date": "2026-12-15",
    "date_precision": "day",
@@ -2121,33 +2272,37 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 2,
+   "also_reported_by": [
+    "Prabhat Khabar"
+   ],
    "lang": "hi",
    "title_original": "यूपी में हाईवे की एलईडी लाइटें एआई प्रणाली से होंगी नियंत्रित, रात में सफर होगा सुरक्षित और स्मार्ट"
   },
   {
-   "id": "R17aa33a2",
+   "id": "R0b686a3c",
    "date": "2026-12-15",
    "date_precision": "day",
    "state": "Uttar Pradesh",
-   "title": "UP PGT Exam-2026: Day 1 peaceful, transparent across 17 districts, closely monitored by AI cameras",
-   "summary": "उत्तर प्रदेश शिक्षा सेवा चयन आयोग द्वारा आयोजित प्रवक्ता पीजीटी भर्ती परीक्षा-2026 का पहला दिन 17 जिलों में शांतिपूर्ण और नकलविहीन संपन्न हुआ। एआई इंटीग्रेटेड कंट्रोल कमांड रूम की निगरानी में कुल 77.",
-   "source": "Head Topics",
-   "url": "https://in.headtopics.com/news/23512370234623678424-90767033",
-   "image": "https://i.headtopics.com/images/2026/12/15/jagrannews/23512370234623678424-23512370234623678424-CFB59B35FE8D22C65CFA5C482E31FD77-16x9.webp",
+   "title": "UP PGT Exam 2026: PGT recruitment exam begins today, AI cameras to watch 4.18 lakh candidates",
+   "summary": "उत्तर प्रदेश में प्रवक्ता (PGT) भर्ती परीक्षा आज से शुरू हो रही है। 4.18 लाख अभ्यर्थी 17 जिलों के 239 परीक्षा केंद्रों पर परीक्षा देंगे। नकल रोकने के लिए थ्री लेयर चेकिंग, बायोमेट्रिक, आई स्कैनिंग और AI कैमरों से निगरानी की व्यवस्था की गई है।…",
+   "source": "Amrit Vichar",
+   "url": "https://www.amritvichar.com/special-note/campus/education/strict-monitoring-through-ai-cameras-regarding-up-pgt-recruitment-exam/article-602354",
+   "image": "https://www.amritvichar.com/media-webp/c600x315/2026-12/up-pgt.png",
    "category": "deployment",
    "tags": [
     "deployment"
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 4,
    "also_reported_by": [
-    "Jagran"
+    "Head Topics",
+    "Jagran",
+    "inanews.org"
    ],
    "lang": "hi",
-   "title_original": "यूपी पीजीटी परीक्षा-2026: पहले दिन 1.63 लाख से अधिक अभ्यर्थियों ने दी परीक्षा, एआई कैमरों से रही पैनी नजर - up pgt 2026 exam day 1 peaceful transparent in 17 districts"
+   "title_original": "UP PGT Exam 2026: पीजीटी भर्ती परीक्षा का आज से आगाज, 4.18 लाख अभ्यर्थियों पर AI कैमरों की नजर"
   },
   {
    "id": "R1de8b564",
@@ -2171,52 +2326,6 @@ window.TRACKER_DATA = {
    "title_original": "PGT Exam Analysis: रटने का दौर खत्म; AI, स्पेस मिशन और समाजशास्त्र के कई सवालों ने अभ्यर्थियों को चौंकाया"
   },
   {
-   "id": "R120bc30c",
-   "date": "2026-12-15",
-   "date_precision": "day",
-   "state": "Bihar",
-   "title": "Patna Municipal Corporation meeting approves 5 proposals, waste management now to be monitored by AI technology",
-   "summary": "patna nagar nigam meeting sita sahu 5 proposals approved…",
-   "source": "FirstBihar",
-   "url": "https://firstbihar.com/bihar/patna-news/patna-nagar-nigam-meeting-sita-sahu-5-proposals-approved-728728",
-   "image": "https://firstbihar.com/_next/image?url=https%3A%2F%2Fcdn.firstbihar.com%2FFileServer%2Fnews%2Fcover%2FDec2026%2FCoverImage664d020e920c48dd9d6438a582d480c2988.jpg&w=1200&q=75",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Urban & transport",
-   "stage": "decided",
-   "n_sources": 3,
-   "also_reported_by": [
-    "Kashish News",
-    "livecities.news"
-   ],
-   "lang": "hi",
-   "title_original": "पटना नगर निगम की बैठक में 5 प्रस्तावों पर लगी मुहर, अब AI तकनीक से कचरा प्रबंधन की निगरानी"
-  },
-  {
-   "id": "R9ef34c03",
-   "date": "2026-12-15",
-   "date_precision": "day",
-   "state": "Madhya Pradesh",
-   "title": "2027 special for MP youth: Youth Year 2027 roadmap released... Mohan government to connect youth with employment, sports and AI",
-   "summary": "युवा वर्ष का पूरा रोडमैप भोपाल में मुख्यमंत्री निवास पर हुई बैठक में जारी किया गया। मुख्यमंत्री डॉ.",
-   "source": "The Sootr",
-   "url": "https://thesootr.com/state/madhya-pradesh/mp-youth-year-2027-one-lakh-government-jobs-medical-colleges-roadmap/articleshow/136747606.html",
-   "image": "https://staticimg.publishstory.co/thumb/136747606.cms?imgsize=183145&width=1280&height=720&resizemode=8",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy",
-    "skilling"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "MP के युवाओं के लिए 2027 खास: युवा वर्ष 2027 का रोडमैप जारी...रोजगार-खेल और AI से यूथ को जोड़ेगी मोहन सरकार"
-  },
-  {
    "id": "R8b7bbaf1",
    "date": "2026-12-15",
    "date_precision": "day",
@@ -2232,9 +2341,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "New India Abroad"
+    "New India Abroad",
+    "www.jaipurtimes.org"
    ],
    "lang": "hi",
    "title_original": "लीकेज पकड़ने आ रहे हैं AI रोबोट, जयपुर में 12 किमी ट्रायल के बाद सरकार की मंजूरी का इंतजार"
@@ -2262,6 +2372,27 @@ window.TRACKER_DATA = {
    "title_original": "Mahendragarh News: हकेवि महेंद्रगढ़ में ‘कृत्रिम बुद्धिमत्ता और उच्च शिक्षा का भविष्य’ विषय पर छह दिवसीय अल्पकालिक प्रशिक्षण कार्यक्रम का हुआ शुभारंभ"
   },
   {
+   "id": "R01d83a4d",
+   "date": "2026-12-15",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "Jharkhand Paddy Procurement 2026: Live vehicle tracking using AI",
+   "summary": "झारखंड में किसानों के लिए बड़ी खुशखबरी है। खरीफ विपणन वर्ष 2026-27 के तहत 15 दिसंबर से राज्यभर में धान की सरकारी खरीद शुरू हो गई है।…",
+   "source": "Lalluram",
+   "url": "https://lalluram.com/jharkhand-paddy-procurement-2026-paddy-procurement-begins-in-jharkhand-farmers-to-receive-payment-within-48-hours-vehicles-to-be-tracked-live-using-ai/",
+   "image": "https://lalluram.com/wp-content/uploads/2026/12/dhaan-kharid.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Agriculture",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Jharkhand Paddy Procurement 2026: झारखंड में धान खरीद शुरू, किसानों को 48 घंटे में मिलेगा भुगतान; AI से होगी गाड़ियों की लाइव ट्रैकिंग"
+  },
+  {
    "id": "Rc358887f",
    "date": "2026-12-14",
    "date_precision": "day",
@@ -2277,10 +2408,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
-   "n_sources": 9,
+   "n_sources": 11,
    "also_reported_by": [
     "The Week",
     "Urban Acres",
+    "M9.news",
+    "ThePrint",
     "Telugu Times",
     "ET Government",
     "Hindustan Times",
@@ -2616,10 +2749,59 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 2,
+   "also_reported_by": [
+    "Navarashtra"
+   ],
    "lang": "mr",
    "title_original": "BMC News: मुंबईतील 33 मलजल पंपिंग स्टेशन्सची सुधारणा एआय तंत्रज्ञान आधारीत; तब्बल 245 कोटींचा होणार खर्च"
+  },
+  {
+   "id": "R761de787",
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Robots and AI will clean Aligarh, high-tech plan of Municipal Corporation",
+   "summary": "अधिकारियों ने बड़े नालों और सीवर लाइनों की सफाई में इस्तेमाल होने वाली आधुनिक मशीन का डेमो देखा.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/hi/state/in-aligarh-robots-and-ai-will-clean-drains-and-roads-ups26121406957",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/14-12-2026/1200-675-28346121-thumbnail-16x9-ali-aspera.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "अलीगढ़ में रोबोट और AI करेंगे सफाई, नालों से लेकर सड़कों पर नहीं दिखेगी गंदगी, जानिए नगर निगम का हाईटेक प्लान"
+  },
+  {
+   "id": "R762dc781",
+   "date": "2026-12-14",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Yuva Varsh 2027 in MP: youth to get government jobs, AI, startups and employment focus",
+   "summary": "मध्य प्रदेश में 2027 युवा वर्ष के रूप में मनाया जाएगा। एक लाख सरकारी भर्तियां, साल में दो बार MPPSC परीक्षा और हर विधानसभा में खेल स्टेडियम बनाने का लक्ष्य है।…",
+   "source": "Asianet News Hindi",
+   "url": "https://hindi.asianetnews.com/state/madhya-pradesh/yuva-varsh-2027-mohan-yadav-indore-vivekananda-jayanti-national-youth-day-mp-government-jobs-mppsc-exam-sports-stadium-articleshow-fcxmqo1",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01m9ternkc2pa6r4t8wjs64xeb,imgname-yuva-varsh-2027-1797257975404.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "skilling",
+    "funding_budget"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "The Sootr"
+   ],
+   "lang": "hi",
+   "title_original": "Yuva Varsh 2027 में MP के युवाओं को मिलेगी बड़ी सौगात, एक लाख सरकारी नौकरियां-AI-स्टार्टअप और रोजगार पर फोकस"
   },
   {
    "id": "R9fc9a5a2",
@@ -2703,7 +2885,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 22,
+   "n_sources": 26,
    "also_reported_by": [
     "Prabhat Khabar",
     "SMTV India",
@@ -2724,8 +2906,12 @@ window.TRACKER_DATA = {
     "Hindustan Times",
     "ThePrint Hindi",
     "Mathrubhumi English",
+    "ABP News",
+    "NDTV India",
+    "Loktantra19",
     "BW Education",
-    "Indian Masterminds"
+    "Indian Masterminds",
+    "Telegraph India"
    ]
   },
   {
@@ -2922,6 +3108,28 @@ window.TRACKER_DATA = {
    "title_original": "आरजीएचएस में एआई का पहरा, फर्जीवाड़े पर कसेगा शिकंजा; जांचों के खर्च में 80 फीसदी तक कमी"
   },
   {
+   "id": "Raa6e05b4",
+   "date": "2026-12-13",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Mumbai local trains get AI shield! Alerts before service disruption, relief for commuters",
+   "summary": "कृत्रिम बुद्धिमत्ता (एआय) आणि उपग्रह आधारित स्थाननिश्चिती यंत्रणेच्या साहाय्याने ओहरहेड वायरची पाहणी करण्याचा निर्णयनव्या पद्धतीमुळे कामाचा वेग मोठ्या प्रमाणात…",
+   "source": "Navarashtra",
+   "url": "https://www.navarashtra.com/maharashtra/mumbai/mumbai-local-trains-to-get-ai-technology-to-detect-overhead-wire-faults-early-hj",
+   "image": "https://media.assettype.com/navarashtra%2F2026-12-13%2Ffadrwzct%2FMumbai-Local.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Urban & transport",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "मुंबई लोकलला एआयचे कवच! सेवा विस्कळीत होण्याआधीच मिळणार अलर्ट, प्रवाशांना मिळणार मोठा दिलासा"
+  },
+  {
    "id": "Rfbd56e8e",
    "date": "2026-12-12",
    "date_precision": "day",
@@ -3074,7 +3282,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 34,
+   "n_sources": 35,
    "also_reported_by": [
     "Business Upturn",
     "NewsBytes",
@@ -3108,6 +3316,7 @@ window.TRACKER_DATA = {
     "digital terminal",
     "Inshorts",
     "TechGig",
+    "DQ",
     "Communications Today"
    ]
   },
@@ -3515,20 +3724,22 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 21,
+   "n_sources": 23,
    "also_reported_by": [
     "The News Mill",
+    "Lokmat Times",
     "Devdiscourse",
+    "Big News Network.com",
     "Hub News",
     "Syllad",
     "Asianet Newsable",
     "MorungExpress",
     "tennews.in",
-    "Lokmat Times",
     "Eastern Mirror",
     "thehawk.in",
     "The Avenue Mail",
     "EdexLive",
+    "ThePrint",
     "The Times of India",
     "The Sentinel - of this Land, for its People",
     "Magzter",
@@ -14995,7 +15206,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "underway",
-   "n_sources": 8,
+   "n_sources": 9,
    "also_reported_by": [
     "Lokmat News Hindi",
     "CXOToday.com",
@@ -15003,7 +15214,8 @@ window.TRACKER_DATA = {
     "The Tribune",
     "ANI News",
     "Devdiscourse",
-    "Big News Network.com"
+    "Big News Network.com",
+    "indiagazette.com"
    ]
   },
   {
@@ -27006,32 +27218,15 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 5,
+   "n_sources": 7,
    "also_reported_by": [
     "ANI News",
+    "The News Mill",
     "CMO Gujarat",
     "Indian Masterminds",
-    "The Times of India"
+    "The Times of India",
+    "ET Enterprise AI"
    ]
-  },
-  {
-   "id": "R3f7914fd",
-   "date": "2026-09-23",
-   "date_precision": "day",
-   "state": "Gujarat",
-   "title": "Gujarat launches GPU-as-a-Service to boost AI infrastructure",
-   "summary": "Gujarat launches GPU-as-a-Service to boost AI infrastructure",
-   "source": "The News Mill",
-   "url": "https://thenewsmill.com/2026/09/gujarat-launches-gpu-as-a-service-to-boost-ai-infrastructure/",
-   "image": "",
-   "category": "infrastructure",
-   "tags": [
-    "infrastructure"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
   },
   {
    "id": "Reea130d7",
@@ -33320,7 +33515,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 19,
+   "n_sources": 20,
    "also_reported_by": [
     "Rediff MoneyWiz",
     "BusinessLine",
@@ -33336,6 +33531,7 @@ window.TRACKER_DATA = {
     "indiagazette.com",
     "ANI News",
     "Tripura Chronicle",
+    "New India Abroad",
     "ET Government",
     "Economic Times",
     "Awaz The Voice",
@@ -37364,8 +37560,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "Digital Health News"
+   ]
   },
   {
    "id": "Re634b381",
@@ -62771,6 +62969,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R8812007a",
+   "date": "2026-02-07",
+   "date_precision": "day",
+   "state": "Mizoram",
+   "title": "Mizoram Unveils New AI Health App with Mizo Chatbot, Enabling ABHA Registrations & Others",
+   "summary": "Mizoram has launched LushaAI Healthy Luglei, an AI-powered mobile health app featuring a chatbot in the Mizo language, aimed at enhancing health services across the Lunglei district.",
+   "source": "Digital Health News",
+   "url": "https://www.digitalhealthnews.com/mizoram-unveils-new-ai-health-app-with-mizo-chatbot-enabling-abha-registrations-others",
+   "image": "https://d33xmv9j3wn8v0.cloudfront.net/uploads/2026/02/mizoram-unveils-ai-powered-feature.png",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R76c3c1fe",
    "date": "2026-02-07",
    "date_precision": "day",
@@ -65968,9 +66185,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "Press Information Bureau",
+    "Elets eGov",
     "KNN India",
     "ET Government"
    ]
@@ -65991,26 +66209,6 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
-   "id": "Rf8f98f73",
-   "date": "2026-01-12",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "India AI Mission, Uttar Pradesh Government Ink MoU for Data & AI Labs",
-   "summary": "To expand AI education and digital capabilities across Uttar Pradesh, an MoU was signed between the India AI Mission and the Government of Uttar Pradesh at the Uttar Pradesh AI & Health Innovation Conference, held on Monday in Lucknow.",
-   "source": "Elets eGov",
-   "url": "https://egov.eletsonline.com/2026/01/india-ai-mission-uttar-pradesh-government-ink-mou-for-data-ai-labs/",
-   "image": "https://egov.eletsonline.com/wp-content/uploads/2026/01/MoU-2.jpg",
-   "category": "partnership",
-   "tags": [
-    "partnership",
-    "infrastructure"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -95092,6 +95290,27 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "Ra74654f9",
+   "date": "2023-05-23",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "AI to be part of governance in Gujarat",
+   "summary": "“Government is keen to adopt new technology to bring efficiency and transparency to state administration,” Gujarat health minister Rushikesh Patel said.",
+   "source": "ET Government",
+   "url": "https://government.economictimes.indiatimes.com/news/governance/ai-to-be-part-of-governance-in-gujarat/100413457?next=1",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-100413457,imgsize-29926,width-1200,height=627,overlay-etgovernment,resizemode-75/news/governance/ai-to-be-part-of-governance-in-gujarat.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "IndiaAI"
+   ]
+  },
+  {
    "id": "Rf027d251",
    "date": "2023-05-21",
    "date_precision": "day",
@@ -95107,11 +95326,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 3,
-   "also_reported_by": [
-    "ET Government",
-    "IndiaAI"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rd968a8ab",

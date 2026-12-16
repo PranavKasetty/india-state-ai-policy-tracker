@@ -188,21 +188,21 @@
  "Gujarat": {
   "ai_policy": {
    "status": "done",
-   "text": "Action Plan for AI implementation approved by CM in 2025",
+   "text": "Action Plan for AI implementation approved by Chief Minister in 2025",
    "cites": [
     "Rf50fa7d9"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV established in 2026",
+   "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "AI infrastructure and security allocations in 2026-27 state budget",
+   "text": "AI security upgrade and AI infrastructure funded in 2026-27 state budget",
    "cites": [
     "Rf2c1bca3",
     "R95877a42"
@@ -218,8 +218,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "b0b7baf2643e",
-  "generated_at": "2026-12-15T19:52+00:00"
+  "input_hash": "9531123c2939",
+  "generated_at": "2026-12-16T11:50+00:00"
  },
  "Haryana": {
   "ai_policy": {
@@ -392,7 +392,7 @@
  "Madhya Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "Madhya Pradesh State AI Mission launched in 2026",
+   "text": "State AI Mission launched in 2026 with predictive governance focus",
    "cites": [
     "R1f2ae7f3",
     "Rd4a8d7a0",
@@ -411,16 +411,16 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI labs set up in government schools in Damoh and Khandwa",
+   "text": "AI labs opened in government schools and approved for 14 districts",
    "cites": [
     "R083c59bf",
     "R38e59b75",
-    "R8c94351d"
+    "R6748f1e9"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "ac412a36212d",
-  "generated_at": "2026-12-15T19:57+00:00"
+  "input_hash": "4f9bc76495f2",
+  "generated_at": "2026-12-16T11:51+00:00"
  },
  "Maharashtra": {
   "ai_policy": {
