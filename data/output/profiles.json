@@ -91,14 +91,14 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved by state government",
+   "text": "Bihar AI Policy 2026 approved to promote sovereign AI, data centres and training",
    "cites": [
     "R493cca37"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Special AI cells planned in every district for land-revenue work",
+   "text": "Special AI cell announced in every district for land-revenue work",
    "cites": [
     "Ra3ee576b"
    ]
@@ -113,19 +113,20 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence approved by state government",
+   "text": "State government approved AI Centre of Excellence; IIT Patna AI Centre inaugurated",
    "cites": [
-    "R7b37b9dd"
+    "R7b37b9dd",
+    "R84fb3127"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "19d1cb3456b4",
-  "generated_at": "2026-12-17T05:57+00:00"
+  "input_hash": "cc8867f25c21",
+  "generated_at": "2026-12-18T05:42+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved and launched in 2026",
+   "text": "Chhattisgarh AI Mission approved and launched with Rs 500 crore outlay",
    "cites": [
     "R7cc53f61",
     "R35468c34"
@@ -141,20 +142,19 @@
    "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years",
    "cites": [
     "R7cc53f61",
-    "R6a784ca4"
+    "R7c68173d"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 1,000 crore Nava Raipur AI Data Center Park unveiled; foundation stone laid",
+   "text": "MeitY-IndiaAI Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur in 2026",
    "cites": [
-    "Rcc6c8e84",
-    "Recb4eed4"
+    "Rcf15d28b"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "4e38c03de4ab",
-  "generated_at": "2026-12-15T19:50+00:00"
+  "input_hash": "f6d8982d76d6",
+  "generated_at": "2026-12-18T05:46+00:00"
  },
  "Goa": {
   "ai_policy": {
