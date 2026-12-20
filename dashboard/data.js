@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-19T05:48:11+00:00",
+  "generated_at": "2026-12-20T05:08:11+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-19",
+  "period_end": "2026-12-20",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1938,6 +1938,92 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R2b9691c3",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "state": "Kerala",
+   "title": "Kerala Little KITEs students build affordable AI gadgets for seniors",
+   "summary": "Kerala Little KITEs students build affordable AI gadgets for seniors",
+   "source": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/science/kerala-little-kites-students-build-affordable-ai-gadgets-for-seniors/tldr",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R733a9aa9",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "How AI is Revolutionizing Journalism: Insights from Odisha's Capacity-Building Workshop",
+   "summary": "Empowering Journalists with AI Knowledge Bhubaneswar: The media landscape is undergoing a significant transformation due to the rise of Artificial Intelligence…",
+   "source": "Dailyhunt",
+   "url": "https://m.dailyhunt.in/news/india/english/gyan+hi+gyan+english-epaper-ghigen/how+ai+is+revolutionizing+journalism+insights+from+odishas+capacitybuilding+workshop-newsid-n737266786",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/70/65/0c/70650cb0c374fa3e474af5c11ff9dd0fc4f0b5159d14a7f720ada6bd8d7a4df0.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "events_outreach"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R340d70e7",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "CM Yogi pitches AI and chip in Seattle to Indians, urges contribution",
+   "summary": "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने अमेरिका के पैसिफिक नॉर्थवेस्ट क्षेत्र में रहने वाले भारतीयों से राज्य के विकास में अपनी विशेषज्ञता और वैश्विक संपर्कों का योगदान देने का आग्रह किया है।...",
+   "source": "दैनिक भास्कर हिन्दी",
+   "url": "https://www.bhaskarhindi.com/other/cm-yogi-ne-seattle-mein-bharatiyon-ke-samne-ai-aur-chip-ka-rakha-prastav-yogdan-dene-ka-kiya-agrah-1409473",
+   "image": "https://d2lnbwhcsmj8tp.cloudfront.net/images/202612204053748.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Lokmat News Hindi"
+   ],
+   "lang": "hi",
+   "title_original": "सीएम योगी ने सिएटल में भारतीयों के सामने एआई और चिप का रखा प्रस्ताव, योगदान देने का किया आग्रह"
+  },
+  {
+   "id": "R02d6b245",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Devendra Fadnavis on AI Ethics: Preserving moral values in massive tech usage is a big challenge",
+   "summary": "मुंबई: कृत्रिम बुद्धिमत्ता अर्थात ‘एआय’मुळे नवसंशोधन आणि प्रगतीची नवी दारे खुली होत आहेत.",
+   "source": "Pudhari",
+   "url": "https://pudhari.news/maharashtra/mumbai/devendra-fadnavis-ai-ethical-use-world-hindu-economic-forum-2026-sb97",
+   "image": "https://cf-images.assettype.com/pudharinews%2F2026-12-20%2Fajler8fn%2Fmumbai-2026-12-20T074959.345.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Devendra Fadnavis AI Ethics: तंत्रज्ञानाच्या प्रचंड वापरात नैतिक मूल्यांची जपणूक हेच मोठे आव्हान; मुख्यमंत्री फडणवीस यांचे प्रतिपादन"
+  },
+  {
    "id": "Rc810e2e3",
    "date": "2026-12-19",
    "date_precision": "day",
@@ -1973,6 +2059,87 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R012ab756",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana RERA Relies On Google AI Overview To Award ₹29.19 Lakh For Lost Property Appreciation",
+   "summary": "Relying on Google's AI Overview to estimate commercial property prices, the Haryana Real Estate Regulatory Authority (Haryana RERA), Gurugram, on December 9, 2026, directed Vatika Limited to pay...",
+   "source": "LiveLawBiz",
+   "url": "https://www.livelawbiz.com/rera/haryana-rera-relies-on-google-ai-overview-to-award-2919-lakh-for-lost-property-appreciation-563379",
+   "image": "https://www.livelawbiz.com/h-upload/2026/01/29/652637-rera-02.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rcafcb787",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Kerala",
+   "title": "Credibility key to media, says Kerala CM Satheesan; government considers AI to tackle fake news",
+   "summary": "Inaugurating the 62nd state conference of the Kerala Union of Working Journalists (KUWJ) in Kozhikode on Saturday, Satheesan urged newsrooms to introspect over instances of factually inaccurate reporting.",
+   "source": "The Statesman",
+   "url": "https://www.thestatesman.com/india/credibility-key-to-media-says-kerala-cm-satheesan-government-considers-ai-to-tackle-fake-news-1503676355.html",
+   "image": "https://www.thestatesman.com/wp-content/uploads/2026/09/VD-Satheesan.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Mathrubhumi English"
+   ]
+  },
+  {
+   "id": "Rea4884fa",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Fadnavis invites global Hindu entrepreneurs to invest in Maharashtra; calls for ethical AI use",
+   "summary": "Fadnavis called on entrepreneurs and business leaders worldwide to invest in Maharashtra and help drive its next phase of growth.",
+   "source": "ET Government",
+   "url": "https://government.economictimes.indiatimes.com/news/economy/fadnavis-invites-global-hindu-entrepreneurs-to-invest-in-maharashtra-calls-for-ethical-ai-use/136869815",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-136869815,imgsize-2291281,width-1200,height=627,overlay-etgovernment,resizemode-75/news/economy/fadnavis-invites-global-hindu-entrepreneurs-to-invest-in-maharashtra-calls-for-ethical-ai-use.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "ThePrint"
+   ]
+  },
+  {
+   "id": "R4be2c5f5",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Only India And Hindu Civilisation Can Anchor AI In Ethics: Maha CM Devendra Fadnavis At World Hindu Congress",
+   "summary": "Maharashtra CM Devendra Fadnavis said India and Hindu civilisation can provide an ethical framework for AI, urging Hindus to unite and lead globally.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/tech/only-india-and-hindu-civilisation-can-anchor-ai-in-ethics-maha-cm-devendra-fadnavis-at-world-hindu-congress-2026-video",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-19/myyt458q/Untitled-Design-2026-12-19T123658.700.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -2059,6 +2226,287 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "झारखंड में AI की पढ़ाई शुरू, डिग्री कोर्स में शामिल"
+  },
+  {
+   "id": "R52bd04ae",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UP Free Tablet scheme includes 18,000 free courses including AI and coding",
+   "summary": "उत्तर प्रदेश सरकार द्वारा बांटे जा रहे मुफ्त टैबलेट युवाओं के लिए करियर का खजाना साबित हो रहे हैं। इनमें एआई, डेटा साइंस, कोडिंग सहित 18 हजार से अधिक कोर्स और एप्लीकेशन मुफ्त में उपलब्ध हैं, जिससे छात्र बिना महंगी कोचिंग के अपना भविष्य संवार सकते हैं।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/bareilly-city-up-free-tablet-scheme-18000-free-ai-data-science-courses-40473649.html",
+   "image": "https://www.jagranimages.com/images/2026/12/19/template/image/18BRC_M_73_18122026_500-1797666667663_v.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "funding_budget"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "UP Free Tablet में सिर्फ रील नहीं, छिपा है करियर का खजाना; AI, कोडिंग समेत 18 हजार कोर्स बिल्कुल फ्री"
+  },
+  {
+   "id": "R8345b4b4",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "AI-based FDP at Lucknow University: teachers trained in prompt engineering and gamified learning",
+   "summary": "AI-based faculty development program in Lucknow University for teachers.",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/lucknow/news/lucknow-university-ai-faculty-development-program-training-140035353.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/19/c7be25af60ee481b-1797677841417.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "events_outreach"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "लखनऊ विश्वविद्यालय में एआई आधारित एफडीपी: शिक्षकों को प्रॉम्प्ट इंजीनियरिंग, गेमिफाइड लर्निंग, शैक्षणिक आकल..."
+  },
+  {
+   "id": "R4313c7c9",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Begusarai News: Shashank Shekhar's AI sanitation app implemented in Danapur Cantt",
+   "summary": "बेगूसराय के शशांक शेखर के स्टार्टअप के AI सैनिटेशन ऐप का दानापुर कैंटोनमेंट बोर्ड में साफ-सफाई की निगरानी के लिए इस्तेमाल किया जा रहा है।…",
+   "source": "Deshaj Times",
+   "url": "https://deshajtimes.com/news/bihar/begusarai-shashank-shekhar-ai-sanitation-app-danapur-cantonment/360959/",
+   "image": "https://deshajtimes.com/wp-content/uploads/2026/12/deshaj-times-dt_eadke5_16pujcq.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Jagran"
+   ],
+   "lang": "hi",
+   "title_original": "Begusarai News: शशांक शेखर का AI सैनिटेशन ऐप दानापुर कैंट में लागू"
+  },
+  {
+   "id": "R5c749115",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Agricultural Research Extension, Patna trains agricultural extension officers in AI and smart farming",
+   "summary": "कृषि अनुसंधान प्रसार, पटना ने कृषि प्रसार पदाधिकारियों को एआई स्मार्ट कृषि तकनीकों का प्रशिक्षण दिया गया। इस कार्यक्रम का आयोजना 16 से 18 दिसंबर 2026 तक किया गया था, जो सफलतापूर्वक सामाप्त हो चुका है। आइए जानें इस लेख में इस तीन दिवसीय कार्यक्रम में क्या कुछ खास हुआ।…",
+   "source": "Krishi Jagran Hindi",
+   "url": "https://hindi.krishijagran.com/news/agricultural-research-extension-patna-ai-smart-agricultural-technology-training-agriculture-extension-officers/",
+   "image": "https://kj2bcdn.b-cdn.net/media/94711/ai-bihar.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Agriculture",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "liveaaryaavart.com"
+   ],
+   "lang": "hi",
+   "title_original": "कृषि अनुसंधान प्रसार, पटना ने कृषि प्रसार पदाधिकारियों को एआई एवं स्मार्ट कृषि तकनीकों का दिया प्रशिक्षण"
+  },
+  {
+   "id": "Rb4ddd1d2",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Shashank Shekhar's AI application featured in government project",
+   "summary": "बेगूसराय के युवा उद्यमी शशांक शेखर ने आर्टिफिशियल इंटेलिजेंस (AI) तकनीक के क्षेत्र में अपनी पहचान बनाई है। उनके स्टार्टअप…",
+   "source": "The Begusarai",
+   "url": "https://thebegusarai.in/begusarai-news/ai-application-by-begusarais-shashank-shekhar-finds-a-place-in-a-government-project/301800/",
+   "image": "https://thebegusarai.in/wp-content/uploads/2026/12/Shashank-Shekhar-From-Begusarai.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Shashank Shekhar : बेगूसराय के शशांक शेखर के AI एप्लिकेशन को सरकारी परियोजना में जगह…"
+  },
+  {
+   "id": "Rb382f92d",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Simhastha security mega net of AI! Chakshu system to detect criminals by clothes and gait, police alert",
+   "summary": "सिंहस्थ में 52,950 जवान होंगे तैनात, सुरक्षा की कमान होगी AI के हाथ, चक्षु सिस्टम सीसीटीवी कैमरा से संदिग्धों की करेगा पहचान, PMS बताएगा लोकेशन.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/hi/state/ujjain-police-using-ai-for-simhastha-2028-chakshu-ai-camera-tracking-criminal-face-recognition-system-mps26121901160",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/19-12-2026/1200-675-28384548-thumbnail-16x9-ai.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "सिंहस्थ की सुरक्षा में AI का महाजाल! कपड़ों और चाल से अपराधी ढूंढेगा चक्षु सिस्टम, ऐसे मिलेगा पुलिस को अलर्ट"
+  },
+  {
+   "id": "R1e11b446",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "National honor to Poorv Kshetra Vidyut Company for catching power theft using AI, Rs 10 cr extra billing",
+   "summary": "मध्य प्रदेश पूर्व क्षेत्र विद्युत वितरण कंपनी लिमिटेड, जबलपुर को स्मार्ट मीटर के डेटा का आर्टिफिशियल इंटेलिजेंस और मशीन लर्निंग (एमएल) के जरिए विश्लेषण कर.",
+   "source": "palpalindia",
+   "url": "https://palpalindia.com/2026/12/19/madhya-pradesh-jabalpur-electricity-company-skoch-award-2026-smart-meter-ai-power-theft.html",
+   "image": "https://palpalindia.com/2026/12/19/madhya-pradesh-jabalpur-electricity-company-skoch-award-2026-smart-meter-ai-power-theft.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एआई से बिजली चोरी पकड़ने में पूर्व क्षेत्र विद्युत कंपनी को राष्ट्रीय सम्मान, 10 करोड़ की अतिरिक्त बिलिंग"
+  },
+  {
+   "id": "Rfd230c61",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "PM-SETU Scheme: International Skill Centre to be built in Kurukshetra, AI-drone training, 7 ITIs to be upgraded",
+   "summary": "हरियाणा के कुरुक्षेत्र, कैथल और अंबाला जिले के युवाओं के लिए रोजगार और तकनीकी शिक्षा के बड़े अवसर खुलने जा रहे हैं। जिन्दल स्टील की सहायक…",
+   "source": "Jagmarg News",
+   "url": "https://www.jagmarg.com/pm-setu-scheme-jindal-naveen-avasar-limited-kurukshetra/",
+   "image": "https://cms.jagmarg.com/wp-content/uploads/2026/12/M-SETU-Scheme.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "PM-SETU Scheme: कुरुक्षेत्र में बनेगा इंटरनेशनल स्किल सेंटर, AI-ड्रोन की ट्रेनिंग, 7 ITI होंगे अपग्रेड"
+  },
+  {
+   "id": "Rddc1614a",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Uttarakhand: Medical education format to change, doctors taught AI usage, will be included in curriculum",
+   "summary": "उत्तराखंड स्वास्थ्य शिक्षा में कृत्रिम बुद्धिमत्ता की भूमिका बढ़ाने की तैयारी है। छात्रों को अपने पाठ्यक्रम के साथ…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/dehradun/uttarakhand-to-introduce-artificial-intelligence-in-medical-education-doctors-to-learn-advanced-ai-skills-2026-12-19",
+   "image": "https://staticimg.amarujala.com/assets/images/2026/12/19/savasathaya-shakashha-nathashaka-aashatashha-sayana_d995e400f578f6c7622f13fe2750feb7.jpeg?w=1200&dpr=1.0",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "उत्तराखंड: मेडिकल पढ़ाई का बदलेगा अंदाज, डॉक्टरों को सिखाया जा रहा एआई का उपयोग, पाठ्यक्रम में होगा शामिल"
+  },
+  {
+   "id": "Rd1f97531",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Dehradun News: AI smart transport and global identity, administration draws next 20 years blueprint",
+   "summary": "Dehradun News: AI smart transport and global identity, administration draws next 20 years blueprint",
+   "source": "inextlive",
+   "url": "https://www.inextlive.com/uttarakhand/dehradun/ai-smart-transport-and-global-identity-administration-outlines-blueprint-for-the-next-20-years-1797699981",
+   "image": "https://img.inextlive.com/inext/19122026/parytan (1).jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Dehradun News: एआई स्मार्ट ट्रांसपोर्ट व ग्लोबल पहचान प्रशासन ने खींचा अगले 20 साल का ब्लूप्रिंट"
+  },
+  {
+   "id": "R334fc706",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Bilaspur: Language will no longer be a barrier at railway station, AI robot will provide accurate info in 19 languages",
+   "summary": "बिलासपुर रेल मंडल 19 भाषाओं वाला एआइ रोबोट तैयार कर रहा है; क्यूआर मैप व आगे टिकट सुविधा मिलेगी, ट्रायल के बाद तैनाती होगी।…",
+   "source": "Nai Dunia",
+   "url": "https://www.naidunia.com/chhattisgarh/bilaspur-language-will-no-longer-be-a-barrier-at-railway-stations-ai-robot-to-provide-accurate-information-in-19-languages-8484832",
+   "image": "https://img.naidunia.com/naidunia/ndnimg/19122026/19_12_2026-roobotai.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बिलासपुर में अब रेलवे स्टेशन पर भाषा नहीं बनेगी बाधा, AI रोबोट देगा 19 भाषाओं में सटीक जानकारी"
+  },
+  {
+   "id": "Rd6e2f846",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "‘This is just a trailer…’, 21 rioters arrested with help of AI after entering Chhattisgarh assembly and posing on MLAs' chairs",
+   "summary": "‘This is just a trailer…’, 21 rioters arrested with help of AI after entering Chhattisgarh assembly and posing on MLAs' chairs",
+   "source": "Jansatta",
+   "url": "https://www.jansatta.com/national/this-is-just-a-trailer-entered-chhattisgarh-assembly-and-took-pictures-mla-chairs-21-arrested-with-ai-help/4825202/",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "‘यह तो सिर्फ ट्रेलर है…’, छत्तीसगढ़ विधानसभा में घुसकर विधायकों की कुर्सियों पर खिंचवाईं तस्वीरें, AI की मदद से 21 उपद्रवी गिरफ्तार"
+  },
+  {
+   "id": "Rde46e531",
+   "date": "2026-12-19",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Curb on children's social media use! Proposal of new rules for teenagers aged 13 to 17, ban from AI chatbots to reels",
+   "summary": "बच्चों और किशोरों के सोशल मीडिया इस्तेमाल को सुरक्षित बनाने के लिए राष्ट्रीय बाल अधिकार संरक्षण आयोग (NCPCR) ने नई ड्राफ्ट गाइडलाइंस जारी की हैं। इनमें बच्चों की उम्र के हिसाब से सोशल मीडिया अकाउंट, ऑनलाइन गेमिंग, AI चैटबॉट, वीडियो और नोटिफिकेशन को लेकर कई महत्वपूर्ण बदलाव…",
+   "source": "chhattisgarhaaspaas.com",
+   "url": "https://chhattisgarhaaspaas.com/breaking/72261/",
+   "image": "https://chhattisgarhaaspaas.com/wp-content/uploads/2026/12/2-8.jpg",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बच्चों के सोशल मीडिया इस्तेमाल पर लगेगी लगाम! 13 से 17 साल के किशोरों के लिए नए नियमों का प्रस्ताव, AI चैटबॉट से लेकर रील्स तक पर पाबंदी"
   },
   {
    "id": "R243cbbd0",
@@ -2255,9 +2703,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "ANI News",
+    "Dailyhunt",
     "Economic Times",
     "Deccan Herald"
    ]
@@ -2298,8 +2747,9 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "decided",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
+    "Tata Consultancy Services",
     "Analytics India Magazine",
     "Business Upturn",
     "Mid-Day"
@@ -2359,13 +2809,16 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 6,
+   "n_sources": 9,
    "also_reported_by": [
     "NewsBytes",
     "Moneycontrol.com",
     "NewsMeter",
+    "NYOOOZ",
+    "The Hindu",
     "Urban Acres",
-    "Deccan Chronicle"
+    "Deccan Chronicle",
+    "Elets eGov"
    ]
   },
   {
@@ -2423,10 +2876,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "Paliwalwani",
-    "Dainik Bhaskar"
+    "Dainik Bhaskar",
+    "ET Government"
    ]
   },
   {
@@ -2820,6 +3274,48 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "mr",
    "title_original": "श्रीवर्धनमध्ये पेशव्यांचं भव्य स्मारक सुरू! AI तंत्रज्ञानातून पाहता येणार इतिहास; पर्यटकांसाठी खास आकर्षण"
+  },
+  {
+   "id": "R01324116",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Magh Mela crowd monitoring using AI cameras: Control room alerted on density",
+   "summary": "Magh Mela Prayagraj AI crowd management police surveillance CCTV alert system updates.",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/prayagraj/news/magh-mela-prayagraj-ai-crowd-management-mohit-agarwal-cctv-alert-139986300.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/14/gifmagic_site_-_2026-12-14t193024_584_1797256829111.gif",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "माघ मेले में AI कैमरों से होगी भीड़ की निगरानी: घनत्व बढ़ते ही कंट्रोल रूम को मिलेगा अलर्ट, 18 अस्थायी थाने..."
+  },
+  {
+   "id": "R169e1acd",
+   "date": "2026-12-18",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Research initiative on assistive technology and AI for divyangjans will be launched: CM",
+   "summary": "देहरादून। मुख्यमंत्री पुष्कर सिंह धामी ने आज शासकीय आवास में सातवीं राष्ट्रीय दृष्टिबाधित महिला टी-20 क्रिकेट चैंपियनशिप में प्रतिभाग कर रही महिला खिलाड़ियों से भेंट कर उनका उत्साहवर्धन किया। मुख्यमंत्री ने खिलाड़ियों से आत्मीय संवाद कर उनके संघर्ष, अनुभवों एवं क्रिकेट के प्रति…",
+   "source": "सीएम धामी की कैबिनेट हुई खत्म, इन प्रस्तावों पर लगी मुहर",
+   "url": "https://janaagaj.in/research-initiatives-based-on-assistive-technology-and-ai-for-persons-with-disabilities-will-be-launched-cm/",
+   "image": "http://janaagaj.in/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-16.12.18.jpeg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "दिव्यांगजनों के लिए सहायक तकनीक और एआई पर आधारित शोध पहल शुरू की जाएगी : सीएम"
   },
   {
    "id": "R80cbd124",
@@ -3389,8 +3885,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "PSU Connect"
+   ]
   },
   {
    "id": "R19efe1d3",
@@ -6971,12 +7469,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 12,
+   "n_sources": 13,
    "also_reported_by": [
     "varindia",
     "Moneycontrol.com",
     "NewsBytes",
     "BW Businessworld",
+    "CIO&Leader",
     "IT Voice Media",
     "digital terminal",
     "ProjectsMonitor",
@@ -14391,6 +14890,26 @@ window.TRACKER_DATA = {
     "deployment"
    ],
    "sector": "Urban & transport",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R045a1a4e",
+   "date": "2026-11-19",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Bengaluru Tech Summit 2026 Concludes After Three Days of AI, Deep-Tech, and Global Policy Milestones",
+   "summary": "The 29th edition of Bengaluru Tech Summit (BTS) 2026 concluded today at the Bangalore International Exhibition Centre (BIEC), bringing together global technology leaders, policymakers, innovators, investors, startups and academia for three days of discussions and engagements…",
+   "source": "CXOToday.com",
+   "url": "https://cxotoday.com/others/bengaluru-tech-summit-2026-concludes-after-three-days-of-ai-deep-tech-and-global-policy-milestones/",
+   "image": "https://cxotoday.com/wp-content/uploads/2026/11/Pic-2.jpeg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
@@ -30692,6 +31211,28 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R371d634c",
+   "date": "2026-09-12",
+   "date_precision": "day",
+   "state": "Kerala",
+   "title": "Kerala CM Seeks Legal Changes To Tackle Piracy, AI Challenges",
+   "summary": "Keralam Chief Minister V D Satheesan has called for changes in existing laws to strengthen copyright protection and address emerging challenges posed by artificial intelligence (AI).",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/kerala/kerala-cm-seeks-legal-changes-to-tackle-piracy-ai-challenges-1986944",
+   "image": "https://www.deccanchronicle.com/h-upload/2026/09/12/2088223-vdsatheesan.jpg",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 3,
+   "also_reported_by": [
+    "India Today",
+    "Mathrubhumi English"
+   ]
+  },
+  {
    "id": "Rf7689383",
    "date": "2026-09-12",
    "date_precision": "day",
@@ -30707,12 +31248,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 4,
-   "also_reported_by": [
-    "Deccan Chronicle",
-    "India Today",
-    "Mathrubhumi English"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R5e8ff448",
@@ -38441,26 +38978,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R4dfec317",
-   "date": "2026-08-05",
-   "date_precision": "day",
-   "state": "Tamil Nadu",
-   "title": "TN Budget 2026: AI Push, Housing Boost and River Revamp Announced",
-   "summary": "The Tamil Nadu government’s 2026–27 Budget laid strong emphasis on emerging technologies, urban housing and city infrastructure, with…",
-   "source": "News Today",
-   "url": "https://newstodaynet.com/2026/08/05/tn-budget-2026-ai-push-housing-boost-and-river-revamp-announced/",
-   "image": "https://newstodaynet.com/wp-content/uploads/2026/08/images-15.jpeg",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy",
-    "funding_budget"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "R867da268",
    "date": "2026-08-05",
    "date_precision": "day",
@@ -39859,7 +40376,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 28,
+   "n_sources": 29,
    "also_reported_by": [
     "Konsulteer",
     "Outlook Business",
@@ -39869,6 +40386,7 @@ window.TRACKER_DATA = {
     "Jagran Josh",
     "Analytics India Magazine",
     "The News Minute",
+    "News Today",
     "DT Next",
     "ThePrint",
     "Free Press Journal",
@@ -54760,6 +55278,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R5b70f1a5",
+   "date": "2026-04-28",
+   "date_precision": "day",
+   "state": "Arunachal Pradesh",
+   "title": "NHM Arunachal Pradesh Joins Hands with Wadhwani AI to Drive Responsible AI in Public Health Delivery",
+   "summary": "NHM Arunachal Pradesh has partnered with Wadhwani AI to deploy responsible AI solutions across key health programs, focusing on early detection, decision support, and strengthening frontline healthcare delivery in geographically challenging regions.",
+   "source": "Digital Health News",
+   "url": "https://www.digitalhealthnews.com/nhm-arunachal-pradesh-joins-hands-with-wadhwani-ai-to-drive-responsible-ai-in-public-health-delivery",
+   "image": "https://d33xmv9j3wn8v0.cloudfront.net/uploads/2026/04/national-health-missio-feature.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R8a64c3c4",
    "date": "2026-04-27",
    "date_precision": "day",
@@ -69282,13 +69820,14 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 23,
+   "n_sources": 24,
    "also_reported_by": [
     "Amar Ujala",
     "Dainik Bhaskar",
     "DD India",
     "ET Government",
     "The Statesman",
+    "Ommcom News",
     "Inc42",
     "GK Today",
     "KNN India",
@@ -96277,6 +96816,29 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "Rfe1d0c00",
+   "date": "2023-07-05",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Uttar Pradesh STF to soon have AI-based Criminal Data System",
+   "summary": "The U.P. STF has initiated the process of acquiring the Artificial Intelligence (AI)-based Criminal Data Creation and Retrieval System.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/other-states/uttar-pradesh-stf-to-soon-have-ai-based-criminal-data-system/article67048768.ece",
+   "image": "https://th-i.thgim.com/public/incoming/zso1d/article67048864.ece/alternates/LANDSCAPE_1200/PTI06_28_2023_000227A.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "Dainik Bhaskar",
+    "India TV Hindi",
+    "ETV Bharat"
+   ]
+  },
+  {
    "id": "Re91aa4c2",
    "date": "2023-07-05",
    "date_precision": "day",
@@ -96292,13 +96854,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 5,
-   "also_reported_by": [
-    "Dainik Bhaskar",
-    "India TV Hindi",
-    "The Hindu",
-    "ETV Bharat"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rc84b8aba",
