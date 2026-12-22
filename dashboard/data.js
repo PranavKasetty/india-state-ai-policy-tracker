@@ -2,7 +2,7 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-21T05:51:10+00:00",
+  "generated_at": "2026-12-22T08:13:16+00:00",
   "period_start": "2022-12-01",
   "period_end": "2026-12-21",
   "states": [
@@ -1234,17 +1234,19 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years",
+     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over 5 years",
      "cites": [
       "R7cc53f61",
+      "R6a784ca4",
       "R7c68173d"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "MeitY-IndiaAI Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur in 2026",
+     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur, foundation stone laid",
      "cites": [
-      "Rcf15d28b"
+      "Rcc6c8e84",
+      "Recb4eed4"
      ]
     }
    },
