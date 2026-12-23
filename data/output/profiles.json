@@ -2,7 +2,7 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "Robotics and Physical AI Policy 2026-36 approved and released",
+   "text": "Robotics and Physical AI Policy 2026-2036 approved and released",
    "cites": [
     "Rf466bb64",
     "Re88f3385",
@@ -21,16 +21,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "600 acres approved for Rs 90,000 crore Google AI data centres in Visakhapatnam",
+   "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
    "cites": [
-    "R355de8d4",
-    "R2926047f",
-    "R53aec446"
+    "R4b4deba7",
+    "Re22154b4"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "dc7aa070cbd3",
-  "generated_at": "2026-12-19T05:24+00:00"
+  "input_hash": "911a6da344ba",
+  "generated_at": "2026-12-23T06:21+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
@@ -91,21 +90,21 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved to promote sovereign AI, data centres and training",
+   "text": "Bihar AI Policy 2026 approved by state government",
    "cites": [
     "R493cca37"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Special AI cell announced in every district for land-revenue work",
+   "text": "Special AI cell planned in every district for land-revenue work",
    "cites": [
     "Ra3ee576b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
+   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
    "cites": [
     "R6fdc0aaa",
     "R68b64920"
@@ -113,15 +112,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "State government approved AI Centre of Excellence; IIT Patna AI Centre inaugurated",
+   "text": "AI and engineering colleges in Muzaffarpur and Bhagalpur approved by cabinet",
    "cites": [
-    "R7b37b9dd",
-    "R84fb3127"
+    "Red2e6c19"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "cc8867f25c21",
-  "generated_at": "2026-12-18T05:42+00:00"
+  "input_hash": "8d3c8a57b601",
+  "generated_at": "2026-12-23T06:22+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
@@ -188,23 +186,24 @@
  "Gujarat": {
   "ai_policy": {
    "status": "done",
-   "text": "Action Plan for AI implementation in governance approved in 2025",
+   "text": "Action Plan for AI implementation in governance approved by CM in 2025",
    "cites": [
     "Rf50fa7d9"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV established to run GIFT City AI CoE",
+   "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
-   "status": "announced",
-   "text": "Proposed Rs 20 crore AI training mission for 5 lakh students",
+   "status": "done",
+   "text": "2026-27 state budget provisions for AI infrastructure and AI security grid upgrades",
    "cites": [
-    "Ra6932da2"
+    "R95877a42",
+    "Rf2c1bca3"
    ]
   },
   "infrastructure": {
@@ -217,8 +216,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "95816caf9801",
-  "generated_at": "2026-12-19T05:35+00:00"
+  "input_hash": "741f74de1807",
+  "generated_at": "2026-12-23T06:22+00:00"
  },
  "Haryana": {
   "ai_policy": {
@@ -279,35 +278,35 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated by CM in 2023",
+   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated in 2023",
    "cites": [
     "R39cd627c"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "a3342f9e7b09",
-  "generated_at": "2026-12-19T05:36+00:00"
+  "input_hash": "7dbb578601b0",
+  "generated_at": "2026-12-23T06:37+00:00"
  },
  "Jharkhand": {
   "ai_policy": {
    "status": "announced",
-   "text": "Draft Jharkhand AI Policy 2026 and AI Vision 2050 unveiled",
+   "text": "Draft Jharkhand AI Policy 2026 and AI Vision-2050 roadmap unveiled",
    "cites": [
     "R93418e63",
-    "R7694c76a",
-    "R927ec078"
+    "R927ec078",
+    "R7694c76a"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Jharkhand Police to form an AI Task Force",
+   "text": "Jharkhand Police to form AI Task Force",
    "cites": [
     "R25c27df1"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 23 crore approved for Palamu AI Centre of Excellence",
+   "text": "Rs 23 crore approved for AI Centre of Excellence in Palamu",
    "cites": [
     "Re6d71311"
    ]
@@ -320,8 +319,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "76c545a3be83",
-  "generated_at": "2026-12-19T05:37+00:00"
+  "input_hash": "88d546ba413d",
+  "generated_at": "2026-12-23T06:41+00:00"
  },
  "Karnataka": {
   "ai_policy": {
