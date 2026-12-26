@@ -2,11 +2,9 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "Robotics and Physical AI Policy 2026-36 approved and guidelines issued",
+   "text": "AI Policy approved by state cabinet in December 2026",
    "cites": [
-    "Rf466bb64",
-    "Re88f3385",
-    "R94e7d23c"
+    "R20415675"
    ]
   },
   "ai_body": {
@@ -21,16 +19,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "State approved 600 acres for Rs 90,000 crore Google AI data centres",
+   "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
    "cites": [
-    "R2926047f",
-    "R355de8d4",
-    "Rbfe108aa"
+    "R4b4deba7"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8a1c87880cf6",
-  "generated_at": "2026-12-24T06:10+00:00"
+  "input_hash": "8123d398867f",
+  "generated_at": "2026-12-26T06:00+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
@@ -91,21 +87,21 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved by state government",
+   "text": "Bihar AI Policy 2026 approved to promote sovereign AI and data centres",
    "cites": [
     "R493cca37"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Special AI cell planned in every district for land-revenue work",
+   "text": "Special AI cells planned in every district for land-revenue work",
    "cites": [
     "Ra3ee576b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
+   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
    "cites": [
     "R6fdc0aaa",
     "R68b64920"
@@ -119,8 +115,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8d3c8a57b601",
-  "generated_at": "2026-12-23T06:22+00:00"
+  "input_hash": "113a4cbaabc4",
+  "generated_at": "2026-12-26T06:02+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {

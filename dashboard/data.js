@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-25T06:08:22+00:00",
+  "generated_at": "2026-12-26T06:30:47+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-25",
+  "period_end": "2026-12-26",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1114,11 +1114,9 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "State approved 600 acres for Rs 90,000 crore Google AI data centres",
+     "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
      "cites": [
-      "R2926047f",
-      "R355de8d4",
-      "Rbfe108aa"
+      "R4b4deba7"
      ]
     }
    },
@@ -1186,14 +1184,14 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "announced",
-     "text": "Special AI cell planned in every district for land-revenue work",
+     "text": "Special AI cells planned in every district for land-revenue work",
      "cites": [
       "Ra3ee576b"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
+     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
      "cites": [
       "R6fdc0aaa",
       "R68b64920"
@@ -1924,6 +1922,262 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "Rb40d7dc8",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Drones, watchtowers and AI to keep vigil in Bengaluru on New Year’s Eve",
+   "summary": "Bengaluru security: Karnataka Home Minister Priyank Kharge unveiled plans deploying AI cameras, drones and watchtowers to monitor crowds and ensure safety.",
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/karnataka/bengaluru/drones-watchtowers-and-ai-to-keep-vigil-in-bengaluru-on-new-years-eve-4267876",
+   "image": "https://media.assettype.com/deccanherald%2F2026-12-25%2Fkcdf27ea%2Ffile83vxi7thkn8l06c8bm.jpg?rect=0%2C0%2C3871%2C2032&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Recfa66f4",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Online collection from external vehicles: 5 border checkposts in Bihar cashless, monitored by AI from Patna",
+   "summary": "dainikbhaskar…",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/g/local/bihar/patna/news/online-recovery-from-outside-vehicles-dbp-140099866.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/orig_new-project_1798226429.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बाहरी वाहनों से ऑनलाइन वसूली: कैशलेस हुए बिहार के 5 बॉर्डर चेकपोस्ट, पटना से AI से निगरानी होगी; कैमूर में ..."
+  },
+  {
+   "id": "R3ec53002",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "New BTech and MTech courses started in NIT Patna, students will become experts in AI",
+   "summary": "NIT पटना में स्नातक स्तर पर कंप्यूटर साइंस एंड इंजीनियरिंग विभाग में एआई एंड डेटा साइंस में बीटेक शुरू हुआ है। इलेक्ट्रॉनिक्स कम्युनिकेशन इंजीनियरिंग विभाग में वीएलएसआई डिजाइन एंड टेक्नोलॉजी में बीटेक की शुरुआत की गई है।, Career Hindi News - हिन्दुस्तान…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/career/new-btech-and-mtech-courses-in-nit-patna-launched-in-ai-data-science-and-cybersecurity-201798247074057.amp.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/2026/12/26/1600x900/logo/btech_students_engineering_1798247553921_HP2W_1798247557520_jOcC_9b97b072-2aa9-48d4-a029-55b6e392d560_YQvZ.jpg",
+   "category": "other",
+   "tags": [
+    "other"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एनआईटी पटना में बीटेक एमटेक के नए कोर्स शुरू, AI, डेटा साइंस और साइबर सिक्योरिटी के एक्सपर्ट बनेंगे छात्र"
+  },
+  {
+   "id": "Ra644246a",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI cameras to be installed at 12 intersections in Banka, challan sent home",
+   "summary": "बांका में सड़क हादसों पर रोक के लिए 12 प्रमुख चौराहों पर आधुनिक एएनपीआर कैमरे लगाए जाएंगे, नियम तोड़ने पर ऑनलाइन चालान कटेगा।…",
+   "source": "Deshaj Times",
+   "url": "https://deshajtimes.com/news/technology/banka-anpr-cameras-road-accidents/371259/",
+   "image": "https://deshajtimes.com/wp-content/uploads/2026/12/image_editor_output_image-1002506791-1798262375942.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बांका में 12 चौराहों पर लगेंगे AI कैमरे, घर आएगा चालान"
+  },
+  {
+   "id": "R48566685",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "MP RERA will now use AI from document verification to construction progress",
+   "summary": "अशोक गौतम, भोपाल। मध्यप्रदेश में रियल एस्टेट सेक्टर पर निगरानी का तरीका बदलने जा रहा है। अब मध्यप्रदेश भू-संपदा विनियामक प्राधिकरण (MP RERA) बिल्डरों के प्रो...",
+   "source": "People's Update",
+   "url": "https://peoplesupdate.com/mp-rera-to-use-ai-for-real-estate-project-monitoring-205857",
+   "image": "https://cdn-file.peoplesupdate.com/img/89/1798212732458/RERA.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "regulation_ethics"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "MP RERA अब दस्तावेजों के सत्यापन से लेकर निर्माण की प्रगति तक करेगा आर्टिफिशियल इंटेलिजेंस का इस्तेमाल, गड़बड़ी हुई तो तत्काल मिलेगा अलर्ट"
+  },
+  {
+   "id": "R52e46548",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Big announcement for youth in MP: 1 lakh government jobs in 2027, village-wise AI labs",
+   "summary": "सीएम मोहन यादव का बड़ा रोडमैप!",
+   "source": "Agra Bharat",
+   "url": "https://agrabharat.com/education/madhya-pradesh-2027-1-lakh-govt-jobs-2-lakh-private-jobs-ai-labs-plan/",
+   "image": "https://agrabharat.com/wp-content/uploads/2026/12/madhya-pradesh-2027-govt-jobs-ai-labs-mohan-yadav-featured.jpg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "मध्य प्रदेश में युवाओं के लिए बड़ा ऐलान: 2027 में 1 लाख सरकारी भर्तियां, 2 लाख प्राइवेट नौकरियां और गांव-गांव AI लैब"
+  },
+  {
+   "id": "R930c0963",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "850 police personnel deployed for HTET Exam in Sonipat, exam centers monitored by AI cameras",
+   "summary": "सोनीपत में हरियाणा अध्यापक पात्रता परीक्षा HTET को नकल-विहीन और पारदर्शी बनाने के लिए व्यापक तैयारियां की गई हैं। परीक्षा केंद्रों पर 850 पुलिसकर्मी तैनात किए गए हैं और AI-आधारित CCTV कैमरों से निगरानी की जाएगी।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/haryana/sonipat-htet-exam-22-centres-850-police-personnel-ai-surveillance-40481481.html",
+   "image": "https://www.jagranimages.com/images/2026/12/26/article/image/exam-1798197542386-1798253446089-1798253459020_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "आज और कल सोनीपत में 850 पुलिस जवान HTET Exam के लिए तैनात, AI कैमरों से होगी परीक्षा केंद्रों की निगरानी"
+  },
+  {
+   "id": "Ra8367d0d",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "AI digital dental lab to open in Ranchi Sadar Hospital, ₹2.49 crore sanctioned",
+   "summary": "रांची के सदर अस्पताल में ₹2.49 करोड़ की लागत से एआई डिजिटल डेंटल लैब स्थापित होगी, जिससे दांतों के उपचार आधुनिक और किफायती होंगे। यह नई सुविधा मरीजों को कम समय और खर्च में क्राउन-ब्रिज जैसी सेवाएं प्रदान करेगी, जो निजी अस्पतालों से काफी सस्ती होंगी।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/jharkhand/ranchi-sadar-hospital-to-get-ai-digital-dental-lab-for-affordable-care-40481454.html",
+   "image": "https://www.jagranimages.com/images/2026/12/26/template/image/sadar-hospital-news-1798250950839_v.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Health",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "रांची सदर अस्पताल में खुलेगी AI डिजिटल डेंटल लैब, ₹2.49 करोड़ मंजूर; सस्ते में बनेंगे क्राउन-ब्रिज"
+  },
+  {
+   "id": "R80a81933",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "CM Hemant Soren to visit Europe in New Year, will deliberate on AI and green steel investment in Davos",
+   "summary": "मुख्यमंत्री हेमंत सोरेन नए साल में वैश्विक निवेश आकर्षित करने और 2050 तक विकसित झारखंड के लक्ष्य को प्राप्त करने के लिए यूरोप दौरे पर जाएंगे। इस यात्रा में स्विट्जरलैंड के दावोस में विश्व आर्थिक मंच की वार्षिक बैठक में शामिल होना और विभिन्न क्षेत्रों में निवेश पर ध्यान केंद्रित…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/jharkhand/ranchi-jharkhand-cm-hemant-sorens-europe-visit-for-global-investment-40481345.html",
+   "image": "https://www.jagranimages.com/images/2026/12/26/template/image/HEMANT-SOREN-(7)-1798224432486_v.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "नए साल पर यूरोप दौरे पर जाएंगे CM हेमंत सोरेन, दावोस में AI और ग्रीन स्टील निवेश पर करेंगे मंथन"
+  },
+  {
+   "id": "R2345ef76",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "From new session, AI studies and digital tests in CM Excellence and PM Shri schools",
+   "summary": "dainikbhaskar…",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/jharkhand/bokaro/news/from-the-new-session-cm-excellence-and-pm-shri-schools-will-have-ai-based-education-and-digital-tests-dbp-140101701.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/25bokaro-pg-4-0_4589a541-3603-4be1-a82b-8c4d667fcdea-large.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "नए सत्र से सीएम एक्सीलेंस व पीएमश्री स्कूलों में होगी एआई से पढ़ाई, होगा डिजिटल टेस्ट"
+  },
+  {
+   "id": "Radb54a94",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Raipur: Chief Minister AI Mission and five missions to give new sky to youth's dreams",
+   "summary": "सीएम विष्णुदेव साय ने सुशासन दिवस पर राजधानी रायपुर में छत्तीसगढ़ की बीजेपी सरकार के तीन वर्षों के कार्यकाल का रिपोर्ट कार्ड पेश किया...",
+   "source": "Patrika News",
+   "url": "https://www.patrika.com/raipur-news/chief-minister-ai-mission-and-5-missions-will-provide-new-horizons-for-dreams-of-youth-and-open-new-doors-for-development-of-chhattisgarh-21312450",
+   "image": "https://cms.patrika.com/wp-content/uploads/2026/12/CM-Sai-Report-Card-Raipur.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "funding_budget"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Raipur: मुख्यमंत्री एआई मिशन सहित पांच मिशनों से युवाओं के सपनों को मिलेगा नया आकाश, खुलेंगे छत्तीसगढ़ के विकास के नए द्वार"
+  },
+  {
+   "id": "R37a62093",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Pune AI Garbage Monitoring: Alarm will sound as soon as garbage is thrown on road in Pune! AI cameras on vigil",
+   "summary": "पुणे: सार्वजनिक ठिकाणी कचरा टाकणाऱ्यांना रोखण्यासाठी आता कृत्रिम बुद्धिमत्ता (एआय) तंत्रज्ञानाचा वापर करण्यात येणार आहे.",
+   "source": "Pudhari News",
+   "url": "https://pudhari.news/maharashtra/pune/pune-ai-cameras-garbage-dumping-smart-cleanliness-kasba-sk04",
+   "image": "https://cf-images.assettype.com/pudharinews%2F2026-12-26%2Fuyzg1g69%2FAI-CCTV-Camera-Garbage-Monitoring.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Pune AI Garbage Monitoring: पुण्यात रस्त्यावर कचरा टाकताच वाजणार अलार्म! एआय कॅमेऱ्यांची नजर, दंडात्मक कारवाईही होणार"
+  },
+  {
    "id": "R1d7df6e8",
    "date": "2026-12-25",
    "date_precision": "day",
@@ -1940,6 +2194,107 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R9caa031e",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Google plans $15B AI hub in Visakhapatnam, Andhra Pradesh",
+   "summary": "Google plans $15B AI hub in Visakhapatnam, Andhra Pradesh",
+   "source": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/business/google-plans-15b-ai-hub-in-visakhapatnam-andhra-pradesh/tldr",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "partnership"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rf72f447f",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "AP govt plans AI-based infrastructure checks for nearly 3,000 affiliated colleges",
+   "summary": "Andhra Pradesh plans AI-based verification of infrastructure in nearly 3,000 affiliated colleges via live photo/video app, cutting inspections; Rs 1.85 crore tender.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/vijayawada/ap-govt-plans-ai-based-infrastructure-checks-for-nearly-3000-affiliated-colleges/amp_articleshow/137046158.cms",
+   "image": "https://static.toiimg.com/thumb/msid-137046157,width-1280,height-720,imgsize-1012183,resizemode-75,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R51cc257d",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Vizag AI Hub to Use Air Cooling, Subsea Gateway",
+   "summary": "Google’s Vizag AI hub plans air cooling, renewable power and a subsea cable gateway as part of a reported $15 billion infrastructure investment.",
+   "source": "Urban Acres",
+   "url": "https://urbanacres.in/googles-vizag-ai-hub-plans-a-uadf61cc4a81383f05/",
+   "image": "https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-358364.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rf0b3fb53",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "RERA Bihar Introduces AI-Based Monitoring Of Real Estate Projects; New Online Progress Reporting System Notified",
+   "summary": "Promoters in Bihar will now be able to report the construction progress of their registered projects through online tables,…",
+   "source": "Patna Press",
+   "url": "https://patnapress.com/bihar-rera-ai-based-real-estate-project-monitoring-qpr/",
+   "image": "https://patnapress.com/wp-content/uploads/2026/12/RERA-Bihar-AI-Real-Estate-Monitoring.jpeg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "decided",
+   "n_sources": 5,
+   "also_reported_by": [
+    "FirstBihar",
+    "The Times of India",
+    "Jagran",
+    "Agra Bharat"
+   ]
+  },
+  {
+   "id": "R40326196",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Uttar Pradesh Identifies 671 Accident-Prone Corridors Using IIT Kanpurs AI Tool, Corrective Measures Pending",
+   "summary": "Uttar Pradesh Chief Minister Yogi Adityanath distributed scooters to 1,584 meritorious girl students and participated in the distribution of over 50,000 tablets.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/uttar-pradesh/uttar-pradesh-identifies-671-accident-prone-corridors-using-iit-kanpurs-ai-tool-corrective-measures-pending-on-315-stretches",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-25/cbypbska/CRASH-1.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -2095,6 +2450,96 @@ window.TRACKER_DATA = {
    "title_original": "Maharashtra MSME AI Support: राज्यातील लघु उद्योगांना 'एआय'चे बळ! MCCIA कडून ४४ टूल्स मोफत उपलब्ध"
   },
   {
+   "id": "R6985844b",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Magh Mela 2027: Organized like mini Kumbh, monitoring with 450 AI cameras",
+   "summary": "प्रयागराज में 14 जनवरी से छह मार्च तक माघ मेला 2027 का आयोजन मिनी कुंभ की तर्ज पर होगा। 900 हेक्टेयर में बसने वाले मेला क्षेत्र में 80 प्रतिशत से अधिक काम पूरा, 450 एआई कैमरों से होगी निगरानी।…",
+   "source": "Amrit Vichar",
+   "url": "https://www.amritvichar.com/uttar-pradesh/prayagraj/prayagraj-magh-mela-2027-preparations-450-ai-cameras-security/article-603448",
+   "image": "https://www.amritvichar.com/media-webp/c600x315/2026-09/योगी-कैबिनेट.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "News18 Hindi",
+    "Newstrack",
+    "Hindi Khabar"
+   ],
+   "lang": "hi",
+   "title_original": "माघ मेला 2027 : मिनी कुंभ की तर्ज पर होगा आयोजन, 450 एआई कैमरों से होगी निगरानी; 10 जनवरी तक पूरी होंगी तैयारियां"
+  },
+  {
+   "id": "R0146fbaa",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI cameras to search for lost devotees at Prakash Parv based on clothes and turban",
+   "summary": "पटना में दशमेश श्री गुरु गोविंद सिंह जी महाराज के प्रकाश पर्व पर श्रद्धालुओं की सुरक्षा के लिए एआई कैमरे, हाईटेक ड्रोन और मोबाइल सर्विलांस वाहनों का उपयोग किया जाएगा। यह व्यवस्था भीड़ नियंत्रण, बिछड़े परिजनों को खोजने और आपात स्थिति में मदद पहुंचाने के लिए नौ दिनों तक सक्रिय…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/bihar/patna-city-patna-prakash-parv-ai-cameras-drones-boost-security-40481129.html",
+   "image": "https://www.jagranimages.com/images/2026/12/25/template/image/AI-1798209290139_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Deshaj Times"
+   ],
+   "lang": "hi",
+   "title_original": "प्रकाश पर्व में बिछड़ गए श्रद्धालु तो AI कैमरे खोजेंगे, कपड़ों के रंग और पगड़ी से होगी पहचान"
+  },
+  {
+   "id": "R2c4ccfab",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Begusarai News: AI-based X-ray screening camp in Bakhri under TB eradication campaign",
+   "summary": "25 दिसंबर, शुक्रवार: बेगूसराय। बखरी में टीबी उन्मूलन अभियान के तहत चकहमीद और राटन पंचायत के हाई रिस्क गांवों में एआई आधारित एक्स-रे जांच शिविर लगाया गया। संदिग्धों के बलगम नमूने लिए गए।…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/videos/bihar/begusarai-bakhri-tb-eradication-ai-xray-camp-chakhameed-ratan-panchayat-201798195391456.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/2026/12/25/1200x900/22_1798195418729_m17m_1798195422731_1xzm_b9c037a5-dee0-44b0-b6d5-1ec26443a06b_889N.png",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "BEGUSARAI NEWS: बखरी में टीबी उन्मूलन अभियान के तहत एआई आधारित एक्स-रे जांच शिविर"
+  },
+  {
+   "id": "R0a755c20",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Forest department's plan to prevent wildlife intrusion in Haridwar Kumbh, AI, thermal drones and 150 'Gaj Mitra' to keep watch",
+   "summary": "कुंभ का आयोजन 14 जनवरी से 20 अप्रैल तक होना है, लेकिन वन विभाग का सुरक्षा प्लान एक जनवरी से 30 अप्रैल तक प्रभावी रहेगा.",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/hi/state/forest-department-plan-to-prevent-wildlife-intrusion-during-haridwar-kumbh-2027-uts26122505559",
+   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/25-12-2026/1200-675-28436908-thumbnail-16x9-elephant.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हरिद्वार कुंभ में वन्यजीवों की घुसपैठ रोकने के लिए वन विभाग का प्लान, AI, थर्मल ड्रोन और 150 'गज मित्र' रखेंगे नजर"
+  },
+  {
    "id": "R44611917",
    "date": "2026-12-24",
    "date_precision": "day",
@@ -2129,14 +2574,15 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "Telangana Today",
     "Urban Acres",
     "The Hindu",
     "NYOOOZ",
     "Moneycontrol.com",
-    "NewsBytes"
+    "NewsBytes",
+    "Elets CIO"
    ]
   },
   {
@@ -2156,10 +2602,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 3,
+   "n_sources": 4,
    "also_reported_by": [
     "The New Indian Express",
-    "The Times of India"
+    "The Times of India",
+    "BW Education"
    ]
   },
   {
@@ -2203,24 +2650,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R3da04d6b",
+   "id": "R1171aad0",
    "date": "2026-12-24",
    "date_precision": "day",
    "state": "Maharashtra",
-   "title": "Maharashtra Clears Land for Ujani AI Data Centre",
-   "summary": "Maharashtra will transfer 415.75 acres near Ujani dam to MIDC for an AI data centre, with a 2 GW floating solar plan also proposed.",
-   "source": "Urban Acres",
-   "url": "https://urbanacres.in/maharashtra-transfers-415-75-ua96744c81ebb4aa84/",
-   "image": "https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-357845.webp",
+   "title": "Maha govt transfers 416 acres to MIDC for Ujani AI data centre, solar project amid protests",
+   "summary": "Maharashtra transfers 416 acres near Ujani dam to MIDC for an AI data centre and 2GW floating solar project, sparking farmer protests seeking return of unused dam land.",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/kolhapur/maha-govt-transfers-416-acres-to-midc-for-ujani-ai-data-centre-solar-project-amid-protests/amp_articleshow/137024966.cms",
+   "image": "https://static.toiimg.com/thumb/msid-137024956,width-1280,height-720,imgsize-53168,resizemode-75,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
    "category": "infrastructure",
    "tags": [
     "infrastructure"
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 2,
+   "n_sources": 4,
    "also_reported_by": [
-    "Pudhari"
+    "Pudhari",
+    "Lokmat.com",
+    "Urban Acres"
    ]
   },
   {
@@ -2527,8 +2976,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    ":: India News Calling ::"
+   ]
   },
   {
    "id": "R0ff80e79",
@@ -2994,9 +3445,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "Aaj Ki Jandhara"
+    "Aaj Ki Jandhara",
+    "Bansal News"
    ],
    "lang": "hi",
    "title_original": "सैमसंग के एआई फीचर इस्तेमाल में भारतीय उपभोक्ता विकसित बाजारों से आगे"
@@ -3062,7 +3514,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 13,
+   "n_sources": 15,
    "also_reported_by": [
     "Elets Technomedia",
     "Open Magazine",
@@ -3074,8 +3526,10 @@ window.TRACKER_DATA = {
     "The Hawk",
     "DESIblitz",
     "Gujarat Samachar",
+    "About Chromebooks",
     "Indian Masterminds",
-    "TechnoSports Media Group"
+    "TechnoSports Media Group",
+    "CASRAI"
    ]
   },
   {
@@ -3434,8 +3888,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 3,
+   "also_reported_by": [
+    "UPUKLive",
+    "UdaipurTimes.com"
+   ],
    "lang": "hi",
    "title_original": "राजस्थान में हाईवे पर अब AI रखेगा नजर, सड़क पर लगेंगे ट्रैफिक मैनेजमेंट सिस्टम"
   },
@@ -3483,28 +3940,6 @@ window.TRACKER_DATA = {
    ],
    "lang": "hi",
    "title_original": "Jaipur: AI की मदद से RGHS में 269 करोड़ के संदिग्ध क्लेम पर \"कैंची\""
-  },
-  {
-   "id": "R80e6ad2b",
-   "date": "2026-12-22",
-   "date_precision": "day",
-   "state": "Rajasthan",
-   "title": "Rs 638 crore will be spent for AI camera surveillance system to be installed on Rajasthan highways",
-   "summary": "राजस्थान के राष्ट्रीय राजमार्गों पर ₹638 करोड़ के एआई कैमरा सिस्टम की घोषणा हुई है, हादसे और जाम पर तुरंत अलर्ट मिलेगा, जानिए पूरी योजना की जानकारी यहां।…",
-   "source": "UPUKLive",
-   "url": "https://upuklive.com/national/rajasthan-national-highway-ai-camera-atms-gadkari-announcement-221931.html",
-   "image": "https://upuklive.com/wp-content/uploads/2026/12/rajasthan-highway-ai-camera-atms.webp",
-   "category": "funding_budget",
-   "tags": [
-    "funding_budget",
-    "deployment"
-   ],
-   "sector": "Urban & transport",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "₹638 करोड़ खर्च होंगे राजस्थान के राजमार्गों पर लगने वाले एआई कैमरा निगरानी सिस्टम के लिए"
   },
   {
    "id": "Rc79c2d57",
@@ -4865,26 +5300,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R603e00da",
-   "date": "2026-12-18",
-   "date_precision": "day",
-   "state": "Telangana",
-   "title": "Telangana plans department-wise AI tools with OpenAI",
-   "summary": "Telangana plans department-wise AI tools with OpenAI to speed up governance, welfare delivery and file processing, while addressing power…",
-   "source": "Hyderabad Mail",
-   "url": "https://hyderabadmail.com/telangana-openai-ai-tools-government-departments-roadmap/",
-   "image": "https://hyderabadmail.com/wp-content/uploads/2026/12/OpenAI-CTO-Uday-Ruddarraju-meets-Telangana-Chief-Minister-Revanth-Reddy-to-discuss-AI-investments-and-data-centre-infrastructure.jpg",
-   "category": "partnership",
-   "tags": [
-    "partnership",
-    "deployment"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "R60d548e8",
    "date": "2026-12-18",
    "date_precision": "day",
@@ -6080,40 +6495,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R911d42cc",
-   "date": "2026-12-16",
-   "date_precision": "day",
-   "state": "Gujarat",
-   "title": "AI Revolution: Gujarat Targets Intelligent Governance, 7.5 GW Data Centre Capacity",
-   "summary": "Bhupendra Patel inaugurates Gujarat AI Summit at GIFT City, announces AI-driven governance, five lakh AI training target and 7.5 GW data centre capacity.",
-   "source": "The Blunt Times",
-   "url": "https://theblunttimes.in/ai-revolution-gujarat-targets-intelligent-governance-7-5-gw-data-centre-capacity/79346/",
-   "image": "https://theblunttimes.in/wp-content/uploads/2026/12/gujarataisummmit.jpg",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy",
-    "infrastructure"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "underway",
-   "n_sources": 14,
-   "also_reported_by": [
-    "JournalArta",
-    "Elets eGov",
-    "The Indian Express",
-    "CMO Gujarat",
-    "Asianet Newsable",
-    "Howl.Link",
-    "ANI News",
-    "The News Mill",
-    "The Hawk",
-    "Social News XYZ",
-    "Indian Masterminds",
-    "Dailyhunt",
-    "The Times of India"
-   ]
-  },
-  {
    "id": "R9b655e04",
    "date": "2026-12-16",
    "date_precision": "day",
@@ -6701,8 +7082,22 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 14,
+   "also_reported_by": [
+    "The Blunt Times",
+    "JournalArta",
+    "The Indian Express",
+    "CMO Gujarat",
+    "Asianet Newsable",
+    "Howl.Link",
+    "ANI News",
+    "The News Mill",
+    "The Hawk",
+    "Social News XYZ",
+    "Indian Masterminds",
+    "Dailyhunt",
+    "The Times of India"
+   ]
   },
   {
    "id": "R74624344",
@@ -6899,7 +7294,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
-   "n_sources": 28,
+   "n_sources": 29,
    "also_reported_by": [
     "The Week",
     "Urban Acres",
@@ -6925,6 +7320,7 @@ window.TRACKER_DATA = {
     "The News Minute",
     "YourStory.com",
     "Education Times",
+    "ET Enterprise AI",
     "BW Education",
     "FlipItMoney",
     "Elets Technomedia"
@@ -19959,6 +20355,25 @@ window.TRACKER_DATA = {
     "ET Datacenters",
     "energynews.pro"
    ]
+  },
+  {
+   "id": "R1de7652a",
+   "date": "2026-11-12",
+   "date_precision": "day",
+   "state": "Nagaland",
+   "title": "Nagaland launches AI supercomputing facility ‘ELIONA’ for climate resilience",
+   "summary": "The Nagaland State Disaster Management Authority (NSDMA) on Wednesday launched “ELIONA”, a state-level Artificial Intelligence (AI) supercomputing facility aimed at strengthening climate resilience, disaster preparedness and technology-enabled governance…",
+   "source": "MorungExpress",
+   "url": "https://www.morungexpress.com/nagaland-launches-ai-supercomputing-facility-eliona-for-climate-resilience",
+   "image": "https://www.morungexpress.com/uploads/2026/05/23820504_1779377848_ELIONA.jpg.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rbbd9346c",
@@ -45180,8 +45595,9 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
+    "ET Education",
     "Organiser"
    ]
   },
@@ -46421,8 +46837,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "ET Education"
+   ]
   },
   {
    "id": "R1907fc59",
@@ -46627,6 +47045,25 @@ window.TRACKER_DATA = {
     "strategy_policy"
    ],
    "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6274b43f",
+   "date": "2026-07-09",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "Jharkhand Govt Floats ‘Vision 2050’ to set up AI-Driven Governance, Future-Ready IT Ecosystem",
+   "summary": "Jharkhand State News | *To begin with the state government proposed an investment of ₹1,150 crore over the next five years to build AI infrastructure * State outlines mega transformative initiatives to strengthen governance, foster innovation, attract investments and create a…",
+   "source": "Jharkhand State News",
+   "url": "https://jharkhandstatenews.com/article/top-stories/11700/jharkhand-govt-floats-vision-2050-to-set-up-ai-driven-governance-future-ready-it-ecosystem",
+   "image": "https://jharkhandstatenews.com/assets/admin/uploads/topstory_img/247945_1783593645.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
@@ -47295,6 +47732,25 @@ window.TRACKER_DATA = {
     "tele.net",
     "Communications Today"
    ]
+  },
+  {
+   "id": "Rc8d1c225",
+   "date": "2026-07-06",
+   "date_precision": "day",
+   "state": "Kerala",
+   "title": "From eHealth to AI Health: DHN City Meetup Kochi Showcases Kerala's Blueprint for Intelligent Healthcare",
+   "summary": "DHN City Meetup Kochi brought together over 140 healthcare leaders, innovators, and policymakers to explore AI, digital health, interoperability, medical value travel, and telemedicine, showcasing Kerala's blueprint for intelligent, connected healthcare.",
+   "source": "Digital Health News",
+   "url": "https://www.digitalhealthnews.com/from-ehealth-to-ai-health-dhn-city-meetup-kochi-showcases-kerala-s-blueprint-for-intelligent-healthcare",
+   "image": "https://d33xmv9j3wn8v0.cloudfront.net/uploads/2026/06/wrap-up-article-kochi-feature.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R8e54ed55",
@@ -69607,23 +70063,25 @@ window.TRACKER_DATA = {
    ]
   },
   {
-   "id": "Ra92a52de",
+   "id": "Rd8f1a22b",
    "date": "2026-01-22",
    "date_precision": "day",
    "state": "Haryana",
-   "title": "CM Saini unveils Haryana AI Mission",
-   "summary": "Important referral for telecom, networking, IT solution equipment buyer, and broadcasters since the last 25 years.",
-   "source": "Communications Today",
-   "url": "https://www.communicationstoday.co.in/cm-saini-unveils-haryana-ai-mission/",
-   "image": "https://www.communicationstoday.co.in/wp-content/uploads/2026/01/CM-Saini-unveils-Haryana-AI-Mission-startup-push-to-boost-entrepreneurship.jpg",
+   "title": "CM Saini unveils AI Mission, new incentives for Haryana startups | Hindustan Times",
+   "summary": "The proposed mission includes AI hubs in Gurugram and Panchkula, World Bank funding, and training 50,000 youth in emerging technologies.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/cities/gurugram-news/cm-saini-unveils-ai-mission-new-incentives-for-haryana-startups-101769045775364.html",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/01/22/1600x900/logo/Haryana-Chief-Minister-Nayab-Singh-Saini-interact-_1769045773104.jpg",
    "category": "strategy_policy",
    "tags": [
-    "strategy_policy"
+    "strategy_policy",
+    "funding_budget"
    ],
-   "sector": "Cross-cutting",
-   "stage": "underway",
-   "n_sources": 2,
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 3,
    "also_reported_by": [
+    "Communications Today",
     "The Tribune"
    ]
   },
@@ -82317,6 +82775,26 @@ window.TRACKER_DATA = {
    ],
    "lang": "mr",
    "title_original": "AI Lessons school : ‘एआय’सह रोबोटिक धडे देणारी राज्यातील केळशी पहिली जि.प. शाळा"
+  },
+  {
+   "id": "R76abf6a6",
+   "date": "2025-07-22",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Madhya Pradesh government signs MoU with Submer Technologies to build AI‑ready data centre",
+   "summary": "The Madhya Pradesh State Electronics Development Corporation (MPSEDC) executed a memorandum of understanding (MoU) with Submer Technologies SL, a Spain‑headquartered multinational that specialises in data‑centre cooling technology.",
+   "source": "Indian Infrastructure Magazine",
+   "url": "https://indianinfrastructure.com/2025/07/22/madhya-pradesh-government-signs-mou-with-submer-technologies-to-build-ai%E2%80%91ready-data-centre/",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/indian-infrastructure/media/media_files/indian-infrastructure/media/media_files/2026/10/08/ii-2026-10-08-17-45-36.png",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R0188e2fd",
