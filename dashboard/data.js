@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-26T06:30:47+00:00",
+  "generated_at": "2026-12-27T06:04:02+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-26",
+  "period_end": "2026-12-27",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1184,17 +1184,18 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "announced",
-     "text": "Special AI cells planned in every district for land-revenue work",
+     "text": "Special AI cell planned in every district for land-revenue work",
      "cites": [
       "Ra3ee576b"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission",
+     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
      "cites": [
       "R6fdc0aaa",
-      "R68b64920"
+      "R68b64920",
+      "Rc9ad64e3"
      ]
     },
     "infrastructure": {
@@ -1222,7 +1223,7 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over 5 years",
+     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years (2026)",
      "cites": [
       "R7cc53f61",
       "R6a784ca4",
@@ -1231,7 +1232,7 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur, foundation stone laid",
+     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled (2026)",
      "cites": [
       "Rcc6c8e84",
       "Recb4eed4"
@@ -1922,6 +1923,90 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R028c2efd",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "AI cams flag 30 ‘proxy’ candidates in Odisha police exam",
+   "summary": "As over 66,000 aspirants appeared for the Combined Police Service Examination (CPSE)-2024 on Saturday, at least 30 candidates have come under the s…",
+   "source": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/states/odisha/2026/Dec/27/ai-cams-flag-30-proxy-candidates-in-odisha-police-exam",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2024-08-09%2Fomt5pbvm%2Fpolice.jpg?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Red895d82",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Tripura",
+   "title": "IIT Kharagpur pushes AI-based healthcare solutions for remote areas in Tripura",
+   "summary": "IIT Kharagpur pushes AI-based healthcare solutions for remote areas in Tripura",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/guwahati/iit-kharagpur-pushes-ai-based-healthcare-solutions-for-remote-areas-in-tripura/articleshow/137068290.cms",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "partnership"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Re122cd87",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI telematics kits to be installed on subsidized agricultural equipment in Katihar",
+   "summary": "कटिहार में कृषि यंत्रीकरण योजना के तहत एक लाख से महंगी मशीनों की जियो-रेफरेंसिंग और AI टेलीमैटिक्स किट अनिवार्य की गई है।…",
+   "source": "Deshaj Times",
+   "url": "https://deshajtimes.com/news/technology/katihar-ai-telematics-kits-subsidized-farm-equipment/372639/",
+   "image": "https://deshajtimes.com/wp-content/uploads/2026/12/deshaj-times-dt_e9ntkc_1x2z8ux.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Agriculture",
+   "stage": "decided",
+   "n_sources": 3,
+   "also_reported_by": [
+    "Jagran",
+    "Head Topics"
+   ],
+   "lang": "hi",
+   "title_original": "कटिहार में अनुदानित कृषि यंत्रों पर लगेगी AI टेलीमैटिक्स किट"
+  },
+  {
+   "id": "R37f68dc8",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Sirsa News: Sirsa teachers learned nuances of robotics and AI at IIT Roorkee",
+   "summary": "आईआईटी रुड़की में अटल टिंकरिंग लैब के लिए शिक्षकों का चार दिवसीय प्रशिक्षण कार्यक्रम संपन्न हुआ। यह प्रशिक्षण 22 से…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/haryana/sirsa/teachers-learnt-ai-sirsa-news-c-128-1-sir1013-171005-2026-12-27",
+   "image": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/27/sarasa-aaiiaaiita-raugdhaka-ma-para-shakashhanae-ka-tharana-brakaya-sakhata-hae-jal-vajaniana-vashashhajania-vajaniapa_f760cabf13677ce23eef12092a418bd0.jpeg?w=1200&dpr=1.0",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Sirsa News: आईआईटी रुड़की में सिरसा के शिक्षकों ने सीखीं रोबोटिक्स और एआई की बारीकियां"
+  },
+  {
    "id": "Rb40d7dc8",
    "date": "2026-12-26",
    "date_precision": "day",
@@ -1941,45 +2026,111 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "Recfa66f4",
+   "id": "Rdce02ffd",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Chhattisgarh’s Korba juvenile home to get AI surveillance",
+   "summary": "Chhattisgarh's Korba juvenile home to get AI surveillance…",
+   "source": "News Riveting",
+   "url": "https://newsriveting.com/chhattisgarhs-korba-juvenile-home-to-get-ai-surveillance/",
+   "image": "https://newsriveting.com/wp-content/uploads/2026/12/Juvenile-home.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rf745234d",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka To Train 1 Lakh Officials In AI, Sets Three-Phase Governance Roadmap To 2047",
+   "summary": "Karnataka has presented an AI-driven governance plan in New Delhi, with a target of training 1 lakh officials in the first year and a three-phase roadmap up to 2047.",
+   "source": "The Bengaluru Live",
+   "url": "https://thebengalurulive.com/karnataka-ai-governance-roadmap-2047-one-lakh-officials-training/",
+   "image": "https://thebengalurulive.com/wp-content/uploads/2026/12/karnataka-vikasit-2047-ai-stall-delhi-20261226-wide.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 3,
+   "also_reported_by": [
+    "NammaWard",
+    "The New Indian Express"
+   ]
+  },
+  {
+   "id": "R6b32d512",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "AI, data centres drive Telangana’s investment boom in 2026",
+   "summary": "With an ambitious target of expanding its economy from $200 billion to $1 trillion by 2034 and $3 trillion by 2047, Telangana attracted significant i…",
+   "source": "The Pioneer",
+   "url": "https://dailypioneer.com/telangana/ai-data-centres-drive-telanganas-investment-boom-in-2026",
+   "image": "https://media.assettype.com/dailypioneer%2F2026-12-26%2Fhdhel65q%2Finvestments.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R5e9dd6b6",
    "date": "2026-12-26",
    "date_precision": "day",
    "state": "Bihar",
-   "title": "Online collection from external vehicles: 5 border checkposts in Bihar cashless, monitored by AI from Patna",
-   "summary": "dainikbhaskar…",
-   "source": "Dainik Bhaskar",
-   "url": "https://www.bhaskar.com/g/local/bihar/patna/news/online-recovery-from-outside-vehicles-dbp-140099866.html",
-   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/orig_new-project_1798226429.jpg",
+   "title": "Cash banned at five border checkposts in Bihar, monitoring through AI cameras",
+   "summary": "बिहार के पांच प्रमुख बॉर्डर चेकपोस्टों पर नकद टैक्स वसूली बंद कर ऑनलाइन भुगतान और एआई कैमरों से निगरानी की व्यवस्था शुरू की गई है।…",
+   "source": "Deshaj Times",
+   "url": "https://deshajtimes.com/news/bihar/bihar-border-checkposts-online-tax-ai-cameras/371510/",
+   "image": "https://deshajtimes.com/wp-content/uploads/2026/12/HaXqwMgXYAAg30A.jpg",
    "category": "deployment",
    "tags": [
-    "deployment",
-    "infrastructure"
+    "deployment"
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 3,
+   "also_reported_by": [
+    "Lalluram",
+    "Dainik Bhaskar"
+   ],
    "lang": "hi",
-   "title_original": "बाहरी वाहनों से ऑनलाइन वसूली: कैशलेस हुए बिहार के 5 बॉर्डर चेकपोस्ट, पटना से AI से निगरानी होगी; कैमूर में ..."
+   "title_original": "बिहार के पांच बॉर्डर चेकपोस्टों पर कैश बंद, एआई कैमरों से निगरानी"
   },
   {
-   "id": "R3ec53002",
+   "id": "R4011e331",
    "date": "2026-12-26",
    "date_precision": "day",
    "state": "Bihar",
-   "title": "New BTech and MTech courses started in NIT Patna, students will become experts in AI",
+   "title": "New BTech MTech courses started at NIT Patna, students will become experts in AI, data science and cybersecurity",
    "summary": "NIT पटना में स्नातक स्तर पर कंप्यूटर साइंस एंड इंजीनियरिंग विभाग में एआई एंड डेटा साइंस में बीटेक शुरू हुआ है। इलेक्ट्रॉनिक्स कम्युनिकेशन इंजीनियरिंग विभाग में वीएलएसआई डिजाइन एंड टेक्नोलॉजी में बीटेक की शुरुआत की गई है।, Career Hindi News - हिन्दुस्तान…",
    "source": "Hindustan",
-   "url": "https://www.livehindustan.com/career/new-btech-and-mtech-courses-in-nit-patna-launched-in-ai-data-science-and-cybersecurity-201798247074057.amp.html",
+   "url": "https://www.livehindustan.com/career/new-btech-and-mtech-courses-in-nit-patna-launched-in-ai-data-science-and-cybersecurity-201798247074057.html",
    "image": "https://www.livehindustan.com/lh-img/smart/img/2026/12/26/1600x900/logo/btech_students_engineering_1798247553921_HP2W_1798247557520_jOcC_9b97b072-2aa9-48d4-a029-55b6e392d560_YQvZ.jpg",
-   "category": "other",
+   "category": "skilling",
    "tags": [
-    "other"
+    "skilling"
    ],
-   "sector": "Cross-cutting",
+   "sector": "Education",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 2,
+   "also_reported_by": [
+    "Prabhat Khabar"
+   ],
    "lang": "hi",
    "title_original": "एनआईटी पटना में बीटेक एमटेक के नए कोर्स शुरू, AI, डेटा साइंस और साइबर सिक्योरिटी के एक्सपर्ट बनेंगे छात्र"
   },
@@ -2178,6 +2329,90 @@ window.TRACKER_DATA = {
    "title_original": "Pune AI Garbage Monitoring: पुण्यात रस्त्यावर कचरा टाकताच वाजणार अलार्म! एआय कॅमेऱ्यांची नजर, दंडात्मक कारवाईही होणार"
   },
   {
+   "id": "R98f9b94d",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "AI research training in UP college with 150 participants: Emphasis on correct use of AI in teaching and research",
+   "summary": "Varanasi Uday Pratap College AI training program for faculty and research scholars.",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/varanasi/news/up-college-varanasi-ai-training-teachers-research-skills-program-140107019.html",
+   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/dbgifmagic_-_2026-12-26t171611_227_1798287810081.gif",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "UP कॉलेज में AI से रिसर्च ट्रेनिंग 150 लोग शामिल: शिक्षण और शोध में AI के सही इस्तेमाल पर जोर, अब शिक्षक बन..."
+  },
+  {
+   "id": "Rfe57b1b1",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "IPS Kunwar Gyananjay Singh to take command of Magh Mela 2027, know his special AI security plan",
+   "summary": "IPS Kunwar Gyananjay Singh to take command of Magh Mela 2027, know his special AI security plan",
+   "source": "NDTV India",
+   "url": "https://ndtv.in/career/magh-mela-2027-prayagraj-security-ips-kunwar-gyananjay-singh-ai-camera-12515396",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "IPS कुंवर ज्ञानंजय सिंह संभालेंगे माघ मेला 2027 की कमान, जानें उनका खास AI सुरक्षा प्लान"
+  },
+  {
+   "id": "Red2fceb0",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Treatment freed from state boundaries, AI vigil on fake claims",
+   "summary": "Treatment freed from state boundaries, AI vigil on fake claims",
+   "source": "Dainik Navajyoti",
+   "url": "https://dainiknavajyoti.com/rajasthan/jaipur/free-treatment-from-state-boundaries-ai-guards-against-fake-claims/article-176477",
+   "image": "https://dainiknavajyoti.com/media-webp/c600x315/2026-12/image-(1200-x-600-px)-(4)7.png",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "इलाज को मिली राज्यों की सीमाओं से आजादी, फर्जी क्लेम पर एआई का पहरा"
+  },
+  {
+   "id": "R7faa8508",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Organic farmers in Rajasthan to get Rs 1 lakh award, now AI and social media points will also be added",
+   "summary": "राजस्थान में तीन सर्वश्रेष्ठ जैविक किसानों को एक-एक लाख रुपए मिलेंगे। नए मापदंडों में AI, सोशल मीडिया, जीवामृत और वर्मी कम्पोस्ट के भी अंक…",
+   "source": "Jaivardhan News",
+   "url": "https://jaivardhannews.com/rajasthan-organic-farmer-award-apply/",
+   "image": "https://jaivardhannews.com/wp-content/uploads/2026/12/Kisan-yojana.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Agriculture",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "राजस्थान में जैविक किसानों को मिलेगा 1-1 लाख रुपए का पुरस्कार, अब AI और सोशल मीडिया के भी मिलेंगे अंक"
+  },
+  {
    "id": "R1d7df6e8",
    "date": "2026-12-25",
    "date_precision": "day",
@@ -2271,11 +2506,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "decided",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "FirstBihar",
     "The Times of India",
     "Jagran",
+    "Prabhat Khabar",
     "Agra Bharat"
    ]
   },
@@ -2295,8 +2531,50 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "decided",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Prabhat Khabar"
+   ]
+  },
+  {
+   "id": "R5615e7f1",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Assam",
+   "title": "BHASHINI Deploys Live AI Translation at ICON 2026 Guwahati",
+   "summary": "Digital India BHASHINI deployed real-time AI translation and multilingual streaming at ICON 2026 in Guwahati, showcasing India's language DPI.",
+   "source": "Elets eGov",
+   "url": "https://egov.eletsonline.com/2026/12/bhashini-live-ai-translation-icon/",
+   "image": "https://egov.eletsonline.com/wp-content/uploads/2026/12/bhashini-live-ai-translation.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "R9b9f30e7",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "AI, thermal drones to bolster wildlife watch during Haridwar Kumbh in Uttarakhand",
+   "summary": "Uttarakhand’s Forest Department has drawn up a high-tech security plan to protect pilgrims and wildlife during the Haridwar Kumbh Mela, scheduled to r…",
+   "source": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/india/2026/Dec/26/ai-thermal-drones-to-bolster-wildlife-watch-during-haridwar-kumbh-in-uttarakhand",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-26%2Fhhbkqyve%2FIMG-20261226-WA0164.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "ETV Bharat"
+   ]
   },
   {
    "id": "R3b22a840",
@@ -2465,11 +2743,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "News18 Hindi",
     "Newstrack",
-    "Hindi Khabar"
+    "Hindi Khabar",
+    "News Watch India"
    ],
    "lang": "hi",
    "title_original": "माघ मेला 2027 : मिनी कुंभ की तर्ज पर होगा आयोजन, 450 एआई कैमरों से होगी निगरानी; 10 जनवरी तक पूरी होंगी तैयारियां"
@@ -2490,9 +2769,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 4,
    "also_reported_by": [
-    "Deshaj Times"
+    "Deshaj Times",
+    "24CityNews",
+    "Prabhat Khabar"
    ],
    "lang": "hi",
    "title_original": "प्रकाश पर्व में बिछड़ गए श्रद्धालु तो AI कैमरे खोजेंगे, कपड़ों के रंग और पगड़ी से होगी पहचान"
@@ -2517,27 +2798,6 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "BEGUSARAI NEWS: बखरी में टीबी उन्मूलन अभियान के तहत एआई आधारित एक्स-रे जांच शिविर"
-  },
-  {
-   "id": "R0a755c20",
-   "date": "2026-12-25",
-   "date_precision": "day",
-   "state": "Uttarakhand",
-   "title": "Forest department's plan to prevent wildlife intrusion in Haridwar Kumbh, AI, thermal drones and 150 'Gaj Mitra' to keep watch",
-   "summary": "कुंभ का आयोजन 14 जनवरी से 20 अप्रैल तक होना है, लेकिन वन विभाग का सुरक्षा प्लान एक जनवरी से 30 अप्रैल तक प्रभावी रहेगा.",
-   "source": "ETV Bharat",
-   "url": "https://www.etvbharat.com/hi/state/forest-department-plan-to-prevent-wildlife-intrusion-during-haridwar-kumbh-2027-uts26122505559",
-   "image": "https://imgs.etvbharat.com/etvbharat/prod-images/25-12-2026/1200-675-28436908-thumbnail-16x9-elephant.jpg",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Policing & safety",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "हरिद्वार कुंभ में वन्यजीवों की घुसपैठ रोकने के लिए वन विभाग का प्लान, AI, थर्मल ड्रोन और 150 'गज मित्र' रखेंगे नजर"
   },
   {
    "id": "R44611917",
@@ -2602,11 +2862,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "The New Indian Express",
     "The Times of India",
-    "BW Education"
+    "BW Education",
+    "EdexLive"
    ]
   },
   {
@@ -2665,11 +2926,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "Pudhari",
     "Lokmat.com",
-    "Urban Acres"
+    "Urban Acres",
+    "NYOOOZ"
    ]
   },
   {
@@ -3057,10 +3319,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 3,
+   "n_sources": 5,
    "also_reported_by": [
     "The Statesman",
-    "prameyanews.com"
+    "prameyanews.com",
+    "Odisha Diary",
+    "Ommcom News"
    ]
   },
   {
@@ -3514,7 +3778,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 15,
+   "n_sources": 17,
    "also_reported_by": [
     "Elets Technomedia",
     "Open Magazine",
@@ -3524,8 +3788,10 @@ window.TRACKER_DATA = {
     "EdexLive",
     "Mena FN",
     "The Hawk",
+    "Lokmat Times",
     "DESIblitz",
     "Gujarat Samachar",
+    "Social News XYZ",
     "About Chromebooks",
     "Indian Masterminds",
     "TechnoSports Media Group",
@@ -3675,6 +3941,33 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "Re85d4e90",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Bihar Education Department Makes AI Training Mandatory For 6 Lakh Government Teachers In 2027, Non-Compliance May Affect Promotion Priority",
+   "summary": "Bihar will provide artificial intelligence (AI) training to all six lakh government school teachers in 2027, making it a…",
+   "source": "Patna Press",
+   "url": "https://patnapress.com/bihar-mandatory-ai-training-six-lakh-government-teachers-2027/",
+   "image": "https://patnapress.com/wp-content/uploads/2026/12/c6f5e69d-afb6-4cba-9aa8-224331155b93-1.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 8,
+   "also_reported_by": [
+    "संजीवनी समाचार संजीवनी समाचार",
+    "Prabhat Khabar",
+    "Jagran",
+    "Hindustan",
+    "FirstBihar",
+    "Dainik Bhaskar",
+    "News18 Hindi"
+   ]
   },
   {
    "id": "R13291d86",
@@ -4053,27 +4346,6 @@ window.TRACKER_DATA = {
    ],
    "lang": "mr",
    "title_original": "Pune FC Road Encroachment: फर्ग्युसन रस्त्यावरील अतिक्रमणांवर आता ‘एआय’ची नजर; तीन मिनिटांत सूचना, अर्ध्या तासात कारवाई"
-  },
-  {
-   "id": "Ra15bf793",
-   "date": "2026-12-22",
-   "date_precision": "day",
-   "state": "Bihar",
-   "title": "Now Guruji will also learn AI! Training mandatory for all government teachers in Bihar",
-   "summary": "Bihar makes AI training mandatory for all government school teachers.",
-   "source": "संजीवनी समाचार संजीवनी समाचार",
-   "url": "https://sanjeevanisamachar.com/bihar-government-school-teachers-mandatory-ai-training/",
-   "image": "https://i0.wp.com/sanjeevanisamachar.com/wp-content/uploads/2026/12/Bihar-teachers-AI-training.jpg?fit=1376%2C768&ssl=1",
-   "category": "skilling",
-   "tags": [
-    "skilling"
-   ],
-   "sector": "Education",
-   "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "अब गुरुजी भी सीखेंगे AI का पाठ! बिहार के सभी सरकारी शिक्षकों के लिए प्रशिक्षण अनिवार्य"
   },
   {
    "id": "Rbac54527",
@@ -34587,11 +34859,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "TRIPURA STAR NEWS",
     "India Education Diary",
-    "www.pib.gov.in"
+    "www.pib.gov.in",
+    "Press Information Bureau"
    ]
   },
   {
@@ -49554,6 +49827,26 @@ window.TRACKER_DATA = {
    ]
   },
   {
+   "id": "R084d30cf",
+   "date": "2026-06-25",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Maharashtra Launches ‘Maha AI’ And Digital Governance Reforms To Streamline Public Services And Welfare Delivery",
+   "summary": "Maharashtra has rolled out a major digital governance push with the launch of its indigenous artificial intelligence platform, ‘Maha AI’, alongside a…",
+   "source": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/maharashtra-launches-maha-ai-and-digital-governance-reforms-to-streamline-public-services-and-welfare-delivery",
+   "image": "https://swarajya.gumlet.io/swarajya/2026-06-25/vflnkme4/महा-एआय-मॉडेलचे-मुख्यमंत्री-यांच्या-हस्ते-लोकार्पण-2-scaled-e1782316464475-1024x637.jpeg?w=600&h=315&format=jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R61ad8269",
    "date": "2026-06-25",
    "date_precision": "day",
@@ -49876,10 +50169,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
-   "n_sources": 2,
-   "also_reported_by": [
-    "Swarajya"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R7c32cfa2",
@@ -67909,6 +68200,28 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "Rdf1e1271",
+   "date": "2026-02-09",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Sarvam AI partners with Odisha and Tamil Nadu to build national compute grid",
+   "summary": "Sarvam AI partners with Odisha and Tamil Nadu to build sovereign AI infrastructure, including a 50MW compute facility and the Digital Sangam research park.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/sarvam-ai-partners-with-odisha-and-tamil-nadu-to-build-national-compute-grid-515267-2026-02-09",
+   "image": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202602/6989ba944b286-sarvam-ai-partners-with-odisha-and-tamil-nadu-to-build-sovereign-ai-infrastructure-094430543-16x9.jpeg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "decided",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Manufacturing Today India"
+   ]
+  },
+  {
    "id": "Rd7c18d0f",
    "date": "2026-02-09",
    "date_precision": "day",
@@ -68084,12 +68397,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 5,
+   "n_sources": 3,
    "also_reported_by": [
     "Elets eGov",
-    "Business Today",
-    "Economic Times",
-    "Manufacturing Today India"
+    "Economic Times"
    ]
   },
   {
@@ -74007,7 +74318,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 14,
+   "n_sources": 15,
    "also_reported_by": [
     "Outlook Business",
     "ET Enterprise AI",
@@ -74018,6 +74329,7 @@ window.TRACKER_DATA = {
     "LatestLY",
     "Hindustan Times",
     "GK Today",
+    "Windows Forum",
     "YourStory.com",
     "Vajiram & Ravi",
     "Vision IAS",
