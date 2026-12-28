@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-27T06:04:02+00:00",
+  "generated_at": "2026-12-28T07:12:58+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-27",
+  "period_end": "2026-12-28",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1279,22 +1279,22 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
+     "text": "Indian AI Research Organization (IAIRO) SPV established by Gujarat government in 2026",
      "cites": [
       "Ra9ed9573"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "2026-27 state budget provisions for AI infrastructure and AI security grid upgrades",
+     "text": "AI infrastructure and security allocations in Gujarat 2026-27 state budget",
      "cites": [
-      "R95877a42",
-      "Rf2c1bca3"
+      "Rf2c1bca3",
+      "R95877a42"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "AI Centre of Excellence at GIFT City, Gandhinagar inaugurated in 2025",
+     "text": "AI Centre of Excellence at GIFT City in Gandhinagar inaugurated in 2025",
      "cites": [
       "R1841ffbd",
       "Ra9ed9573",
@@ -1314,15 +1314,15 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Department of Future set up for AI and skill development",
+     "text": "Department of Future set up for AI and skill development; AI CEO appointed",
      "cites": [
       "R1d5cc244",
-      "Rd0ffa930"
+      "Rb03c20fb"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 474.39 crore approved for Haryana AI Development Project (2025-2028)",
+     "text": "Rs 474.39 crore approved for Haryana AI Development Project and AI Mission",
      "cites": [
       "R56704031",
       "Rced0a45a"
@@ -1330,9 +1330,10 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rs 40 crore AI hubs in Gurugram and Panchkula approved",
+     "text": "Rs 40 crore Gurugram-Panchkula AI hubs cleared; Karnal AI Centre of Excellence ready",
      "cites": [
-      "Ra31f6469"
+      "Ra31f6469",
+      "R61f2cbaf"
      ]
     }
    },
@@ -1406,25 +1407,24 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "AI Committee for Ethical Use of AI in Governance formed",
+     "text": "AI Committee for Ethical Use of AI in Governance formed in 2026",
      "cites": [
       "R9b3c768e"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 997.50 crore approved by cabinet for BRAINZ AI innovation zone",
+     "text": "Rs 997.50 crore approved by Cabinet for Bengaluru Robotics and AI Innovation Zone",
      "cites": [
       "Recdfe018"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Karnataka Artificial Intelligence University approved and opened in Bengaluru (2026)",
+     "text": "Government-run Karnataka AI University opened in Bengaluru under 2026 Act",
      "cites": [
-      "Recdfe018",
-      "R8f051072",
-      "Rcdabce51"
+      "Rcdabce51",
+      "R8f051072"
      ]
     }
    },
@@ -1438,26 +1438,26 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Dedicated AI department created and IT department renamed for AI in 2026",
+     "text": "Department of IT, AI & Future Tech (2026); dedicated AI department created",
      "cites": [
       "R435f8de7",
-      "R1b255da2",
-      "Ref58a154"
+      "Ref58a154",
+      "R0182578b"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "2026-27 budget allocates funds for Kochi AI city project",
+     "text": "Funds allocated in 2026-27 state budget for AI city in Kochi",
      "cites": [
       "R168c19e6"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Two AI Centres of Excellence established; Thiruvananthapuram CoE launched in 2026",
+     "text": "Two AI Centres of Excellence approved; Thiruvananthapuram CoE launched in 2026",
      "cites": [
-      "R82061b81",
-      "Rd47ca5ca"
+      "Rd47ca5ca",
+      "R82061b81"
      ]
     }
    },
@@ -1923,6 +1923,109 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R65d5bbe8",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Khoji AI launched for crime suspect tracking in Punjab",
+   "summary": "Punjab's Khoji AI, introduced by PSCA, speeds up crime suspect identification by analyzing data in seconds, boosting smart policing and public safety.",
+   "source": "NewzTodays",
+   "url": "https://newztodays.com/punjab-launches-khoji-ai-for-rapid-crime-suspect-tracking/",
+   "image": "https://newztodays.com/wp-content/uploads/2026/12/punjab-launches-khoji-ai-for-rapid-crime-suspect-tracking-1798438522098-1.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R16cd5749",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "FIRs gets registered as people speak on camera: 4 Hyderabad police stations get AI upgrade, written complai...",
+   "summary": "FIRs gets registered as people speak on camera: 4 Hyderabad police stations get AI upgrade, written complai...",
+   "source": "Bhaskar English",
+   "url": "https://www.bhaskarenglish.in/national/news/hyderabad-police-stations-ai-upgrade-complaints-drop-140121448.html",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R3cfc300c",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Jaipur: Cyber fraud via voice cloning using AI; police issue advisory",
+   "summary": "राजस्थान पुलिस ने अधिकारियों और सहकर्मियों की पहचान अपनाकर की जा रही साइबर ठगी को लेकर एडवाइजरी जारी की है। ठग फर्जी…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/rajasthan/jaipur/rajasthan-police-warns-of-cyber-fraudsters-impersonating-officials-using-ai-voice-cloning-2026-12-28",
+   "image": "https://staticimg.amarujala.com/assets/images/2026/08/28/emapa-sarakara-sayabra-ekasaparata-karaga-tayara_95b28b573f1f09385071e1f720ba7599.jpeg?w=1200&dpr=1.0",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "जयपुर : अफसर और सहकर्मी बनकर साइबर ठगी, एआई से आवाज की नकल कर मांग रहे पैसे; पुलिस ने जारी की एडवाइजरी"
+  },
+  {
+   "id": "R87f88667",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "448 smart classrooms to be built in Udaipur-Salumbar, education via AI",
+   "summary": "448 smart classrooms to be built in Udaipur-Salumbar, education via AI",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/rajasthan/udaipur/news/448-smart-classrooms-to-be-built-in-udaipur-salumbar-learning-through-ai-dbp-140119262.html",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "उदयपुर-सलूंबर में 448 स्मार्ट क्लासरूम बनेंगे, एआई से पढ़ाई"
+  },
+  {
+   "id": "R988e2c54",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Mumbai's health sector leaps toward modern tech; AI and robotic surgeries in government hospitals too",
+   "summary": "कृत्रिम बुद्धिमत्ता (एआय) आणि रोबोटिक प्रणालींचा वापर खासगी रुग्णालयांपुरता मर्यादित न राहता सरकारी रुग्णालयांमध्येही सुरू झाला.",
+   "source": "Lokmat.com",
+   "url": "https://www.lokmat.com/mumbai/mumbais-healthcare-sector-leaps-towards-modern-technology-ai-and-robotic-surgeries-are-being-used-in-government-hospitals-too-a941/",
+   "image": "https://d3pc1xvrcw35tl.cloudfront.net/images/1200x900/ai-robot-hospital-fb_2026121847725.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "मुंबईतील आरोग्य क्षेत्राची आधुनिक तंत्रज्ञानाकडे झेप; सरकारी रुग्णालयांतही 'एआय' आणि रोबोटिक शस्त्रक्रियांच..."
+  },
+  {
    "id": "R028c2efd",
    "date": "2026-12-27",
    "date_precision": "day",
@@ -1958,6 +2061,82 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6f202cbc",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Assam",
+   "title": "Assam: GMCH, Medanta Team Perform Three Robotic Orthopaedic Surgeries in Guwahati",
+   "summary": "GMCH and a visiting team from Medanta Hospital performed two robot-assisted knee replacements and one ligament surgery in Guwahati.",
+   "source": "Howl.link",
+   "url": "https://t.co/9nBmxW9qpy",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/dy365live/media/media_files/2026/12/27/robotic-orthopaedic-surgeries-2026-12-27-08-22-00.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rc1ec8259",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Drones, AI Alerts and 20,300 Cops: Inside Bengaluru's Biggest New Year Security Grid",
+   "summary": "Bengaluru Police are deploying AI heat-mapping CCTV cameras, drones, and watchtowers to monitor crowds during New Year 2027 celebrations.",
+   "source": "Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/karnataka-news/bengaluru-new-year-2027-security-plan-ai-heat-mapping-20300-cops-metro-and-traffic-rules-articleshow-ot17v3u",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mavv09f2g49m3s3yjkpvea8v,imgname-bangalore-new-year-security-plans-1798378104289.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6b07226a",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Khoghi AI: Punjab Police introduces smart technology to track wanted criminals",
+   "summary": "Punjab has introduced an artificial intelligence-powered system to strengthen criminal investigations and help law enforcement agencies trace wanted suspects…",
+   "source": "24 News HD",
+   "url": "https://www.24newshd.tv/27-Dec-2026/khoghi-ai-punjab-police-introduces-smart-technology-track-wanted-criminals",
+   "image": "https://www.24newshd.tv/digital_images/large/2026-12-27/khoghi-ai-punjab-police-introduces-smart-technology-track-wanted-criminals-1798362353-3671.png",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R4c896edb",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Rajasthan Police warns against cybercriminals impersonating senior officials, colleagues using AI-generated voices | India News",
+   "summary": "Additional director general of police (Cyber Crime) V.K. Singh said cybercriminals gather information from websites and social media to gain employees’ trust.",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/rajasthan-police-warns-against-cybercriminals-impersonating-senior-officials-colleagues-using-ai-generated-voices-101798389149848.html",
+   "image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/photo-1760199789455-49098afd02f0_1798389431207_DDmo_1798389440935_dqsF_261980a1-b0e2-4074-905f-d5fe1fd58557_mJUL.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -2007,6 +2186,157 @@ window.TRACKER_DATA = {
    "title_original": "Sirsa News: आईआईटी रुड़की में सिरसा के शिक्षकों ने सीखीं रोबोटिक्स और एआई की बारीकियां"
   },
   {
+   "id": "R26bbdf72",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "AI will indicate employment paths on digital map, new service to launch in 18 divisions of UP",
+   "summary": "उत्तर प्रदेश कौशल विकास मिशन 'ब्लू डॉट्स एआई' प्लेटफॉर्म के माध्यम से युवाओं को डिजिटल नक्शे पर आसपास की नौकरियों की जानकारी देगा। यह पहल सभी 18 मंडलों में शुरू होगी, जिससे योग्यतानुसार रोजगार ढूंढना आसान होगा और कंपनियों को भी सही कर्मचारी मिल सकेंगे।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-up-digital-job-map-ai-to-guide-youth-to-employment-40483387.html",
+   "image": "https://www.jagranimages.com/images/2026/12/27/template/image/up-news-in-hindi-(3)-1798391934934_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "डिजिटल नक्शे पर AI बताएगा कहां मिलेगी रोजगार की राह, यूपी के 18 मंडलों में शुरू होगी नई सेवा"
+  },
+  {
+   "id": "R4bb1c772",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Obstacles in promotion for those who do not take AI training",
+   "summary": "बिहार के सभी छह लाख सरकारी शिक्षकों को 31 दिसंबर 2026 तक कर्मयोगी एप पर एआई प्रशिक्षण के लिए पंजीकरण कराना होगा। प्रशिक्षण के बाद प्रमाणपत्र 15 जनवरी 2027 तक जिला शिक्षा अधिकारियों को जमा करना अनिवार्य है। प्रशिक्षण प्रमाणपत्र सेवा पुस्तिका में दर्ज होगा और प्रशिक्षण नहीं लेने…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/bihar/muzaffarpur/bihar-teachers-must-complete-ai-training-to-qualify-for-promotion-201798374730216.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/2025/08/27/1600x900/logo/muzaffarpur_1756328396944_1756328402847.png",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एआई का प्रशिक्षण नहीं लेने वालों के प्रमोशन में लगेगा अड़ंगा"
+  },
+  {
+   "id": "R89076412",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Learn AI and robotics without engineering degree, 105 courses and 26 types of free training in Bharatpur",
+   "summary": "Learn AI and robotics without engineering degree, 105 courses and 26 types of free training in Bharatpur",
+   "source": "News18 Hindi",
+   "url": "https://hindi.news18.com/amp/news/rajasthan/bharatpur-bharatpur-rcat-ai-robotics-training-105-courses-26-free-courses-local18-11088484.html",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बिना इंजीनियरिंग डिग्री भी सीखें एआई और रोबोटिक्स, भरतपुर में होंगे 105 कोर्स और 26 तरह की ट्रेनिंग फ्री"
+  },
+  {
+   "id": "Rb3226aba",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Kaithal News: Youth will get training in AI, robotics and drones in ITI",
+   "summary": "Youth will receive training in AI, robotics, and drones at ITIs.",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/haryana/kaithal/youth-will-receive-training-in-ai-robotics-and-drones-at-itis-kaithal-news-c-245-1-kht1017-159856-2026-12-27",
+   "image": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/27/sasatha-navana-jathal-aaiitaaaii-ka-thara-karata-hae-vajaniapata_9959823ea73aad33f9408699b34fde6b.jpeg?w=1200&dpr=1.0",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Kaithal News: आईटीआई में युवाओं को मिलेगा एआई, रोबोटिक्स व ड्रोन का प्रशिक्षण"
+  },
+  {
+   "id": "R4c1d2664",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Ghansali students to experience AI world, grand event to be held in block auditorium on January 16",
+   "summary": "AI की दुनिया से रूबरू होंगे घनसाली के छात्र-छात्राएं, 16 जनवरी को ब्लॉक सभागार में होगा भव्य आयोजन…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/video/uttarakhand/tehri/video-students-in-ghansali-will-get-an-introduction-to-the-world-of-ai-a-grand-event-is-set-to-take-place-at-the-block-auditorium-on-january-16-2026-12-27",
+   "image": "https://posterimage.amarujala.com/1XHP9vq.0000000.jpg?w=1200&dpr=1.0",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "AI की दुनिया से रूबरू होंगे घनसाली के छात्र-छात्राएं, 16 जनवरी को ब्लॉक सभागार में होगा भव्य आयोजन"
+  },
+  {
+   "id": "R711ed454",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Country's first AI smart toilet in Nagpur? Automated from cleaning to flushing",
+   "summary": "तंत्रज्ञानाच्या मदतीने सार्वजनिक स्वच्छतेचा दर्जा उंचावण्यासाठी नागपूर महानगरपालिकेने एक अभिनव पाऊल उचललं आहे.",
+   "source": "www.deshonnati.com",
+   "url": "https://www.deshonnati.com/maharashtra/nagpur-ai-smart-toilet/273781",
+   "image": "https://dx.layout-365.com/Layout365Data/CMSDATA/Admin/Storyimage/369/1226/184027193058965.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Urban & transport",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "नागपूरमध्ये देशातील पहिलं AI स्मार्ट शौचालय? स्वच्छतेपासून फ्लशिंगपर्यंत सर्व कामे स्वयंचलित"
+  },
+  {
+   "id": "Re2a7a5ec",
+   "date": "2026-12-27",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Aaditya Thackeray fields against Ujani AI Data Center: supports farmers, fishermen",
+   "summary": "Aaditya Thackeray fields against Ujani AI Data Center: supports farmers, fishermen",
+   "source": "Divya Marathi",
+   "url": "https://divyamarathi.bhaskar.com/local/maharashtra/news/aditya-thackeray-ujni-ai-data-center-protest-support-140117824.html",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Sarkarnama"
+   ],
+   "lang": "mr",
+   "title_original": "उजनीतील AI डेटा सेंटरविरोधात आदित्य ठाकरे मैदानात: शेतकरी, मच्छिमारांच्या आंदोलनाला जाहीर पाठिंबा, सरकारला ..."
+  },
+  {
    "id": "Rb40d7dc8",
    "date": "2026-12-26",
    "date_precision": "day",
@@ -2043,29 +2373,6 @@ window.TRACKER_DATA = {
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
-  },
-  {
-   "id": "Rf745234d",
-   "date": "2026-12-26",
-   "date_precision": "day",
-   "state": "Karnataka",
-   "title": "Karnataka To Train 1 Lakh Officials In AI, Sets Three-Phase Governance Roadmap To 2047",
-   "summary": "Karnataka has presented an AI-driven governance plan in New Delhi, with a target of training 1 lakh officials in the first year and a three-phase roadmap up to 2047.",
-   "source": "The Bengaluru Live",
-   "url": "https://thebengalurulive.com/karnataka-ai-governance-roadmap-2047-one-lakh-officials-training/",
-   "image": "https://thebengalurulive.com/wp-content/uploads/2026/12/karnataka-vikasit-2047-ai-stall-delhi-20261226-wide.jpg",
-   "category": "skilling",
-   "tags": [
-    "skilling",
-    "strategy_policy"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 3,
-   "also_reported_by": [
-    "NammaWard",
-    "The New Indian Express"
-   ]
   },
   {
    "id": "R6b32d512",
@@ -2556,6 +2863,29 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R63fe5c59",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka Unveils AI-Driven Governance Vision for 2047",
+   "summary": "Karnataka presented its Vikasit Karnataka @ 2047 AI governance roadmap, aiming to train one lakh officials in AI and offer Kannada-first public services.",
+   "source": "Elets CIO",
+   "url": "https://cio.eletsonline.com/artificial-intelligence/karnataka-ai-governance-plan/77470/",
+   "image": "https://cio.eletsonline.com/wp-content/uploads/2026/12/karnataka-ai-governance.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "decided",
+   "n_sources": 4,
+   "also_reported_by": [
+    "The Bengaluru Live",
+    "NammaWard",
+    "The New Indian Express"
+   ]
+  },
+  {
    "id": "R9b9f30e7",
    "date": "2026-12-25",
    "date_precision": "day",
@@ -2574,6 +2904,30 @@ window.TRACKER_DATA = {
    "n_sources": 2,
    "also_reported_by": [
     "ETV Bharat"
+   ]
+  },
+  {
+   "id": "R0e8223c5",
+   "date": "2026-12-25",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI Cameras To Help Find Missing Devotees During Prakash Parv In Patna, Identify People By Clothing And Turban Colours",
+   "summary": "Patna will use artificial intelligence (AI)-based cameras, high-tech drones and mobile surveillance vehicles to strengthen security during the upcoming…",
+   "source": "Patna Press",
+   "url": "https://patnapress.com/patna-prakash-parv-ai-cameras-find-missing-devotees-surveillance/",
+   "image": "https://patnapress.com/wp-content/uploads/2026/12/d8a13c7c-77ed-462d-97c3-d9f684f66f53.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 5,
+   "also_reported_by": [
+    "Jagran",
+    "Deshaj Times",
+    "24CityNews",
+    "Prabhat Khabar"
    ]
   },
   {
@@ -2743,40 +3097,16 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "News18 Hindi",
     "Newstrack",
     "Hindi Khabar",
+    "AajTak",
     "News Watch India"
    ],
    "lang": "hi",
    "title_original": "माघ मेला 2027 : मिनी कुंभ की तर्ज पर होगा आयोजन, 450 एआई कैमरों से होगी निगरानी; 10 जनवरी तक पूरी होंगी तैयारियां"
-  },
-  {
-   "id": "R0146fbaa",
-   "date": "2026-12-25",
-   "date_precision": "day",
-   "state": "Bihar",
-   "title": "AI cameras to search for lost devotees at Prakash Parv based on clothes and turban",
-   "summary": "पटना में दशमेश श्री गुरु गोविंद सिंह जी महाराज के प्रकाश पर्व पर श्रद्धालुओं की सुरक्षा के लिए एआई कैमरे, हाईटेक ड्रोन और मोबाइल सर्विलांस वाहनों का उपयोग किया जाएगा। यह व्यवस्था भीड़ नियंत्रण, बिछड़े परिजनों को खोजने और आपात स्थिति में मदद पहुंचाने के लिए नौ दिनों तक सक्रिय…",
-   "source": "Jagran",
-   "url": "https://www.jagran.com/bihar/patna-city-patna-prakash-parv-ai-cameras-drones-boost-security-40481129.html",
-   "image": "https://www.jagranimages.com/images/2026/12/25/template/image/AI-1798209290139_v.webp",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Policing & safety",
-   "stage": "underway",
-   "n_sources": 4,
-   "also_reported_by": [
-    "Deshaj Times",
-    "24CityNews",
-    "Prabhat Khabar"
-   ],
-   "lang": "hi",
-   "title_original": "प्रकाश पर्व में बिछड़ गए श्रद्धालु तो AI कैमरे खोजेंगे, कपड़ों के रंग और पगड़ी से होगी पहचान"
   },
   {
    "id": "R2c4ccfab",
@@ -3539,27 +3869,6 @@ window.TRACKER_DATA = {
    "title_original": "ग्राम पंचायतों की बैठकों का हिसाब रखेगा AI: 'सभासार' एप से अपने आप तैयार होगी कार्यवाही"
   },
   {
-   "id": "Rd427aeee",
-   "date": "2026-12-23",
-   "date_precision": "day",
-   "state": "Bihar",
-   "title": "AI and digital skill training started for teachers in Bihar",
-   "summary": "बिहार में शिक्षकों के व्यावसायिक विकास के लिए छह दिवसीय आवासीय फैकल्टी डेवलपमेंट प्रोग्राम का आयोजन.",
-   "source": "Prabhat Khabar",
-   "url": "https://www.prabhatkhabar.com/state/bihar/gaya/faculty-development-program-ai-digital-tools",
-   "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798028664547/sizes/23gya_m_55_23122026_18-02d5df-hero.webp",
-   "category": "skilling",
-   "tags": [
-    "skilling"
-   ],
-   "sector": "Education",
-   "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "बिहार में शिक्षकों के लिए AI और डिजिटल कौशल प्रशिक्षण शुरू"
-  },
-  {
    "id": "Rb914c251",
    "date": "2026-12-23",
    "date_precision": "day",
@@ -3762,43 +4071,6 @@ window.TRACKER_DATA = {
    ]
   },
   {
-   "id": "Re3ffe892",
-   "date": "2026-12-22",
-   "date_precision": "day",
-   "state": "Gujarat",
-   "title": "Gujarat AI mission to train five lakh college students",
-   "summary": "Gujarat AI mission to train five lakh college students",
-   "source": "The Times of India",
-   "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-ai-mission-to-train-five-lakh-college-students/articleshow/136931950.cms",
-   "image": "",
-   "category": "skilling",
-   "tags": [
-    "skilling",
-    "strategy_policy"
-   ],
-   "sector": "Education",
-   "stage": "announced",
-   "n_sources": 17,
-   "also_reported_by": [
-    "Elets Technomedia",
-    "Open Magazine",
-    "The Indian Express",
-    "NYOOOZ",
-    "BW Education",
-    "EdexLive",
-    "Mena FN",
-    "The Hawk",
-    "Lokmat Times",
-    "DESIblitz",
-    "Gujarat Samachar",
-    "Social News XYZ",
-    "About Chromebooks",
-    "Indian Masterminds",
-    "TechnoSports Media Group",
-    "CASRAI"
-   ]
-  },
-  {
    "id": "R724e0589",
    "date": "2026-12-22",
    "date_precision": "day",
@@ -3958,15 +4230,20 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 8,
+   "n_sources": 13,
    "also_reported_by": [
     "संजीवनी समाचार संजीवनी समाचार",
     "Prabhat Khabar",
     "Jagran",
     "Hindustan",
+    "ETV Bharat",
     "FirstBihar",
     "Dainik Bhaskar",
-    "News18 Hindi"
+    "Breaking Tube",
+    "Insider Live",
+    "News18 Hindi",
+    "Lokmat News Hindi",
+    "JK 24x7 | News"
    ]
   },
   {
@@ -7354,7 +7631,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 14,
+   "n_sources": 27,
    "also_reported_by": [
     "The Blunt Times",
     "JournalArta",
@@ -7368,7 +7645,20 @@ window.TRACKER_DATA = {
     "Social News XYZ",
     "Indian Masterminds",
     "Dailyhunt",
-    "The Times of India"
+    "The Times of India",
+    "Elets Technomedia",
+    "Open Magazine",
+    "NYOOOZ",
+    "BW Education",
+    "EdexLive",
+    "Mena FN",
+    "Lokmat Times",
+    "DESIblitz",
+    "Gujarat Samachar",
+    "tennews.in",
+    "About Chromebooks",
+    "TechnoSports Media Group",
+    "CASRAI"
    ]
   },
   {
@@ -23880,6 +24170,27 @@ window.TRACKER_DATA = {
    "title_original": "यूपी पीईटी 2026: दूसरे दिन 66.75% अभ्यर्थियों ने दी परीक्षा, AI और CCTV से निगरानी, ब्लूटूथ के साथ पकड़ा गया मुन्नाभाई"
   },
   {
+   "id": "R7cc72c14",
+   "date": "2026-10-31",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Solapur Ujani Dam: All-party rasta roko agitation against Ujani AI data centre before administration action",
+   "summary": "उजनी धरणावरील या AI डेटा सेंटरमुळे सोलापूरच्या विकासाला चालना मिळणार असल्याचे जिल्हाधिकारी एस कार्तिकेयन यांनी प्रसिद्धी पत्रकतून सांगितलय.",
+   "source": "ABP Majha",
+   "url": "https://marathi.abplive.com/news/maharashtra/solapur-ujani-dam-ai-data-center-news-rasta-roko-staged-against-the-ujani-ai-data-center-the-administration-issued-a-clarification-on-28-points-even-before-protest-rohit-pawar-reaction-marathi-news-1444100",
+   "image": "https://feeds.abplive.com/onecms/images/uploaded-images/2026/10/31/20565f10baece998aa718ebe544eeeb61793428542134892_original.jpg?impolicy=abp_cdn&imwidth=1200",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Solapur Ujani Dam: उजनी AI डेटा सेंटर विरोधात सर्वपक्षीय रास्ता रोको प्रशासनाने आंदोलनापूर्वीच"
+  },
+  {
    "id": "R8ae091a7",
    "date": "2026-10-31",
    "date_precision": "day",
@@ -23895,10 +24206,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 2,
-   "also_reported_by": [
-    "ABP Majha"
-   ],
+   "n_sources": 1,
+   "also_reported_by": [],
    "lang": "mr",
    "title_original": "AI डेटा सेंटरला विरोध, उजनी धरण वाचवण्यासाठी रोहित पवार, धैर्यशील मोहिते आक्रमक"
   },
@@ -56047,25 +56356,27 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "Rdb24424b",
+   "id": "R2962f84e",
    "date": "2026-05-20",
    "date_precision": "day",
    "state": "Uttar Pradesh",
-   "title": "UP Data Centre Cluster to accelerate state’s AI Mission: CM Yogi Adityanath",
-   "summary": "“Dialogue should be established with major tech companies, including the Tata Group, to develop Lucknow as an 'AI City',” he said on Wednesday during a high-level review of the UPDCC programme, Project Ganga, and possible exemption from mandi fee and cess to promote in-house…",
-   "source": "ET Datacenters",
-   "url": "http://datacenters.economictimes.indiatimes.com/news/policy-land-power/yogi-adityanath-unveils-up-data-centre-cluster-to-boost-ai-development-in-uttar-pradesh/131238184",
-   "image": "https://etimg.etb2bimg.com/thumb/msid-131238184,imgsize-111432,width-1200,height=627,overlay-etdatacenters,resizemode-75/news/policy-land-power/yogi-adityanath-unveils-up-data-centre-cluster-to-boost-ai-development-in-uttar-pradesh.jpg",
+   "title": "AI mission will accelerate UP data center cluster: CM Yogi during review meeting",
+   "summary": "AI mission will accelerate UP data center cluster: CM Yogi during review meeting",
+   "source": "ANI News",
+   "url": "https://www.aninews.in/news/national/general-news/ai-mission-will-accelerate-up-data-center-cluster-cm-yogi-during-review-meeting20260521055147/",
+   "image": "",
    "category": "strategy_policy",
    "tags": [
     "strategy_policy",
     "infrastructure"
    ],
-   "sector": "Industry & startups",
+   "sector": "Cross-cutting",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 4,
    "also_reported_by": [
-    "Jansatta"
+    "News18 Hindi",
+    "Jansatta",
+    "ET Datacenters"
    ]
   },
   {
@@ -56152,28 +56463,6 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "देश ही नहीं 'ग्लोबल साउथ' का सबसे बड़ा AI कंप्यूट सेंटर बनेगा यूपी, टाटा जैसी बड़ी टेक कंपनियों से खुलेगा बातचीत का रास्ता - up to become global ai digital hub yogis vision"
-  },
-  {
-   "id": "Rc7f1968a",
-   "date": "2026-05-20",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "Preparation to make UP an AI hub, CM Yogi आदित्यनाथ holds review meeting with officials, gives these directions",
-   "summary": "मुख्यमंत्री योगी आदित्यनाथ ने बुधवार को अधिकारीयों संग हाई लेवल मीटिंग की.",
-   "source": "News18 Hindi",
-   "url": "https://hindi.news18.com/news/uttar-pradesh/lucknow-cm-yogi-adityanath-review-meeting-of-ai-data-centre-project-ganga-local18-ws-l-10495483.html",
-   "image": "https://images.news18.com/ibnkhabar/uploads/2026/05/cm-yogi-meeting-2-2026-05-c7f25d8ee06928384ded3d55a9f391ef-1200x675.jpg",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy",
-    "governance_body"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "UP को AI हब बनाने की तैयारी, CM योगी आदित्यनाथ ने की अधिकारियों संग समीक्षा, दिए ये निर्देश"
   },
   {
    "id": "R1a03a76d",
@@ -83890,6 +84179,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R27403d5c",
+   "date": "2025-07-04",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana Minister Rao Narbir Singh flags off Surgical Robot Yatra in Gurugram",
+   "summary": "The minister said that it is a matter of immense pride that Haryana is home to SS Innovations, a company leading India's charge in the global field of surgical robotics.",
+   "source": "ET HealthWorld",
+   "url": "https://health.economictimes.indiatimes.com/news/policy/haryana-minister-launches-revolutionary-surgical-robot-yatra-to-transform-healthcare/122238467",
+   "image": "https://etimg.etb2bimg.com/thumb/msid-122238467,imgsize-28722,width-1200,height=627,overlay-ethealth,resizemode-75/policy/haryana-minister-launches-revolutionary-surgical-robot-yatra-to-transform-healthcare.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R9c86d745",
    "date": "2025-07-02",
    "date_precision": "day",
@@ -93688,25 +93996,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R51b24250",
-   "date": "2024-09-06",
-   "date_precision": "day",
-   "state": "Telangana",
-   "title": "Global AI Summit 2024: Telangana CM Revanth Reddy assures govt support for AI promotion",
-   "summary": "Global AI Summit 2024: Telangana CM Revanth Reddy assures govt support for AI promotion",
-   "source": "ET Government",
-   "url": "http://government.economictimes.indiatimes.com/news/policy/global-ai-summit-2024-telangana-cm-revanth-reddy-assures-govt-support-for-ai-promotion/113094189",
-   "image": "",
-   "category": "strategy_policy",
-   "tags": [
-    "strategy_policy"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "Re4acc6ec",
    "date": "2024-09-06",
    "date_precision": "day",
@@ -93880,6 +94169,27 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R4b11028f",
+   "date": "2024-09-05",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "Telangana Chief Minister Revanth Reddy inaugurates Global AI Summit",
+   "summary": "Telangana Chief Minister Revanth Reddy inaugurates Global AI Summit",
+   "source": "Prokerala",
+   "url": "https://www.prokerala.com/news/photos/telangana-chief-minister-revanth-reddy-inaugurates-global-ai-summit-3711703.html",
+   "image": "",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "ET Government"
+   ]
+  },
+  {
    "id": "Rfd882f23",
    "date": "2024-09-05",
    "date_precision": "day",
@@ -93938,25 +94248,6 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
-   "id": "R4b11028f",
-   "date": "2024-09-05",
-   "date_precision": "day",
-   "state": "Telangana",
-   "title": "Telangana Chief Minister Revanth Reddy inaugurates Global AI Summit",
-   "summary": "Telangana Chief Minister Revanth Reddy inaugurates Global AI Summit",
-   "source": "Prokerala",
-   "url": "https://www.prokerala.com/news/photos/telangana-chief-minister-revanth-reddy-inaugurates-global-ai-summit-3711703.html",
-   "image": "",
-   "category": "events_outreach",
-   "tags": [
-    "events_outreach"
-   ],
-   "sector": "Cross-cutting",
-   "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
   },

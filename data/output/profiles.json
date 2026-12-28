@@ -186,29 +186,29 @@
  "Gujarat": {
   "ai_policy": {
    "status": "done",
-   "text": "Action Plan for AI implementation in governance approved by CM in 2025",
+   "text": "Action Plan for AI implementation in governance approved by Chief Minister in 2025",
    "cites": [
     "Rf50fa7d9"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV established by state in 2026",
+   "text": "Indian AI Research Organization (IAIRO) SPV established by Gujarat government in 2026",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "2026-27 state budget provisions for AI infrastructure and AI security grid upgrades",
+   "text": "AI infrastructure and security allocations in Gujarat 2026-27 state budget",
    "cites": [
-    "R95877a42",
-    "Rf2c1bca3"
+    "Rf2c1bca3",
+    "R95877a42"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence at GIFT City, Gandhinagar inaugurated in 2025",
+   "text": "AI Centre of Excellence at GIFT City in Gandhinagar inaugurated in 2025",
    "cites": [
     "R1841ffbd",
     "Ra9ed9573",
@@ -216,30 +216,29 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "741f74de1807",
-  "generated_at": "2026-12-23T06:22+00:00"
+  "input_hash": "002cdc3daea0",
+  "generated_at": "2026-12-28T06:36+00:00"
  },
  "Haryana": {
   "ai_policy": {
    "status": "done",
-   "text": "Haryana AI Mission 2026 unveiled with Rs 474 crore outlay",
+   "text": "Haryana AI Development Project (2025-2028) and Haryana AI Mission approved",
    "cites": [
-    "Ra92a52de",
-    "Rced0a45a",
-    "R5683822a"
+    "R56704031",
+    "Rced0a45a"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Department of Future set up for AI and skill development",
+   "text": "Department of Future set up for AI and skill development; AI CEO appointed",
    "cites": [
     "R1d5cc244",
-    "Rd0ffa930"
+    "Rb03c20fb"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 474.39 crore approved for Haryana AI Development Project (2025-2028)",
+   "text": "Rs 474.39 crore approved for Haryana AI Development Project and AI Mission",
    "cites": [
     "R56704031",
     "Rced0a45a"
@@ -247,14 +246,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 40 crore AI hubs in Gurugram and Panchkula approved",
+   "text": "Rs 40 crore Gurugram-Panchkula AI hubs cleared; Karnal AI Centre of Excellence ready",
    "cites": [
-    "Ra31f6469"
+    "Ra31f6469",
+    "R61f2cbaf"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "e24c8a832c82",
-  "generated_at": "2026-12-24T06:10+00:00"
+  "input_hash": "cc3a4aa76a26",
+  "generated_at": "2026-12-28T06:37+00:00"
  },
  "Himachal Pradesh": {
   "ai_policy": {
@@ -322,36 +322,37 @@
  },
  "Karnataka": {
   "ai_policy": {
-   "status": "none",
-   "text": "",
-   "cites": []
+   "status": "done",
+   "text": "Vikasit Karnataka @ 2047 AI governance roadmap unveiled in 2026",
+   "cites": [
+    "R63fe5c59"
+   ]
   },
   "ai_body": {
    "status": "done",
-   "text": "AI Committee for Ethical Use of AI in Governance formed",
+   "text": "AI Committee for Ethical Use of AI in Governance formed in 2026",
    "cites": [
     "R9b3c768e"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 997.50 crore approved by cabinet for BRAINZ AI innovation zone",
+   "text": "Rs 997.50 crore approved by Cabinet for Bengaluru Robotics and AI Innovation Zone",
    "cites": [
     "Recdfe018"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Karnataka Artificial Intelligence University approved and opened in Bengaluru (2026)",
+   "text": "Government-run Karnataka AI University opened in Bengaluru under 2026 Act",
    "cites": [
-    "Recdfe018",
-    "R8f051072",
-    "Rcdabce51"
+    "Rcdabce51",
+    "R8f051072"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "7b7b98421f1b",
-  "generated_at": "2026-12-19T05:37+00:00"
+  "input_hash": "21517be9faeb",
+  "generated_at": "2026-12-28T06:52+00:00"
  },
  "Kerala": {
   "ai_policy": {
@@ -363,31 +364,31 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Dedicated AI department created and IT department renamed for AI in 2026",
+   "text": "Department of IT, AI & Future Tech (2026); dedicated AI department created",
    "cites": [
     "R435f8de7",
-    "R1b255da2",
-    "Ref58a154"
+    "Ref58a154",
+    "R0182578b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "2026-27 budget allocates funds for Kochi AI city project",
+   "text": "Funds allocated in 2026-27 state budget for AI city in Kochi",
    "cites": [
     "R168c19e6"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Two AI Centres of Excellence established; Thiruvananthapuram CoE launched in 2026",
+   "text": "Two AI Centres of Excellence approved; Thiruvananthapuram CoE launched in 2026",
    "cites": [
-    "R82061b81",
-    "Rd47ca5ca"
+    "Rd47ca5ca",
+    "R82061b81"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "e19de6bc3e30",
-  "generated_at": "2026-12-24T06:11+00:00"
+  "input_hash": "299743d347c5",
+  "generated_at": "2026-12-28T07:03+00:00"
  },
  "Madhya Pradesh": {
   "ai_policy": {
