@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-28T07:12:58+00:00",
+  "generated_at": "2026-12-29T07:40:20+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-28",
+  "period_end": "2026-12-29",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1223,19 +1223,18 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years (2026)",
+     "text": "Rs 500 crore approved over 5 years for Chhattisgarh AI Mission",
      "cites": [
       "R7cc53f61",
-      "R6a784ca4",
       "R7c68173d"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled (2026)",
+     "text": "Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur in 2026",
      "cites": [
-      "Rcc6c8e84",
-      "Recb4eed4"
+      "Rcf15d28b",
+      "Rbc24715a"
      ]
     }
    },
@@ -1923,6 +1922,66 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R37177883",
+   "date": "2026-12-29",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "KEONICS e-Jnana to Launch January 1, 2027: Karnataka Training Centres Add AI and Microsoft 365",
+   "summary": "KEONICS plans to launch e-Jnana across Karnataka training centres on January 1, 2027, combining digital lessons with classroom teaching, daily labs and AI-use guidance.",
+   "source": "Windows Forum",
+   "url": "https://windowsforum.com/news/keonics-e-jnana-to-launch-january-1-2027-karnataka-training-centres-add-ai-and-microsoft-365.458906/",
+   "image": "https://windowsforum.com/attachments/windowsforum-keonics-e-jnana-to-launch-january-1-2027-karnataka-training-centres-add-ai-and-m-webp.198607/",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Ra10f9aed",
+   "date": "2026-12-29",
+   "date_precision": "day",
+   "state": "Manipur",
+   "title": "AI-enabled device helps flag cervical lesions in Imphal, 2,500 women screened",
+   "summary": "AI-enabled device helps flag cervical lesions in Imphal, 2,500 women screened",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/guwahati/ai-enabled-device-helps-flag-cervical-lesions-in-imphal-2500-women-screened/articleshow/137120630.cms",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rf517d316",
+   "date": "2026-12-29",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "AI education to start from new session in all three Bokaro Schools of Excellence",
+   "summary": "बोकारो जिले के तीन स्कूल ऑफ एक्सीलेंस में नए शैक्षणिक सत्र से आर्टिफिशियल इंटेलिजेंस आधारित पढ़ाई शुरू करने की तैयारी है। राज्य स्तर पर सरकारी विद्यालयों में वर्चुअल क्लासरूम की योजना बनाई जा रही है। एआई के जरिए विद्यार्थियों की सीखने और समझने की क्षमता का डिजिटल आकलन होगा।…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/jharkhand/bokaro/bokaro-schools-to-introduce-ai-based-learning-and-digital-assessments-201798489559086.amp.html",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बोकारो के तीनों स्कूल ऑफ एक्सीलेंस में नए सत्र से शुरू होगी एआई की पढ़ाई"
+  },
+  {
    "id": "R65d5bbe8",
    "date": "2026-12-28",
    "date_precision": "day",
@@ -1938,8 +1997,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "Times of Islamabad"
+   ]
   },
   {
    "id": "R16cd5749",
@@ -1960,6 +2021,218 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "R518dd145",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Andhra Pradesh Chief Minister unveils AI Living Labs at Secretariat",
+   "summary": "CM launches AI Living Labs in Amaravati to build an inclusive statewide AI ecosystem for skilling, innovation, and public-ready solutions.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-chief-minister-unveils-ai-living-labs-at-secretariat/article71865638.ece",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 5,
+   "also_reported_by": [
+    "NewsBytes",
+    "Livemint",
+    "Deccan Chronicle",
+    "TechnoSports Media Group"
+   ]
+  },
+  {
+   "id": "Rde3b5dc7",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Chhattisgarh juvenile home escape: 16 of 23 boys traced, AI surveillance mooted; child rights panel calls",
+   "summary": "Chhattisgarh juvenile home escape: 16 of 23 boys traced, AI surveillance mooted; child rights panel calls",
+   "source": "The Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-juvenile-home-escape-16-of-23-boys-traced-ai-surveillance-mooted-child-rights-panel-calls-for-rehab/articleshow/137113518.cms",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "governance_body"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R442540c3",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "AI In Legal Education: Priyank Kharge Holds Talks With NLSIU On Courses For Karnataka AI University",
+   "summary": "NLSIU talks with Priyank Kharge: AI training for law students, courses for the proposed Karnataka AI University, and a Centre of Excellence.",
+   "source": "The Bengaluru Live",
+   "url": "https://thebengalurulive.com/priyank-kharge-nlsiu-ai-legal-education-karnataka-ai-university/",
+   "image": "https://thebengalurulive.com/wp-content/uploads/2026/12/priyank-kharge-nlsiu-vice-chancellor-faculty-28122026-wide.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 4,
+   "also_reported_by": [
+    "Deccan Herald",
+    "Free Press Journal",
+    "Udayavani"
+   ]
+  },
+  {
+   "id": "R8bc03332",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka Steps Up Cyber Defence as AI Accelerates the Threat Landscape",
+   "summary": "Karnataka Steps Up Cyber Defence as AI Accelerates the Threat Landscape…",
+   "source": "varindia",
+   "url": "https://www.varindia.com/news/karnataka-steps-up-cyber-defence-as-ai-accelerates-the-threat-landscape",
+   "image": "https://newapi.varindia.com/storage/news/2026/12/uwTI0xtzlhpkVe9pvlikrPxujNlteONFBbwFfwNe.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R55238417",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "From the Floor - Driving Karnataka’s Business Growth Through Innovation, AI & Global Opportunities",
+   "summary": "Driving Karnataka’s Business Growth Through Innovation, AI & Global Opportunities…",
+   "source": "Economic Times",
+   "url": "https://m.economictimes.com/from-the-floor/driving-karnatakas-business-growth-through-innovation-ai-amp-global-opportunities/slideshow/137091196.cms",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R1a880ff4",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Pune among 10 districts with Maharashtra’s 25 AI training centres",
+   "summary": "Maharashtra has 25 centres offering AI-related courses across 10 districts, including Pune, according to information given in Parliament.",
+   "source": "NYOOOZ",
+   "url": "https://www.nyoooz.com/pune/among-10-districts-with-maharashtras-25-ai-training-centres-2026-12-28",
+   "image": "https://www.nyoooz.com/visual-assets/library/share/poster-jobs-skills-b-brand-en.jpg?v=2",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R089fd431",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Maharashtra Has 25 AI Training Centres As Centre Targets Skilling 1 Crore Youth In A Year",
+   "summary": "The information was shared by Minister of State (Independent Charge) for Skill Development and Entrepreneurship Jayant Chaudhary in response to an unstarred question raised by Sangli MP Vishal Patil.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/pune/maharashtra-has-25-ai-training-centres-as-centre-targets-skilling-1-crore-youth-in-a-year",
+   "image": "https://media.assettype.com/freepressjournal/2026-12-28/eu1lghi9/1001298467.png",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Ra9243d15",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "New Odisha 2047: AI, Semiconductors, Startups and Infrastructure Drive Transformation",
+   "summary": "Representational Image Odisha is transforming from a mineral-based economy into a technology-driven hub, embracing AI, semiconductors, infrastructure, startups and innovation under its Vision 2036 and 2047 roadmap.",
+   "source": "Content Media Solution",
+   "url": "https://contentmediasolution.com/business/new-odisha-2047-ai-semiconductors-startups-and-infrastructure-drive-transformation/",
+   "image": "https://contentmediasolution.com/wp-content/uploads/2026/06/content-media-solution.png",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "infrastructure"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R53cf4fbf",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Tripura",
+   "title": "Tripura Partners with IIT Madras, Google to Introduce AI-Based Learning in Schools",
+   "summary": "Tripura partners with IIT Madras and Google to introduce AI-based learning, digital classes and teacher training in government schools.",
+   "source": "ENewsTime",
+   "url": "https://enewstime.in/tripura-news/tripura-iit-madras-google-ai-based-education-schools-112385.html",
+   "image": "https://enewstime.in/wp-content/uploads/2026/12/IIT-Madras-Google.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 3,
+   "also_reported_by": [
+    "The News Mill",
+    "NDTV Profit"
+   ]
+  },
+  {
+   "id": "Rf5a6af5b",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Tripura",
+   "title": "Tripura focusing on technology, AI to improve quality of education: CM Manik Saha",
+   "summary": "Tripura Chief Minister Manik Saha on Monday said that the state government is focusing on the optimum use of technology and Artificial Intelligence (AI) to improve the quality of education and bridge...",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/news/national/tripura-focusing-on-technology-ai-to-improve-quality-of-education-cm-manik-saha-1156925",
+   "image": "https://assets.thehansindia.com/h-upload/2026/12/28/1740914-tripura.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Social News XYZ"
+   ]
   },
   {
    "id": "R3cfc300c",
@@ -2024,6 +2297,201 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "mr",
    "title_original": "मुंबईतील आरोग्य क्षेत्राची आधुनिक तंत्रज्ञानाकडे झेप; सरकारी रुग्णालयांतही 'एआय' आणि रोबोटिक शस्त्रक्रियांच..."
+  },
+  {
+   "id": "R2be68a4e",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Hi-tech model of exams in UP: Papers on tablets in AKTU, answers written in copy; AI keeping watch",
+   "summary": "उत्तर प्रदेश में मुख्यमंत्री योगी आदित्यनाथ के नेतृत्व में उच्च शिक्षा को तकनीक आधारित और पारदर्शी बनाने की पहल के तहत एकेटीयू ने डिजिटल प्रश्नपत्रों से परीक्षा शुरू की है। इस पायलट प्रोजेक्ट में एआई आधारित पहचान सत्यापन और डिजिटल प्रश्नपत्र वितरण जैसी स्वदेशी प्रणाली का उपयोग…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-aktu-digital-exams-up-modernizes-higher-education-with-tech-40484297.html",
+   "image": "https://www.jagranimages.com/images/2026/12/28/template/image/cm-yogi-28-dec-(7)-1798469075212_v.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Head Topics"
+   ],
+   "lang": "hi",
+   "title_original": "यूपी में परीक्षाओं का हाईटेक मॉडल: एकेटीयू में टैबलेट पर आए पेपर, कॉपी में लिखे गए उत्तर; एआई रख रहा नजर"
+  },
+  {
+   "id": "R354225bd",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Method of studying to change with AI in Deoria, teacher's role will also be important",
+   "summary": "देवरिया में सीबीएसई के प्रशिक्षण कार्यक्रम में विशेषज्ञों ने बताया कि कृत्रिम बुद्धिमत्ता एआई शिक्षा को रुचिकर और विश्लेषणात्मक बना सकती है। हालांकि, उन्होंने जोर दिया कि शिक्षक मानवीय मूल्यों और संस्कारों के विकास के लिए अपरिहार्य हैं, और तकनीक उनका विकल्प नहीं बन सकती।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/deoria-deoria-ai-transforms-education-teachers-role-remains-key-40484033.html?utm_source=homepage&utm_medium=uttar-pradesh&utm_campaign=hyperlocal",
+   "image": "https://www.jagranimages.com/images/2026/12/28/template/image/deoria-news-(44)-1798453877131_v.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "देवरिया में एआई से बदलेगा पढ़ाई का अंदाज, टीचर की भूमिका भी रहेगी अहम"
+  },
+  {
+   "id": "R78918b8b",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Noida News: Teachers given training in AI-based teaching",
+   "summary": "Training for teachers on AI-based learning…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/delhi-ncr/noida/training-for-teachers-on-ai-based-learning-noida-news-c-1-noi1095-5080085-2026-12-28",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Noida News: शिक्षकों को एआई आधारित पढ़ाई का प्रशिक्षण"
+  },
+  {
+   "id": "Re7656473",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Agricultural research in Pusa: New era of farming with AI, drones",
+   "summary": "डॉ राजेंद्र प्रसाद केंद्रीय कृषि विश्वविद्यालय, पूसा में 51+ परियोजनाओं, 7 नई श्री अन्न किस्मों पर मंथन। AI, ड्रोन से खेती का भविष्य तय होगा।…",
+   "source": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/state/bihar/samastipur/bihar-agriculture-pusa-university-ai-drone-farming-research-projects",
+   "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/28/1798457424150/sizes/28sam_m_16_28122026_59-502f18-hero.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Agriculture",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "पूसा में कृषि अनुसंधान: AI, ड्रोन से खेती का नया दौर"
+  },
+  {
+   "id": "R97592572",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Court files in MP to be digital, chatbot facility to be available, tender of 30 crore rupees issued",
+   "summary": "मध्यप्रदेश हाईकोर्ट पुराने न्यायिक रिकॉर्ड को डिजिटल बनाने और एआई से जोड़ने के लिए करीब 30 करोड़ रुपये का टेंडर जारी करेगा। इसमें सभी अदालतों के रिकॉर्ड स्कैन कर एआई आधारित खोज, सारांश और चैटबॉट सुविधा दी जाएगी।…",
+   "source": "Patrika News",
+   "url": "https://www.patrika.com/indore-news/court-files-in-mp-to-go-digital-chatbot-facility-to-be-provided-21345708",
+   "image": "https://cms.patrika.com/wp-content/uploads/2026/12/New-Project-5-13.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "MP में अदालतों की फाइलें होंगी डिजिटल, मिलेगी चैटबॉट की सुविधा, 30 करोड़ रुपए का टेंडर जारी"
+  },
+  {
+   "id": "R44f06e40",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Tribal students given robotics and artificial intelligence training at Adi Vigyan Mahotsav",
+   "summary": "Tribal students given robotics and artificial intelligence training at Adi Vigyan Mahotsav",
+   "source": "Daily Uttarakhand",
+   "url": "https://dailyuttarakhand.com/tribal-students-received-training-in-robotics-and-artificial-intelligence-at-the-adi-vigyan-mahotsav-tribal-science-festival/",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "events_outreach"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "आदि विज्ञान महोत्सव में जनजातीय विद्यार्थियों को दिया गया रोबोटिक्स और कृत्रिम बुद्धिमत्ता का प्रशिक्षण"
+  },
+  {
+   "id": "R234d6153",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Government scheme information through AI app, online tracking of complaints too",
+   "summary": "Listen to this article जिलाधिकारी मयूर दीक्षित ने डीसीएमएस शिकायत निवारण ऐप और स्वास्थ्य ऐप का किया शुभारंभNews127, हरिद्वार।जनकल्याणकारी योजनाओं की जानकारी और आमजन की शिकायतों के निस्तारण की प्रक्रिया को अधिक सरल, पारदर्शी और प्रभावी बनाने के लिए हरिद्वार में एआई तकनीक का…",
+   "source": "News 127",
+   "url": "https://www.news127.com/information-about-government-schemes-will-be-available-through-an-ai-app/",
+   "image": "https://www.news127.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-3.48.46-PM-1.jpeg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "strategy_policy"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एआई ऐप से मिलेगी सरकारी योजनाओं की जानकारी, शिकायतों का भी होगा ऑनलाइन ट्रैकिंग -"
+  },
+  {
+   "id": "R66091877",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Complaint resolution to be easy through AI in Haridwar, District Magistrate launches two apps",
+   "summary": "हरिद्वार में स्मार्ट प्रशासन की पहल, डीसीएमएस और स्वास्थ्य ऐप का शुभारंभ…",
+   "source": "Janta Se Rishta",
+   "url": "https://jantaserishta.com/local/uttarakhand/ai-will-make-grievance-resolution-easier-in-haridwar-the-district-magistrate-launched-two-apps--4971762",
+   "image": "https://jantaserishta.com/h-upload/2026/12/28/5704982-5fb9d559defe2428d77a7b48428e5a84.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हरिद्वार में एआई से होगा शिकायतों का समाधान आसान, जिलाधिकारी ने लॉन्च किए दो ऐप"
+  },
+  {
+   "id": "R743f322c",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "CM Sai's three years: New industrial possibilities created by new policy, Chhattisgarh progressing towards becoming semiconductor and AI hub",
+   "summary": "छत्तीसगढ़ में CM साय के तीन साल के कार्यकाल में 8.85 लाख करोड़ के निवेश प्रस्ताव, 3,271 नए उद्योग और 54 हजार से अधिक रोजगार से औद्योगिक विकास को मिली नई गति।…",
+   "source": "Haribhoomi",
+   "url": "https://www.haribhoomi.com/state-local/chhattishgarh/news/industrial-development-cm-sai-government-investment-startup-employment-growth-128029",
+   "image": "https://img.haribhoomi.com/uploadimage/library/16_9/16_9_5/Chhattisgarh_Industrial_Development_1798462106.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "सीएम साय के तीन साल : नई नीति से बनी नई औद्योगिक संभावनाएं, सेमीकंडक्टर और AI हब बनने की ओर अग्रसर छत्तीसगढ़"
   },
   {
    "id": "R028c2efd",
@@ -2137,8 +2605,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "Inshorts"
+   ]
   },
   {
    "id": "Re122cd87",
@@ -2390,6 +2860,25 @@ window.TRACKER_DATA = {
     "funding_budget"
    ],
    "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R5a982dcf",
+   "date": "2026-12-26",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Navagunjara in AI Era: Odisha Speaker Highlights Its Relevance at AIPRC 2026",
+   "summary": "Navagunjara in AI Era: Odisha Speaker Smt. Surama Padhy on Saturday said the Navagunjara concept from the Odia Sarala Mahabharata…",
+   "source": "The Samikhsya",
+   "url": "https://thesamikhsya.com/business/navagunjara-in-ai-era-odisha-speaker-highlights-its-relevance-at-aiprc-2026",
+   "image": "https://thesamikhsya.com/wp-content/uploads/2026/12/AIPR.jpeg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
@@ -2878,9 +3367,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "The Bengaluru Live",
+    "Elets eGov",
     "NammaWard",
     "The New Indian Express"
    ]
@@ -2901,9 +3391,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "ETV Bharat"
+    "ETV Bharat",
+    "Dainik Bhaskar"
    ]
   },
   {
@@ -2922,12 +3413,13 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 5,
+   "n_sources": 6,
    "also_reported_by": [
     "Jagran",
     "Deshaj Times",
     "24CityNews",
-    "Prabhat Khabar"
+    "Prabhat Khabar",
+    "News4Nation"
    ]
   },
   {
@@ -3719,6 +4211,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R09d6ea8e",
+   "date": "2026-12-23",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Odisha Seeks Global Odia Experts to Strengthen AI Education",
+   "summary": "AI education Odisha gains momentum as the state seeks global Odia scientists to strengthen AI curriculum, promote research and develop skilled talent across tec…",
+   "source": "Industry Odisha",
+   "url": "https://www.industryodisha.com/odisha-1/odisha-seeks-global-odia-experts-to-strengthen-ai-education",
+   "image": "https://www.industryodisha.com/media-file/1575",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "Ref127f77",
    "date": "2026-12-23",
    "date_precision": "day",
@@ -4230,7 +4742,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 13,
+   "n_sources": 14,
    "also_reported_by": [
     "संजीवनी समाचार संजीवनी समाचार",
     "Prabhat Khabar",
@@ -4243,7 +4755,8 @@ window.TRACKER_DATA = {
     "Insider Live",
     "News18 Hindi",
     "Lokmat News Hindi",
-    "JK 24x7 | News"
+    "JK 24x7 | News",
+    "Elets Technomedia"
    ]
   },
   {
@@ -9724,8 +10237,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "Moneycontrol.com"
+   ]
   },
   {
    "id": "R56694ef2",
@@ -14579,7 +15094,7 @@ window.TRACKER_DATA = {
    "summary": "AI to be used for creating question papers for council schools; teachers to receive training…",
    "source": "Amar Ujala",
    "url": "https://www.amarujala.com/delhi-ncr/noida/ai-be-used-for-creating-question-papers-for-council-schools-noida-news-c-23-1-lko1064-113305-2026-11-28",
-   "image": "https://staticimg.amarujala.com/assets/images/2021/10/26/noida_1635234632.jpeg?w=1200&dpr=1.0",
+   "image": "",
    "category": "deployment",
    "tags": [
     "deployment",
@@ -20970,7 +21485,7 @@ window.TRACKER_DATA = {
    "summary": "Youth will receive training in drone and AI technology…",
    "source": "Amar Ujala",
    "url": "https://www.amarujala.com/delhi-ncr/noida/youth-will-receive-training-in-drone-and-ai-technology-noida-news-c-1-noi1095-4927116-2026-11-12",
-   "image": "https://staticimg.amarujala.com/assets/images/2021/10/26/noida_1635234632.jpeg?w=1200&dpr=1.0",
+   "image": "",
    "category": "skilling",
    "tags": [
     "skilling"
@@ -28278,6 +28793,25 @@ window.TRACKER_DATA = {
    "title_original": "'ब्लू डॉट् एआय इकॉनॉमी’ डिजिटल प्लॅटफॉर्मद्वारे उमेदवार आणि उद्योगांची सांगड; कौशल्य, रोजगार, उद्योजकता व नाविन्यता मंत्री मंगलप्रभात लोढा"
   },
   {
+   "id": "R1e2a5a9b",
+   "date": "2026-10-13",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka govt cautious on use of AI in governance: Priyank Kharge",
+   "summary": "The Minister for Home, IT, BT & E-Governance, Govt of Karnataka, said the government will first look at responsible use of AI before deploying the technology in governance.",
+   "source": "YourStory.com",
+   "url": "https://yourstory.com/2026/10/karnataka-govt-cautious-on-use-of-ai-in-governance-priyank-kharge",
+   "image": "https://images.yourstory.com/cs/2/c5c652a0fb5a11eca125d7821ea2fbc4/65A04391-1791908589214.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "Rbfd44e7f",
    "date": "2026-10-13",
    "date_precision": "day",
@@ -28819,10 +29353,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 2,
-   "also_reported_by": [
-    "YourStory.com"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R9db7a3f8",
@@ -41365,11 +41897,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "decided",
-   "n_sources": 13,
+   "n_sources": 14,
    "also_reported_by": [
     "YourStory.com",
     "Inshorts",
     "ET Government",
+    "CNBC TV18",
     "The Financial Express",
     "Analytics India Magazine",
     "Sarvam AI",
@@ -42821,11 +43354,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Urban & transport",
    "stage": "announced",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "Telangana Today",
     "Onmanorama",
-    "The Statesman"
+    "The Statesman",
+    "Mathrubhumi English"
    ]
   },
   {
@@ -44291,9 +44825,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 4,
+   "n_sources": 5,
    "also_reported_by": [
     "DD News",
+    "Press Information Bureau",
     "News On AIR",
     "The Times of India"
    ]
@@ -44723,7 +45258,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 69,
+   "n_sources": 70,
    "also_reported_by": [
     "Deccan Herald",
     "CXOToday.com",
@@ -44760,6 +45295,7 @@ window.TRACKER_DATA = {
     "The Tribune",
     "Devdiscourse",
     "Big News Network.com",
+    "ANI News",
     "Mangalore Today",
     "PSU Watch",
     "DQ",
@@ -82170,6 +82706,26 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R2c8314dc",
+   "date": "2025-08-12",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Uttarakhand to setup next generation data centre & AI mission: CM",
+   "summary": "PIONEER EDGE NEWS SERVICE | Dehradun…",
+   "source": "Pioneer Edge",
+   "url": "https://pioneeredge.in/uttarakhand-to-setup-next-generation-data-centre-ai-mission-cm/",
+   "image": "https://pioneeredge.in/wp-content/uploads/2025/08/Uttarakhand-to-setup-next-generation-data-centre-AI-mission.jpeg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
   },
