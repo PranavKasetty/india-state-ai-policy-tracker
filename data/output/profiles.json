@@ -2,7 +2,7 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "AI Policy approved by state cabinet in December 2026",
+   "text": "Andhra Pradesh AI Policy approved by Cabinet in December 2026",
    "cites": [
     "R20415675"
    ]
@@ -19,14 +19,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
+   "text": "600 acres approved for Google Rs 90,000 crore AI data centres in Visakhapatnam",
    "cites": [
-    "R4b4deba7"
+    "R355de8d4",
+    "R2926047f"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8123d398867f",
-  "generated_at": "2026-12-26T06:00+00:00"
+  "input_hash": "0fbcbae16148",
+  "generated_at": "2026-12-30T06:27+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
@@ -87,38 +88,36 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved to boost sovereign AI, data centres, and training",
+   "text": "Bihar AI Policy 2026 approved by state government",
    "cites": [
-    "R493cca37",
-    "R4af400f2"
+    "R493cca37"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Special AI cell planned in every district for land-revenue work",
+   "text": "District-level special AI cells planned for land-revenue monitoring (2026)",
    "cites": [
     "Ra3ee576b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
+   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission (2026)",
    "cites": [
     "R6fdc0aaa",
-    "R68b64920",
-    "Rc9ad64e3"
+    "R68b64920"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI and engineering colleges in Muzaffarpur and Bhagalpur approved by cabinet",
+   "text": "AI and engineering colleges in Muzaffarpur and Bhagalpur approved by cabinet (2026)",
    "cites": [
     "Red2e6c19"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8d3c8a57b601",
-  "generated_at": "2026-12-27T05:47+00:00"
+  "input_hash": "d42ebaf1f461",
+  "generated_at": "2026-12-30T06:27+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
@@ -221,7 +220,7 @@
  "Haryana": {
   "ai_policy": {
    "status": "done",
-   "text": "Haryana AI Development Project (2025-2028) and Haryana AI Mission approved",
+   "text": "Haryana AI Development Project (2025-2028) approved by cabinet with Rs 474.39 crore",
    "cites": [
     "R56704031",
     "Rced0a45a"
@@ -229,15 +228,15 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Department of Future set up for AI and skill development; AI CEO appointed",
+   "text": "Department of Future established in 2025 to drive AI and skill development",
    "cites": [
     "R1d5cc244",
-    "Rb03c20fb"
+    "Rd0ffa930"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 474.39 crore approved for Haryana AI Development Project and AI Mission",
+   "text": "Rs 474.39 crore outlay approved for Haryana AI Development Project (2025-2028)",
    "cites": [
     "R56704031",
     "Rced0a45a"
@@ -245,15 +244,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 40 crore Gurugram-Panchkula AI hubs cleared; Karnal AI Centre of Excellence ready",
+   "text": "Rs 40-crore AI hubs in Gurugram and Panchkula approved in 2026",
    "cites": [
-    "Ra31f6469",
-    "R61f2cbaf"
+    "Ra31f6469"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "cc3a4aa76a26",
-  "generated_at": "2026-12-28T06:37+00:00"
+  "input_hash": "1c3a5b6cf6df",
+  "generated_at": "2026-12-30T06:30+00:00"
  },
  "Himachal Pradesh": {
   "ai_policy": {
@@ -268,21 +266,21 @@
   },
   "funding": {
    "status": "announced",
-   "text": "Rs 5 crore announced for BTech AI course at HPU in 2026",
+   "text": "Rs 5 crore announced by CM for BTech AI course at HPU",
    "cites": [
     "R2a909d0d"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated in 2023",
+   "text": "Vidhya Samiksha Kendra AI-driven data centre inaugurated by CM in 2023",
    "cites": [
     "R39cd627c"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "7dbb578601b0",
-  "generated_at": "2026-12-23T06:37+00:00"
+  "input_hash": "afa0481c7673",
+  "generated_at": "2026-12-30T06:31+00:00"
  },
  "Jharkhand": {
   "ai_policy": {
@@ -296,14 +294,14 @@
   },
   "ai_body": {
    "status": "announced",
-   "text": "Jharkhand Police to form AI Task Force",
+   "text": "Jharkhand Police to form dedicated AI Task Force",
    "cites": [
     "R25c27df1"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 23 crore approved for AI Centre of Excellence in Palamu",
+   "text": "Rs 23 crore approved by state for AI Centre of Excellence in Palamu",
    "cites": [
     "Re6d71311"
    ]
@@ -316,42 +314,43 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "88d546ba413d",
-  "generated_at": "2026-12-23T06:41+00:00"
+  "input_hash": "96d514233e32",
+  "generated_at": "2026-12-30T06:33+00:00"
  },
  "Karnataka": {
   "ai_policy": {
    "status": "done",
-   "text": "Vikasit Karnataka @ 2047 AI governance roadmap unveiled in 2026",
+   "text": "Vikasit Karnataka @ 2047 AI governance roadmap unveiled in December 2026",
    "cites": [
     "R63fe5c59"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "AI Committee for Ethical Use of AI in Governance formed in 2026",
+   "text": "AI Committee formed in 2026 for ethical use of AI in governance",
    "cites": [
     "R9b3c768e"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 997.50 crore approved by Cabinet for Bengaluru Robotics and AI Innovation Zone",
+   "text": "Rs 997.50 crore approved in 2026 for BRAINZ AI and robotics innovation zone",
    "cites": [
     "Recdfe018"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Government-run Karnataka AI University opened in Bengaluru under 2026 Act",
+   "text": "Karnataka Artificial Intelligence University opened in Bengaluru in December 2026",
    "cites": [
     "Rcdabce51",
-    "R8f051072"
+    "R8f051072",
+    "Recdfe018"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "21517be9faeb",
-  "generated_at": "2026-12-28T06:52+00:00"
+  "input_hash": "408522e88a69",
+  "generated_at": "2026-12-30T06:34+00:00"
  },
  "Kerala": {
   "ai_policy": {
@@ -392,7 +391,7 @@
  "Madhya Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "State AI Mission launched in 2026 with NVIDIA and Google partnerships",
+   "text": "State AI Mission launched in 2026",
    "cites": [
     "R1f2ae7f3",
     "Rd4a8d7a0"
@@ -410,19 +409,21 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI labs approved for 14 districts under state MoUs in 2026",
+   "text": "AI labs set up in Khandwa school and approved for 14 districts",
    "cites": [
-    "R6748f1e9"
+    "R6748f1e9",
+    "R38e59b75",
+    "R09931c73"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "cd504090ea5e",
-  "generated_at": "2026-12-24T06:12+00:00"
+  "input_hash": "9ce39cab9380",
+  "generated_at": "2026-12-30T06:39+00:00"
  },
  "Maharashtra": {
   "ai_policy": {
    "status": "done",
-   "text": "Maharashtra AI Policy 2026 approved by cabinet",
+   "text": "Artificial Intelligence Policy 2026 approved by Maharashtra Cabinet",
    "cites": [
     "R562864e1",
     "Rd3701e67"
@@ -430,24 +431,22 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Department of Electronics, IT and AI and AI commissionerate approved",
+   "text": "Independent Department of Electronics, IT and AI cleared by Cabinet",
    "cites": [
-    "Rd7d40f74",
     "Rbff13ca0",
-    "R24363ef8"
+    "Rd7d40f74"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore MahaAgri-AI Policy and Rs 260 crore AI plan approved",
+   "text": "Rs 500 crore MahaAgri-AI Policy unveiled by Maharashtra",
    "cites": [
-    "R5c8784f8",
-    "Radc0ac36"
+    "R5c8784f8"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Three AI Centres of Excellence sanctioned in Navi Mumbai, Pune and Nagpur",
+   "text": "Three AI Centres of Excellence sanctioned in Navi Mumbai, Pune, Nagpur",
    "cites": [
     "R4e3fc0b9",
     "R8cfdfa85",
@@ -455,8 +454,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "6ffd551fc243",
-  "generated_at": "2026-12-24T06:12+00:00"
+  "input_hash": "4b60873d57b4",
+  "generated_at": "2026-12-30T06:45+00:00"
  },
  "Manipur": {
   "ai_policy": {
@@ -556,19 +555,20 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Eliona AI Supercomputer for disaster preparedness unveiled in 2026",
+   "text": "ELIONA state-level AI supercomputing facility launched by NSDMA in 2026",
    "cites": [
-    "Ra8c17a13"
+    "Ra8c17a13",
+    "R1de7652a"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "8bab9dfcfc15",
-  "generated_at": "2026-11-24T10:35+00:00"
+  "input_hash": "606059e40b89",
+  "generated_at": "2026-12-30T06:45+00:00"
  },
  "Odisha": {
   "ai_policy": {
    "status": "done",
-   "text": "Odisha Artificial Intelligence Policy 2025 approved by cabinet",
+   "text": "Odisha Artificial Intelligence Policy 2025 approved by state cabinet",
    "cites": [
     "Rdecbc04d",
     "Rf88dd087"
@@ -576,29 +576,29 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Odisha Vigilance AI cell launched in 2025",
+   "text": "Odisha Vigilance AI cell launched to combat corruption in administration",
    "cites": [
     "R52b2a7e8"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 249.39 crore approved for AI-powered Cyber Command Centre",
+   "text": "Rs 249.39 crore approved for AI-powered Odisha Cyber Command Centre",
    "cites": [
     "R81c5b4bd"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 22,634 crore SentraForge AI sovereign compute project approved in 2026",
+   "text": "Rs 22,634 crore SentraForge AI sovereign compute project approved by state",
    "cites": [
     "R00b3c6a6",
-    "R56f90fa3"
+    "R657bba09"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "013cd9750c68",
-  "generated_at": "2026-12-24T06:13+00:00"
+  "input_hash": "aa05beb43c81",
+  "generated_at": "2026-12-30T06:46+00:00"
  },
  "Punjab": {
   "ai_policy": {
@@ -630,7 +630,7 @@
  "Rajasthan": {
   "ai_policy": {
    "status": "done",
-   "text": "Rajasthan AI-ML Policy 2026 approved by cabinet and launched",
+   "text": "Rajasthan AI-ML Policy 2026 approved and launched",
    "cites": [
     "R6a6bee70",
     "Rb81332ff"
@@ -643,7 +643,7 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 35 crore state investment for AI-powered energy management",
+   "text": "Rs 35 crore investment in AI-powered energy management",
    "cites": [
     "R84a8a61a",
     "R5af2b318"
@@ -651,14 +651,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 20 crore AI Centre of Excellence approved at Bikaner agriculture university",
+   "text": "Rajasthan's first high-tech AI lab built in Bikaner",
    "cites": [
-    "Rfa3fe8a9"
+    "R8fecdd3d"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "09d7f7533f4d",
-  "generated_at": "2026-12-24T06:14+00:00"
+  "input_hash": "cf1dca531056",
+  "generated_at": "2026-12-30T06:48+00:00"
  },
  "Sikkim": {
   "ai_policy": {
@@ -733,10 +733,9 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Telangana AI Innovation Hub and T-AIM launched by state",
+   "text": "Telangana AI Innovation Hub launched in 2025",
    "cites": [
-    "Rafe9a4a2",
-    "R51bb9eaf"
+    "Rafe9a4a2"
    ]
   },
   "funding": {
@@ -746,15 +745,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Telangana Green Skills & Applied AI Centre of Excellence launched in 2026",
+   "text": "Telangana Green Skills and Applied AI Centre of Excellence launched in 2026",
    "cites": [
     "R998e03d5",
     "R8807f260"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "5a5e2c54f57a",
-  "generated_at": "2026-12-19T05:39+00:00"
+  "input_hash": "147272b45be4",
+  "generated_at": "2026-12-30T06:49+00:00"
  },
  "Tripura": {
   "ai_policy": {
