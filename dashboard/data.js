@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-30T06:54:21+00:00",
+  "generated_at": "2026-12-31T07:08:11+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-30",
+  "period_end": "2026-12-31",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1114,10 +1114,10 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "600 acres approved for Google Rs 90,000 crore AI data centres in Visakhapatnam",
+     "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
      "cites": [
-      "R355de8d4",
-      "R2926047f"
+      "R4b4deba7",
+      "Re22154b4"
      ]
     }
    },
@@ -1138,8 +1138,8 @@ window.TRACKER_DATA = {
      "cites": []
     },
     "infrastructure": {
-     "status": "done",
-     "text": "MoU signed with NIT Arunachal to establish AI Centre of Excellence in 2026",
+     "status": "announced",
+     "text": "MoU signed with NIT Arunachal in 2026 for AI Centre of Excellence",
      "cites": [
       "Rc2b51146"
      ]
@@ -1223,18 +1223,19 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore approved over 5 years for Chhattisgarh AI Mission",
+     "text": "Rs 500 crore approved over five years for Chhattisgarh AI Mission",
      "cites": [
       "R7cc53f61",
+      "R6a784ca4",
       "R7c68173d"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur in 2026",
+     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled",
      "cites": [
-      "Rcf15d28b",
-      "Rbc24715a"
+      "Rcc6c8e84",
+      "Recb4eed4"
      ]
     }
    },
@@ -1501,7 +1502,7 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Independent Department of Electronics, IT and AI cleared by Cabinet",
+     "text": "Department of Electronics, IT and AI cleared by Maharashtra cabinet",
      "cites": [
       "Rbff13ca0",
       "Rd7d40f74"
@@ -1509,7 +1510,7 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore MahaAgri-AI Policy unveiled by Maharashtra",
+     "text": "Rs 500 crore MahaAgri-AI Policy unveiled in 2025",
      "cites": [
       "R5c8784f8"
      ]
@@ -1694,7 +1695,7 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 35 crore investment in AI-powered energy management",
+     "text": "Rs 35 crore state investment for AI-based energy management system",
      "cites": [
       "R84a8a61a",
       "R5af2b318"
@@ -1702,9 +1703,9 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rajasthan's first high-tech AI lab built in Bikaner",
+     "text": "Rs 20-crore AI Centre of Excellence approved at Bikaner agriculture university",
      "cites": [
-      "R8fecdd3d"
+      "Rfa3fe8a9"
      ]
     }
    },
@@ -1922,6 +1923,104 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "Rc003d23c",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Gurugram turns to IIT Gandhinagar, AI-powered FloodAstra+ 2.0 to tackle waterlogging",
+   "summary": "With more than 2,300 locations on its radar for potential waterlogging, the Municipal Corporation of Gurugram (MCG) has joined hands with IIT Gandhinagar to strengthen the citys defences against urban flooding through advanced technology and scientific analysis.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/gurugram/gurugram-turns-to-iit-gandhinagar-ai-powered-floodastra-2-0-to-tackle-waterlogging/amp/?utm=relatedarticles",
+   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTMzNmNkNmIwLTA0ZDYtMTFmMi1hZGU5LTMxODg2YmY4ZTc3ZC5qcGc=",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "partnership"
+   ],
+   "sector": "Urban & transport",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rb993d82e",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Bengaluru Uses AI Cameras for New Year Crowd Control",
+   "summary": "The Bengaluru City Police have drawn up an extensive security and crowd-management plan for New Year's Eve celebrations on December 31, deploying art…",
+   "source": "Dailyhunt",
+   "url": "https://m.dailyhunt.in/news/india/english/news+karnataka-epaper-newskarn/bengaluru+uses+ai+cameras+for+new+year+crowd+control-newsid-n738206461",
+   "image": "https://assets-news-bcdn.dailyhunt.in/cmd/resize/1200x630_75/fetchdata20/images/f8/c0/ff/f8c0ff0e5340e73ce5b403273524531832e296ccf83b80208265651fae63ec35.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R88026edb",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Odisha Expands Automated Appeal System to Ensure Time-Bound Public Services, Ama Sathi Chatbot Records 2.10 Lakh Interactions",
+   "summary": "Odisha expands digital governance with an Automated Appeal System for 242 online services and Ama Sathi WhatsApp chatbot access to 212 services in Odia and English.",
+   "source": "Oneindia",
+   "url": "https://www.oneindia.com/india/odisha-automated-appeal-system-and-ama-sathi-whatsapp-services-012-8304719.html",
+   "image": "https://imagesvs.oneindia.com/img/2026/12/odisha-digital-governance-1798691419824-1200x675.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R362c4b82",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Tamil Nadu",
+   "title": "TN pilots speech-to-text AI app for grievance petitions",
+   "summary": "Tamil Nadu is piloting an artificial intelligence (AI)-assisted grievance system that lets citizens dictate their complaints in Tamil using a smartphon…",
+   "source": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/31/tn-pilots-speech-to-text-ai-app-for-grievance-petitions",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-31%2F2cq8rvcl%2Fimages-2026-12-31T065246.623.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rbe6b7f2b",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "34 thousand primary teachers of Haryana to learn AI use, 900 master trainers to handle training command",
+   "summary": "हरियाणा के सरकारी स्कूलों में प्राथमिक शिक्षा को तकनीक आधारित बनाने की दिशा में शिक्षा विभाग ने बड़ा प्रशिक्षण अभियान शुरू करने की तैयारी की है। इसके तहत प्रदेश के करीब 34 हजार प्राथमिक शिक्षकों को…",
+   "source": "Punjab Kesari",
+   "url": "https://haryana.punjabkesari.in/haryana/news/34-000-primary-school-teachers-in-haryana-will-learn-to-use-ai-2414592",
+   "image": "https://img.punjabkesari.in/multimedia/914/0/0X0/0/static.punjabkesari.in/2026_12image_09_52_522336038teachers.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Haryana के 34 हजार प्राथमिक शिक्षक सीखेंगे एआई का इस्तेमाल, 900 मास्टर ट्रेनर संभालेंगे प्रशिक्षण की कमान"
+  },
+  {
    "id": "Rffc6b09c",
    "date": "2026-12-30",
    "date_precision": "day",
@@ -1975,6 +2074,65 @@ window.TRACKER_DATA = {
     "deployment"
    ],
    "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6a1b289e",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Arunachal Pradesh",
+   "title": "Arunachal Pradesh Governor pushes Geospatial Technology and AI to improve governance",
+   "summary": "Arunachal Pradesh Governor Lt Gen K.T. Parnaik (Retd) has urged state departments to develop applications powered by geospatial technology and Artificial Intelligence (AI) to improve public service delivery, strengthen governance and address development challenges across the…",
+   "source": "Northeast News – Northeast India news 24×7",
+   "url": "https://nenews.in/arunachal-pradesh/arunachal-pradesh-governor-pushes-geospatial-technology-and-ai-to-improve-governance/76021/",
+   "image": "https://nenews.in/wp-content/uploads/2026/12/Arunachal-Guv.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R330855ba",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Smart Robot May Soon Guide Passengers At Maharashtra Airports",
+   "summary": "Passengers at Maharashtra's airports may one day get help from a smart robot that can answer questions and guide them around the terminal.",
+   "source": "Pune Mirror",
+   "url": "https://punemirror.com/city/pune/smart-robot-may-soon-guide-passengers-at-maharashtra-airports/",
+   "image": "https://punemirror.com/wp-content/uploads/2026/12/Airport-robots-i.jpeg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Loksatta"
+   ]
+  },
+  {
+   "id": "R09823734",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Odisha",
+   "title": "Odisha Plans AI, QR Code-Based Tracking System To Prevent Liquor Adulteration",
+   "summary": "The Odisha Government is planning to modernise the legal distribution of potable alcohol through technology-driven security measures,…",
+   "source": "Ommcom News",
+   "url": "https://ommcomnews.com/odisha-news/odisha-plans-ai-qr-code-based-tracking-system-to-prevent-liquor-adulteration/",
+   "image": "https://ommcomnews.com/wp-content/uploads/2026/12/New-Project-25-12.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Revenue & citizen services",
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
@@ -2044,26 +2202,115 @@ window.TRACKER_DATA = {
    "title_original": "Solapur News: मोठी बातमी! ‘एआय’वर तयार होणार विद्यापीठाच्या प्रश्नपत्रिका; पेपरफुटीवर रामबाण उपाय; परीक्षेपूर्वी अर्धा तास आधी प्रश्नपत्रिका केंद्रांवर"
   },
   {
-   "id": "Rcc6edfaa",
+   "id": "R61102c86",
    "date": "2026-12-30",
    "date_precision": "day",
-   "state": "Maharashtra",
-   "title": "‘Smart robot’ for passenger assistance at state airports! Fast-paced moves from ‘MADC’",
-   "summary": "‘Smart robot’ for passenger assistance at state airports! Fast-paced moves from ‘MADC’",
-   "source": "Loksatta",
-   "url": "https://www.loksatta.com/nagpur/maharashtra-airport-smart-robot-passenger-guidance-update-zws-70-6354123/",
+   "state": "Uttar Pradesh",
+   "title": "Connecting youth to Yogi's vision of 'AI for All': Dr. GN Singh",
+   "summary": "Connecting youth to Yogi's vision of 'AI for All': Dr. GN Singh",
+   "source": "Dainik Hawk",
+   "url": "https://www.dainikhawk.com/news/state-news/uttar-pradesh-news/gorakhpur-ai-for-all-youth-pharma-education-dr-gn-singh-yogi-vision",
    "image": "",
-   "category": "deployment",
+   "category": "strategy_policy",
    "tags": [
-    "deployment",
-    "infrastructure"
+    "strategy_policy"
    ],
-   "sector": "Urban & transport",
+   "sector": "Cross-cutting",
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": [],
-   "lang": "mr",
-   "title_original": "राज्‍यातील विमानतळांवर प्रवाशांच्‍या मदतीसाठी ‘स्मार्ट रोबोट’! ‘एमएडीसी’कडून वेगवान हालचालींचे संकेत"
+   "lang": "hi",
+   "title_original": "योगी के विजन से युवाओं को जोड़ रहा ‘एआई फॉर ऑल’: डॉ. जीएन सिंह"
+  },
+  {
+   "id": "Re31394b8",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Vigilance Bureau in Bihar to use AI to crack down on corrupt officials",
+   "summary": "बिहार में भ्रष्टाचार के विरुद्ध कार्रवाई को अधिक प्रभावी बनाने के लिए निगरानी अन्वेषण ब्यूरो…",
+   "source": "News4Nation",
+   "url": "https://news4nation.com/bihar/patna/in-bihar-the-vigilance-bureau-will-use-ai-to-tighten-the-noose-on-the-corrupt-the-assistance-of-ca-and-bank-officials-will-also-be-sought-during-investigations-512708",
+   "image": "https://cdn.news4nation.com/Cloud/news/coverimage/30Dec2026/131f8fa1-1a24-4315-bed0-f0e834ed16c4.jpg?width=1200",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बिहार में भ्रष्टाचारियों पर AI से शिकंजा कसेगा निगरानी ब्यूरो, जांच में CA और बैंक अधिकारियों की भी ली जाएगी मदद"
+  },
+  {
+   "id": "R14fa9691",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "Diabetic retinopathy checkups via AI in Rajasthan under 'Mission Madhunetra'",
+   "summary": "राजस्थान में मधुमेह रोगियों में डायबिटिक रेटिनोपैथी का समय रहते पता लगाने के लिए 'मिशन मधुनेत्र एआई' शुरू किया गया है। एम्स दिल्ली के वैलिडेशन में 96 प्रतिशत सटीक रही इस तकनीक से ग्रामीण व दूरदराज के मरीजों को सीधा लाभ मिल रहा है और टाइप-1 मधुमेह के बच्चों की रोशनी भी सुरक्षित…",
+   "source": "Dainik Navajyoti",
+   "url": "https://dainiknavajyoti.com/rajasthan/jaipur/diabetic-retinopathy-will-be-diagnosed-with-ai-in-rajasthan-mission/article-177032",
+   "image": "https://dainiknavajyoti.com/media-webp/2026-12/image-1200-x-675-px)-(5)1.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "strategy_policy"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 3,
+   "also_reported_by": [
+    "Amar Ujala",
+    "Khaskhabar.com"
+   ],
+   "lang": "hi",
+   "title_original": "राजस्थान में एआई से होगी डायबिटिक रेटिनोपैथी की जांच, 'मिशन मधुनेत्र' से बचेगी आंखों की रोशनी"
+  },
+  {
+   "id": "Rbbe14baf",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Faridabad News: Education department to provide AI training to primary teachers",
+   "summary": "The Education Department will provide AI training to primary school teachers.",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/delhi-ncr/faridabad/the-education-department-will-provide-ai-training-to-primary-school-teachers-faridabad-news-c-26-1-fbd1023-89459-2026-12-30",
+   "image": "https://staticimg.amarujala.com/assets/images/2021/12/03/faridabad_1638533837.jpeg?w=1200&dpr=1.0",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "Faridabad News: प्राथमिक शिक्षकों को एआई का प्रशिक्षण देगा शिक्षा विभाग"
+  },
+  {
+   "id": "Rf787da49",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "36 police stations, 1000 CCTVs, AI and drones: Impenetrable security at Haridwar Kumbh",
+   "summary": "हरिद्वार कुंभ मेला-2027 में 15 करोड़ से ज्यादा श्रद्धालुओं के पहुंचने का अनुमान है.",
+   "source": "TV9 Hindi",
+   "url": "https://www.tv9hindi.com/state/uttarakhand/haridwar-kumbh-mela-2027-ai-crowd-management-security-15-crore-devotees-ig-dr-yogendra-singh-rawat-4007914.html",
+   "image": "https://images.tv9hindi.com/wp-content/uploads/2026/12/haridwar-kumbh-mela-2027-3.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "The Lucknow Tribune"
+   ],
+   "lang": "hi",
+   "title_original": "36 थाने, 1000 CCTV, AI और ड्रोन... हरिद्वार कुंभ में अभेद्य होगी सुरक्षा, 15 करोड़ श्रद्धालुओं पर नजर"
   },
   {
    "id": "R37177883",
@@ -2140,9 +2387,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "The Hindu"
+    "The Hindu",
+    "NYOOOZ"
    ]
   },
   {
@@ -2219,25 +2467,6 @@ window.TRACKER_DATA = {
     "deployment"
    ],
    "sector": "Policing & safety",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
-   "id": "R60c76639",
-   "date": "2026-12-29",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "UP teacher aspirants demand re-test over AI-generated questions row, commission says no",
-   "summary": "UPESSC rejected allegations of AI-generated questions and ruled out fresh TGT-PGT examinations.",
-   "source": "India Today",
-   "url": "https://www.indiatoday.in/india/story/up-tgt-pgt-exam-row-upessc-rejects-ai-question-claim-re-exam-3071224-2026-12-29",
-   "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/up-teachers-recruitment-exam-290226462-16x9_0.png?VersionId=SZ0dq9R5912oE3YI62A2qRJNXVt45hcP",
-   "category": "regulation_ethics",
-   "tags": [
-    "regulation_ethics"
-   ],
-   "sector": "Education",
    "stage": "announced",
    "n_sources": 1,
    "also_reported_by": []
@@ -2469,7 +2698,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 11,
+   "n_sources": 27,
    "also_reported_by": [
     "The Hindu",
     "NewsBytes",
@@ -2478,9 +2707,25 @@ window.TRACKER_DATA = {
     "ThePrint",
     "Deccan Chronicle",
     "TechnoSports Media Group",
+    "Business Today",
     "Elets eGov",
+    "The Times of India",
+    "Free Press Journal",
+    "SiliconIndia",
+    "IT Voice Media",
+    "EdexLive",
     "India Today",
-    "theopenpress.in"
+    "India TV News",
+    "CNBC TV18",
+    "Moneycontrol.com",
+    "Inshorts",
+    "PRESS Insider",
+    "Business Upturn",
+    "Indian Masterminds",
+    "theopenpress.in",
+    "Dailyhunt",
+    "prameyanews.com",
+    "Urban Acres"
    ]
   },
   {
@@ -2875,28 +3120,6 @@ window.TRACKER_DATA = {
    "title_original": "आदि विज्ञान महोत्सव में जनजातीय विद्यार्थियों को दिया गया रोबोटिक्स और कृत्रिम बुद्धिमत्ता का प्रशिक्षण"
   },
   {
-   "id": "R234d6153",
-   "date": "2026-12-28",
-   "date_precision": "day",
-   "state": "Uttarakhand",
-   "title": "Government scheme information through AI app, online tracking of complaints too",
-   "summary": "Listen to this article जिलाधिकारी मयूर दीक्षित ने डीसीएमएस शिकायत निवारण ऐप और स्वास्थ्य ऐप का किया शुभारंभNews127, हरिद्वार।जनकल्याणकारी योजनाओं की जानकारी और आमजन की शिकायतों के निस्तारण की प्रक्रिया को अधिक सरल, पारदर्शी और प्रभावी बनाने के लिए हरिद्वार में एआई तकनीक का…",
-   "source": "News 127",
-   "url": "https://www.news127.com/information-about-government-schemes-will-be-available-through-an-ai-app/",
-   "image": "https://www.news127.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-3.48.46-PM-1.jpeg",
-   "category": "deployment",
-   "tags": [
-    "deployment",
-    "strategy_policy"
-   ],
-   "sector": "Revenue & citizen services",
-   "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "एआई ऐप से मिलेगी सरकारी योजनाओं की जानकारी, शिकायतों का भी होगा ऑनलाइन ट्रैकिंग -"
-  },
-  {
    "id": "R66091877",
    "date": "2026-12-28",
    "date_precision": "day",
@@ -2912,8 +3135,12 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": [],
+   "n_sources": 4,
+   "also_reported_by": [
+    "News 127",
+    "Dainik Hawk",
+    "Jagran"
+   ],
    "lang": "hi",
    "title_original": "हरिद्वार में एआई से होगा शिकायतों का समाधान आसान, जिलाधिकारी ने लॉन्च किए दो ऐप"
   },
@@ -2937,6 +3164,27 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "सीएम साय के तीन साल : नई नीति से बनी नई औद्योगिक संभावनाएं, सेमीकंडक्टर और AI हब बनने की ओर अग्रसर छत्तीसगढ़"
+  },
+  {
+   "id": "Rcf6a2590",
+   "date": "2026-12-28",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "179 films from 80 countries to be shown in Jaipur: 60 made using AI; platform for 19 Rajasthan films",
+   "summary": "179 films from 80 countries to be shown in Jaipur: 60 made using AI; platform for 19 Rajasthan films",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/video/jaipur-film-festival-ai-cinema-mahakumbh-screening-rajasthan-films-140123637.html?type=video",
+   "image": "",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "जयपुर में 80 देशों की 179 फिल्में दिखाई जाएंगी: इनमें 60 फिल्में AI से बनी; राजस्थान की 19 फिल्मों को मिलेगा मंच - Jaipur News"
   },
   {
    "id": "R028c2efd",
@@ -3747,13 +3995,14 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "decided",
-   "n_sources": 6,
+   "n_sources": 7,
    "also_reported_by": [
     "FirstBihar",
     "The Times of India",
     "Jagran",
     "Prabhat Khabar",
-    "Agra Bharat"
+    "Agra Bharat",
+    "PropNewsTime"
    ]
   },
   {
@@ -4035,13 +4284,14 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 6,
+   "n_sources": 7,
    "also_reported_by": [
     "News18 Hindi",
     "Newstrack",
     "Hindi Khabar",
     "AajTak",
-    "News Watch India"
+    "News Watch India",
+    "Hindustan"
    ],
    "lang": "hi",
    "title_original": "माघ मेला 2027 : मिनी कुंभ की तर्ज पर होगा आयोजन, 450 एआई कैमरों से होगी निगरानी; 10 जनवरी तक पूरी होंगी तैयारियां"
@@ -6064,6 +6314,33 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R60c76639",
+   "date": "2026-12-20",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "UP teacher aspirants demand re-test over AI-generated questions row, commission says no",
+   "summary": "UPESSC rejected allegations of AI-generated questions and ruled out fresh TGT-PGT examinations.",
+   "source": "India Today",
+   "url": "https://www.indiatoday.in/india/story/up-tgt-pgt-exam-row-upessc-rejects-ai-question-claim-re-exam-3071224-2026-12-29",
+   "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/up-teachers-recruitment-exam-290226462-16x9_0.png?VersionId=SZ0dq9R5912oE3YI62A2qRJNXVt45hcP",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 8,
+   "also_reported_by": [
+    "Dainik Bhaskar",
+    "Navbharat Live",
+    "News18 Hindi",
+    "ABP News",
+    "Hindustan",
+    "Jagran",
+    "The Lallantop"
+   ]
+  },
+  {
    "id": "R340d70e7",
    "date": "2026-12-20",
    "date_precision": "day",
@@ -6133,31 +6410,6 @@ window.TRACKER_DATA = {
    ],
    "lang": "hi",
    "title_original": "UPSSSC की दो मुख्य परीक्षाएं संपन्न: 10,200 अभ्यर्थियों ने लिया हिस्सा; CCTV और AI से रहा कड़ा पहरा"
-  },
-  {
-   "id": "R4c6cb247",
-   "date": "2026-12-20",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "Candidate protest over PGT exam questions: Allegations of AI-generated paper in Prayagraj, exam cancellation demanded",
-   "summary": "Prayagraj PGT exam paper AI controversy protest latest updates.",
-   "source": "Dainik Bhaskar",
-   "url": "https://www.bhaskar.com/local/uttar-pradesh/prayagraj/elanganj,-city-elanganj/news/prayagraj-pgt-exam-controversy-ai-paper-allegation-students-protest-140033237.html",
-   "image": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/19/d4f27dfa-cce4-4b6f-8c2a-c12369378f9b_1797662401620.jpg",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Education",
-   "stage": "announced",
-   "n_sources": 4,
-   "also_reported_by": [
-    "Navbharat Live",
-    "Hindustan",
-    "Jagran"
-   ],
-   "lang": "hi",
-   "title_original": "पीजीटी परीक्षा के सवालों पर अभ्यर्थियों का विरोध: प्रयागराज में एआई से पेपर बनाने का आरोप, परीक्षा रद्द कर ..."
   },
   {
    "id": "Rf18bf606",
@@ -13571,7 +13823,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 34,
+   "n_sources": 35,
    "also_reported_by": [
     "ThePrint",
     "www.thesamaja.com",
@@ -13600,6 +13852,7 @@ window.TRACKER_DATA = {
     "The New Indian Express",
     "PropNewsTime",
     "YourStory.com",
+    "Emergent",
     "Communications Today",
     "The Indian Express",
     "The Hindu",
@@ -13931,7 +14184,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Industry & startups",
    "stage": "announced",
-   "n_sources": 23,
+   "n_sources": 24,
    "also_reported_by": [
     "Daily Pioneer",
     "digital terminal",
@@ -13943,6 +14196,7 @@ window.TRACKER_DATA = {
     "Urban Acres",
     "The South First",
     "www.thesamaja.com",
+    "ThePrint",
     "scanx.trade",
     "PSU Watch",
     "Digital Health News",
@@ -14439,7 +14693,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "underway",
-   "n_sources": 17,
+   "n_sources": 18,
    "also_reported_by": [
     "The Blunt Times",
     "ANI News",
@@ -14449,6 +14703,7 @@ window.TRACKER_DATA = {
     "The News Mill",
     "EdexLive",
     "Social News XYZ",
+    "tennews.in",
     "Indian Masterminds",
     "Dainik Jagran MP CG",
     "ETHRWorld.com",
@@ -41907,6 +42162,25 @@ window.TRACKER_DATA = {
    ]
   },
   {
+   "id": "Rc4a017aa",
+   "date": "2026-08-09",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Maharashtra's AI Portal Lets Citizens Report Unsafe Food In Seconds",
+   "summary": "Maharashtra's AI Portal Lets Citizens Report Unsafe Food In Seconds",
+   "source": "NDTV Food",
+   "url": "https://food.ndtv.com/news/maharashtras-ai-portal-lets-citizens-report-unsafe-food-in-seconds-11885637",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R9ee25d47",
    "date": "2026-08-09",
    "date_precision": "day",
@@ -45736,7 +46010,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 71,
+   "n_sources": 72,
    "also_reported_by": [
     "Deccan Herald",
     "CXOToday.com",
@@ -45791,6 +46065,7 @@ window.TRACKER_DATA = {
     "digital terminal",
     "Hindustan Times",
     "Inshorts",
+    "Emergent",
     "Telegraph India",
     "CIOL",
     "BW People",
@@ -47750,9 +48025,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "underway",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "ET Enterprise AI"
+    "ET Enterprise AI",
+    "ET HealthWorld"
    ]
   },
   {
@@ -50012,6 +50288,25 @@ window.TRACKER_DATA = {
     "pib.gov.in",
     "KNN India"
    ]
+  },
+  {
+   "id": "R70418be5",
+   "date": "2026-07-02",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Chhattisgarh AI Mission: छत्तीसगढ़ बनेगा AI हब! मुख्यमंत्री विष्णुदेव साय ने तैयार किया मेगा रोडमैप",
+   "summary": "छत्तीसगढ़ सरकार AI, भारतनेट, मोबाइल नेटवर्क, सेवा सेतु और डिजिटल परियोजनाओं को नई गति देगी। मुख्यमंत्री विष्णुदेव साय ने एआई आधारित सुशासन का विजन पेश किया।…",
+   "source": "Asianet News Hindi",
+   "url": "https://hindi.asianetnews.com/state/chhattisgarh/chhattisgarh-ai-mission-vishnu-deo-sai-ai-policy-mobile-network-bharatnet-seva-setu-digital-governance-articleshow-ez4s1wm",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01kwgcqw3stnmtghb7t50ac9wt,imgname-chhattisgarh-ai-mission-1782961664121.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rb3615ac7",
@@ -69315,6 +69610,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R79c2a45d",
+   "date": "2026-02-11",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Andhra Pradesh Cabinet clears irrigation works worth ₹344 crore, AI Living Labs initiative",
+   "summary": "Andhra Pradesh Cabinet approves key irrigation, energy, and governance proposals, addressing ghee adulteration and various administrative amendments.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-irrigation-works-worth-344-crore-ai-living-labs-initiative/article70619867.ece",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R5210e88c",
    "date": "2026-02-11",
    "date_precision": "day",
@@ -69706,10 +70021,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "decided",
-   "n_sources": 2,
-   "also_reported_by": [
-    "The Hindu"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Re7f68cab",

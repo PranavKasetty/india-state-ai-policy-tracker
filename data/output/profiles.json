@@ -2,7 +2,7 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "Andhra Pradesh AI Policy approved by Cabinet in December 2026",
+   "text": "State AI Policy approved by AP Cabinet in December 2026",
    "cites": [
     "R20415675"
    ]
@@ -19,15 +19,15 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "600 acres approved for Google Rs 90,000 crore AI data centres in Visakhapatnam",
+   "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
    "cites": [
-    "R355de8d4",
-    "R2926047f"
+    "R4b4deba7",
+    "Re22154b4"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "0fbcbae16148",
-  "generated_at": "2026-12-30T06:27+00:00"
+  "input_hash": "52f5dab6705b",
+  "generated_at": "2026-12-31T06:29+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
@@ -46,15 +46,15 @@
    "cites": []
   },
   "infrastructure": {
-   "status": "done",
-   "text": "MoU signed with NIT Arunachal to establish AI Centre of Excellence in 2026",
+   "status": "announced",
+   "text": "MoU signed with NIT Arunachal in 2026 for AI Centre of Excellence",
    "cites": [
     "Rc2b51146"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "09f0032f65aa",
-  "generated_at": "2026-11-25T08:54+00:00"
+  "input_hash": "afb57007e31f",
+  "generated_at": "2026-12-31T06:31+00:00"
  },
  "Assam": {
   "ai_policy": {
@@ -122,7 +122,7 @@
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved and launched in 2026",
+   "text": "Chhattisgarh AI Mission approved and launched with Rs 500 crore over five years",
    "cites": [
     "R7cc53f61",
     "R35468c34",
@@ -136,23 +136,24 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore approved over 5 years for Chhattisgarh AI Mission",
+   "text": "Rs 500 crore approved over five years for Chhattisgarh AI Mission",
    "cites": [
     "R7cc53f61",
+    "R6a784ca4",
     "R7c68173d"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur in 2026",
+   "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled",
    "cites": [
-    "Rcf15d28b",
-    "Rbc24715a"
+    "Rcc6c8e84",
+    "Recb4eed4"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "76dec9fbf94b",
-  "generated_at": "2026-12-29T07:27+00:00"
+  "input_hash": "886912b82cde",
+  "generated_at": "2026-12-31T06:32+00:00"
  },
  "Goa": {
   "ai_policy": {
@@ -423,7 +424,7 @@
  "Maharashtra": {
   "ai_policy": {
    "status": "done",
-   "text": "Artificial Intelligence Policy 2026 approved by Maharashtra Cabinet",
+   "text": "Maharashtra AI Policy 2026 approved by cabinet",
    "cites": [
     "R562864e1",
     "Rd3701e67"
@@ -431,7 +432,7 @@
   },
   "ai_body": {
    "status": "done",
-   "text": "Independent Department of Electronics, IT and AI cleared by Cabinet",
+   "text": "Department of Electronics, IT and AI cleared by Maharashtra cabinet",
    "cites": [
     "Rbff13ca0",
     "Rd7d40f74"
@@ -439,7 +440,7 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore MahaAgri-AI Policy unveiled by Maharashtra",
+   "text": "Rs 500 crore MahaAgri-AI Policy unveiled in 2025",
    "cites": [
     "R5c8784f8"
    ]
@@ -454,8 +455,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "4b60873d57b4",
-  "generated_at": "2026-12-30T06:45+00:00"
+  "input_hash": "22f88c03d24c",
+  "generated_at": "2026-12-31T06:41+00:00"
  },
  "Manipur": {
   "ai_policy": {
@@ -630,7 +631,7 @@
  "Rajasthan": {
   "ai_policy": {
    "status": "done",
-   "text": "Rajasthan AI-ML Policy 2026 approved and launched",
+   "text": "Rajasthan AI-ML Policy 2026 approved by cabinet and launched",
    "cites": [
     "R6a6bee70",
     "Rb81332ff"
@@ -643,7 +644,7 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 35 crore investment in AI-powered energy management",
+   "text": "Rs 35 crore state investment for AI-based energy management system",
    "cites": [
     "R84a8a61a",
     "R5af2b318"
@@ -651,14 +652,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rajasthan's first high-tech AI lab built in Bikaner",
+   "text": "Rs 20-crore AI Centre of Excellence approved at Bikaner agriculture university",
    "cites": [
-    "R8fecdd3d"
+    "Rfa3fe8a9"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "cf1dca531056",
-  "generated_at": "2026-12-30T06:48+00:00"
+  "input_hash": "9b2ccf20d4bc",
+  "generated_at": "2026-12-31T06:42+00:00"
  },
  "Sikkim": {
   "ai_policy": {
