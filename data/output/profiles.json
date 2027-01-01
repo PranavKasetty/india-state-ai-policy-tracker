@@ -185,21 +185,21 @@
  "Gujarat": {
   "ai_policy": {
    "status": "done",
-   "text": "Action Plan for AI implementation in governance approved by Chief Minister in 2025",
+   "text": "Action Plan for AI implementation in governance approved in 2025",
    "cites": [
     "Rf50fa7d9"
    ]
   },
   "ai_body": {
    "status": "done",
-   "text": "Indian AI Research Organization (IAIRO) SPV established by Gujarat government in 2026",
+   "text": "Indian AI Research Organization (IAIRO) SPV established in 2026",
    "cites": [
     "Ra9ed9573"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "AI infrastructure and security allocations in Gujarat 2026-27 state budget",
+   "text": "AI infrastructure and security upgrades funded in 2026-27 state budget",
    "cites": [
     "Rf2c1bca3",
     "R95877a42"
@@ -207,7 +207,7 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI Centre of Excellence at GIFT City in Gandhinagar inaugurated in 2025",
+   "text": "AI Centre of Excellence at GIFT City, Gandhinagar inaugurated in 2025",
    "cites": [
     "R1841ffbd",
     "Ra9ed9573",
@@ -215,8 +215,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "002cdc3daea0",
-  "generated_at": "2026-12-28T06:36+00:00"
+  "input_hash": "4fbdd02cf6da",
+  "generated_at": "2027-01-01T06:58+00:00"
  },
  "Haryana": {
   "ai_policy": {

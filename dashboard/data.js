@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2026-12-31T07:08:11+00:00",
+  "generated_at": "2027-01-01T07:09:38+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2026-12-31",
+  "period_end": "2027-01-01",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1279,14 +1279,14 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "done",
-     "text": "Indian AI Research Organization (IAIRO) SPV established by Gujarat government in 2026",
+     "text": "Indian AI Research Organization (IAIRO) SPV established in 2026",
      "cites": [
       "Ra9ed9573"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "AI infrastructure and security allocations in Gujarat 2026-27 state budget",
+     "text": "AI infrastructure and security upgrades funded in 2026-27 state budget",
      "cites": [
       "Rf2c1bca3",
       "R95877a42"
@@ -1294,7 +1294,7 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "AI Centre of Excellence at GIFT City in Gandhinagar inaugurated in 2025",
+     "text": "AI Centre of Excellence at GIFT City, Gandhinagar inaugurated in 2025",
      "cites": [
       "R1841ffbd",
       "Ra9ed9573",
@@ -1923,6 +1923,154 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "R5eb7f28b",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Better facilities, AI learning and nutrition: Andhra govt schools see enrolment boost",
+   "summary": "The government said it aims to make quality education accessible to every child, irrespective of their family's financial circumstances.",
+   "source": "NewsMeter",
+   "url": "https://newsmeter.in/education/better-facilities-ai-learning-and-nutrition-andhra-govt-schools-see-enrolment-boost-782442",
+   "image": "https://newsmeter.in/h-upload/2027/01/01/451634-nm-1798769624804-newsmeter-cover-1500x900-2027-01-01-02-13-42.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rbdf33c68",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Maharashtra’s Samruddhi Mahamarg gets AI eye across 701 km: Speed cheats have nowhere left to hide",
+   "summary": "Maharashtra’s Samruddhi Mahamarg gets AI eye across 701 km: Speed cheats have nowhere left to hide",
+   "source": "The Indian Express",
+   "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-samruddhi-mahamarg-expressway-ai-701-km-speed-cheats-11029189/",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R6d3769eb",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Now AI will predict crime locations and timings, Gorakhpur Police and IIM Ahmedabad are building a model",
+   "summary": "गोरखपुर पुलिस IIM अहमदाबाद के साथ मिलकर AI आधारित प्रेडिक्टिव पुलिसिंग मॉडल बना रही है.",
+   "source": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-gorakhpur-police-ai-crime-prediction-model-iim-ahmedabad-crime-hotspot-mapping-up-news",
+   "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/12/31/1798747521054/sizes/gorakhpur-ai-crime-prediction-9dfe1b-hero.webp",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "अब AI बताएगा कहां और कब हो सकता है अपराध, गोरखपुर पुलिस और IIM अहमदाबाद मिलकर बना रहे मॉडल"
+  },
+  {
+   "id": "R5c4fe659",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "AI will detect E. coli-like bacteria in Bhopal's water, robots will monitor pipeline leaks",
+   "summary": "भोपाल के वार्ड-34 में दो पानी की टंकियों की आपूर्ति लाइन पर 8 एआई सेंसर लगाए जाएंगे। जिनसे पीएच, क्लोरीन, टरबिडिटी और ई-कोलाई जैसे बैक्टीरिया की रियल टाइम निगरानी होगी। पाइपलाइन लीकेज और खराबी पकड़ने के लिए रोबोट का ट्रायल किया जाएगा।…",
+   "source": "Nai Dunia",
+   "url": "https://www.naidunia.com/madhya-pradesh/bhopal-ai-to-detect-bacteria-in-bhopals-drinking-water-8487813",
+   "image": "https://img.naidunia.com/naidunia/ndnimg/01012027/01_01_2027-bhopal_water_supply_ai_based_sensors.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "भोपाल के पानी में ई-कोलाई जैसे बैक्टीरिया पकड़ेगा AI, रोबोट करेगा पाइपलाइन लीकेज की निगरानी"
+  },
+  {
+   "id": "Rc77afbd4",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "MP Higher Education 2027: Recruitment for 5,328 posts, AI labs and 25 thousand research scholarships",
+   "summary": "मध्य प्रदेश उच्च शिक्षा विभाग की 2027 की योजनाओं का पूरा ब्योरा। जानें 5,328 पदों की भर्ती, AI-सेमीकंडक्टर लैब, भाषा पाठ्यक्रम, शोध छात्रवृत्ति और कोचिंग नियमों में क्या बदलाव होंगे।…",
+   "source": "Raj Express",
+   "url": "https://rajexpress.com/madhya-pradesh-news/new-year-mp-higher-education-2027-ai-semiconductor-labs-5328-recruitment-research-fellowship-20261231075501",
+   "image": "https://rajexpress.com/cdn-cgi/image/width=1200,quality=80,format=auto,height=630,fit=cover,gravity=auto,onerror=redirect/https://storage.googleapis.com/raj-express-raw-media/raj-express-production/images/24ec800c-aa94-4147-962b-fdbda9ac7086.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "MP उच्च शिक्षा 2027: 5,328 पदों पर भर्ती, AI लैब और 25 हजार शोध छात्रवृत्ति"
+  },
+  {
+   "id": "R7d55d361",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "MP Investment News: Focus on AI-data center and GCC, Madhya Pradesh on path to becoming a tech hub",
+   "summary": "मध्यप्रदेश ने 2026 में टेक ग्रोथ कॉन्क्लेव, सेमीकॉन इंडिया और वैश्विक मंचों पर निवेश अवसर पेश किए। टेक्नोलॉजी सेक्टर में हजारों करोड़ के प्रस्ताव मिले।…",
+   "source": "Asianet News Hindi",
+   "url": "https://hindi.asianetnews.com/state/madhya-pradesh/mp-technology-investment-2026-semiconductor-ai-gcc-data-centre-mohan-yadav-semicon-india-2026-mp-tech-growth-conclave-articleshow-8v93ngl",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mb7pm8mzhy1tmmy8sv7ve27x,imgname-mp-technology-investment-2026-1798776169119.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "MP Investment News: AI-डेटा सेंटर और GCC पर फोकस, टेक्नोलॉजी हब बनने की राह पर मध्यप्रदेश"
+  },
+  {
+   "id": "Ra3288949",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana's warehouses will be high-tech, preparation to monitor grain using AI cameras",
+   "summary": "Haryana's warehouses will be high-tech, preparation to monitor grain using AI cameras",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/chandigarh/news/haryana39s-warehouses-will-be-hi-tech-preparations-to-monitor-grains-with-ai-cameras-dbp-140161365.html",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Agriculture",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हरियाणा के गोदाम होंगे हाईटेक, एआई कैमरों से अनाज की निगरानी की तैयारी"
+  },
+  {
    "id": "Rc003d23c",
    "date": "2026-12-31",
    "date_precision": "day",
@@ -2000,6 +2148,107 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R55130b25",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "RNIT AI Solutions Secures Andhra Pradesh Pilot Order For 519 ITIs Covering 1.22 Lakh Students",
+   "summary": "RNIT AI Solutions has expanded its government technology portfolio through a two-month paid pilot work order in Andhra Pradesh.",
+   "source": "Sahi",
+   "url": "https://www.sahi.com/news/rnit-ai-solutions-secures-andhra-pradesh-pilot-order-for-519-itis-covering-1-22-lakh-students",
+   "image": "https://www.sahi.com/assets/uploads/1051_PE_1_CORPORATE_31_12_2026_16x9_a8cb920886.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R0993857a",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Kerala",
+   "title": "AI-recreated Chief Ministers to feature in Keralam Assembly literary fest starting on January 7, 2027",
+   "summary": "Kerala's LiL Fest 2027 features AI-recreated former Chief Ministers and 2.5 crore books with sessions, stalls, and awards.",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
+   "image": "https://th-i.thgim.com/public/news/national/kerala/ar05v2/article71875744.ece/alternates/LANDSCAPE_1200/assembly.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R78d2f639",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "AI-Driven Cyberattacks On Banks Could Spread To Critical Infrastructure, Warns Maharashtra Cyber Chief",
+   "summary": "AI-Driven Cyberattacks On Banks Could Spread To Critical Infrastructure, Warns Maharashtra Cyber Chief",
+   "source": "News18",
+   "url": "https://www.news18.com/india/ai-cyberattacks-banks-maharashtra-cyber-chief-warning-ws-l-10490944.html",
+   "image": "",
+   "category": "governance_body",
+   "tags": [
+    "governance_body"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R95a3110d",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Punjab signs MoU with Microsoft partners to promote AI education",
+   "summary": "Punjab signs an MoU with Microsoft partners to expand AI training, digital skills and technology use in government institutions.",
+   "source": "samaa tv",
+   "url": "https://www.samaa.tv/2087363158-punjab-signs-mou-with-microsoft-partners-to-promote-ai-education",
+   "image": "https://images.samaa.tv/images/Punjab-Microsoft-firms-promote-AI.jpg",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 2,
+   "also_reported_by": [
+    "24NewsHD"
+   ]
+  },
+  {
+   "id": "Re80f32e0",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "West Bengal",
+   "title": "IIT Kharagpur, West Bengal Government Plan To Fund AI Startups Under Bengal Innovates",
+   "summary": "IIT Kharagpur and the West Bengal government have launched Bengal Innovates to support up to 10 ventures, with deep-tech startups eligible for seed funding of up to $100,000…",
+   "source": "CIOL",
+   "url": "https://www.ciol.com/startups/iit-kharagpur-west-bengal-bengal-innovates-ai-startups-12970178",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/ciol/media/media_files/2026/12/31/connected-innovation-ecosystem-2026-12-31-15-40-42.png",
+   "category": "funding_budget",
+   "tags": [
+    "funding_budget",
+    "partnership",
+    "strategy_policy"
+   ],
+   "sector": "Industry & startups",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "Rbe6b7f2b",
    "date": "2026-12-31",
    "date_precision": "day",
@@ -2019,6 +2268,245 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "Haryana के 34 हजार प्राथमिक शिक्षक सीखेंगे एआई का इस्तेमाल, 900 मास्टर ट्रेनर संभालेंगे प्रशिक्षण की कमान"
+  },
+  {
+   "id": "R088e164d",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Yogi cabinet approves operation of SR University in Lucknow, AI research and startups will get a boost",
+   "summary": "उत्तर प्रदेश मंत्रिपरिषद ने लखनऊ में एसआर विश्वविद्यालय के संचालन के प्रस्ताव को मंजूरी दी है। यह एसआर ग्रुप ऑफ इंस्टीट्यूशंस का पहला निजी विश्वविद्यालय होगा, जो आर्टिफिशियल इंटेलिजेंस शोध और स्टार्टअप को बढ़ावा देगा।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-yogi-cabinet-approves-sr-university-lucknow-operation-40487527.html",
+   "image": "https://www.jagranimages.com/images/2026/12/31/template/image/Untitled-Design---2026-12-31T202616.620-1798728982912_v.webp",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "योगी कैबिनेट ने लखनऊ में एसआर विश्वविद्यालय के संचालन को दी मंजूरी, AI रिसर्च और स्टार्टअप को मिलेगा बढ़ावा"
+  },
+  {
+   "id": "Rde22bffa",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "Ballia: DM gives certificates to 16 officers trained in AI, expresses hope",
+   "summary": "बलिया डीएम ज्ञानेंद्र सिंह ने एआई प्रशिक्षण प्राप्त 16 अधिकारियों को बांटे प्रमाण पत्र, प्रशासनिक कार्यों में तकनीक के उपयोग पर दिया जोर।…",
+   "source": "Newstrack",
+   "url": "https://newstrack.com/uttar-pradesh/ballia/ballia-dm-gyanendra-singh-distributes-certificates-16-officers-ai-training-659255",
+   "image": "https://static.newstrack.com/h-upload/2026/12/31/2078199-befunky-collage-2026-12-31t144323704.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "बलिया: एआई प्रशिक्षण प्राप्त 16 अधिकारियों को डीएम ने दिए प्रमाण पत्र, जताई उम्मीद | News Track in Hindi"
+  },
+  {
+   "id": "Re5ede52e",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Picture of education to change in 2027: 19 thousand teachers recruitment in MP, 230 Sandipani schools, AI labs in colleges",
+   "summary": "मध्यप्रदेश में 2027 शिक्षा के क्षेत्र में बड़े बदलावों का साल हो सकता है। सरकारी स्कूलों में 19 हजार शिक्षकों की भर्ती,…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/the-landscape-of-education-in-mp-will-be-transformed-by-2027-recruitment-of-19-000-teachers-230-sandipani-sc-2026-12-31",
+   "image": "https://staticimg.amarujala.com/assets/images/2026/12/31/bhopal_38359036159ca1803c5080a9c7361f59.jpeg?w=1200&dpr=1.0",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "skilling",
+    "strategy_policy"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "2027 में बदलेगी शिक्षा की तस्वीर: एमपी में 19 हजार शिक्षकों की भर्ती, 230 सांदीपनि स्कूल, कॉलेजों में एआई लैब"
+  },
+  {
+   "id": "R505ea728",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Hope for special package for modernizing ITIs, AI-robotics training in Jabalpur",
+   "summary": "जबलपुर और आसपास के क्षेत्रों में स्थापित औद्योगिक इकाइयों की जरूरतों के अनुरूप पाठ्यक्रम तैयार किए जाएं, ताकि प्रशिक्षण पूरा करने वाले युवाओं को रोजगार के लिए दूसरे शहरों की ओर पलायन न करना पड़े।…",
+   "source": "Nai Dunia",
+   "url": "https://www.naidunia.com/madhya-pradesh/jabalpur-jabalpur-hopes-to-modernize-iti-offer-special-package-for-ai-robotics-training-8487655",
+   "image": "https://img.naidunia.com/naidunia/ndnimg/31122026/31_12_2026-iti_in_jabalpur.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "जबलपुर में ITI को आधुनिक बनाने, एआई-रोबोटिक्स प्रशिक्षण के लिए विशेष पैकेज की आस"
+  },
+  {
+   "id": "Rbc01c58c",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Rajasthan",
+   "title": "AI labs to start in 25 government ITIs of Rajasthan, youth to get big opportunity including Kota-Baran-Jhalawar",
+   "summary": "Rajasthan government ITI : राजस्थान के युवाओं को एआई का प्रशिक्षण देने के लिए सरकार ने बड़ा प्लान तैयार किया है। इसके तहत अब राजस्थान के सरकारी आइटीआइ कॉलेजों में भी...",
+   "source": "www.jaipurtimes.org",
+   "url": "https://www.jaipurtimes.org/article/15868/ai-labs-to-be-established-in-25-rajasthan-government-itis-offering-opportunities-for-youth-in-kota-baran-and-jhalawar",
+   "image": "https://api.jaipurtimes.org/uploads/images/202612/image_1798718655702_ed4f5d4e8977-social-w1200.jpg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "राजस्थान के 25 सरकारी आईटीआई में शुरू होगी एआई लैब, कोटा-बारां-झालावाड़ समेत युवाओं को मिलेगा बड़ा मौका"
+  },
+  {
+   "id": "Red5ed179",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Teachers to attend classes during winter vacation in Haryana to learn new AI tricks",
+   "summary": "फतेहाबाद जिले के 1324 प्राथमिक शिक्षकों को शीतकालीन अवकाश में एआई, गूगल जेमिनी और साइबर सुरक्षा का प्रशिक्षण मिलेगा।\nयह दो दिवसीय शिविर निपुण हरियाणा मिशन के तहत बच्चों की सीखने की क्षमता बढ़ाने और डिजिटल साक्षरता के लिए आयोजित किया जा रहा है।…",
+   "source": "Jagran",
+   "url": "https://www.jagran.com/haryana/fatehabad-fatehabad-teachers-to-learn-ai-cybersecurity-in-winter-break-40487236.html",
+   "image": "https://www.jagranimages.com/images/2026/12/31/template/image/DIET_Matna-1798713290766_v.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हरियाणा में सर्दियों की छुट्टियों में गुरुजी की भी लगेगी क्लास, सीखेंगे AI के नए गुर"
+  },
+  {
+   "id": "R4352de33",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Hisar: Students will get training from AI to cybersecurity, MoU signed between GJUST and Hartron",
+   "summary": "Hisar: Students will get training from AI to cybersecurity, MoU signed between GJUST and Hartron",
+   "source": "Dainik Hawk",
+   "url": "https://www.dainikhawk.com/news/state-news/haryana-news/hisar-gjuvi-hartron-mou-students-ai-cybersecurity-training",
+   "image": "",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हिसार: विद्यार्थियों को मिलेगा एआई से साइबर सिक्योरिटी तक प्रशिक्षण, गुजवि व हारट्रॉन के बीच हुआ एमओयू"
+  },
+  {
+   "id": "R8c0837d1",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Cyber fraud using AI-generated fake voices and videos: STF ready to combat, S4C center built in Uttarakhand",
+   "summary": "Cyber fraud using AI-generated fake voices and videos: STF ready to combat, S4C center built in Uttarakhand",
+   "source": "Dainik Bhaskar",
+   "url": "https://www.bhaskar.com/local/uttarakhand/dehradun/news/uttarakhand-stf-s4c-center-ai-cyber-crime-prevention-dehradun-140154539.html",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एआई से फर्जी आवाज और वीडियो बनाकर होगी साइबर ठगी: मुकाबले के लिए STF तैयार, उत्तराखंड में बना S4C सेंटर, अप..."
+  },
+  {
+   "id": "Rfeff1eff",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Uttarakhand",
+   "title": "Haridwar Kumbh 2027: AI will read crowd heartbeat, control room will stay alert, bell will ring before danger",
+   "summary": "कुंभ में श्रद्धालुओं की भारी भीड़ के बीच संभावित भगदड़ या अव्यवस्था को भांपने के लिए इंटीग्रेटेड कमांड एंड कंट्रोल…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/dehradun/haridwar-kumbh-2027-ai-to-monitor-the-pulse-of-the-crowd-control-room-to-stay-on-alert-2026-12-31",
+   "image": "https://staticimg.amarujala.com/assets/images/2026/12/03/haridwar-kumbh-mela-2027_3befa1d299ea79c00c91f2180d0cdd2b.jpeg?w=1200&dpr=1.0",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "हरिद्वार कुंभ 2027: भीड़ की धड़कन पढ़ेगा एआई, अलर्ट रहेगा कंट्रोल रूम, खतरे से पहले ही बजेगी घंटी"
+  },
+  {
+   "id": "Rf6cdfe1a",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "AI literacy drive workshop on January 11 at North Maharashtra University",
+   "summary": "उत्तर महाराष्ट्र विद्यापीठात ११ जानेवारीला एआय लिटरसी ड्राइव्ह कार्यशाळा…",
+   "source": "AIMA Media",
+   "url": "https://aimamedia.org/newsdetails.aspx?nid=896128",
+   "image": "https://aimamedia.org/fotos/aimanewsphoto1/3e918324-15ef-4cbe-a5e0-957e89532fc2.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "events_outreach"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "उत्तर महाराष्ट्र विद्यापीठात ११ जानेवारीला एआय लिटरसी ड्राइव्ह कार्यशाळा"
+  },
+  {
+   "id": "R2e933a28",
+   "date": "2026-12-31",
+   "date_precision": "day",
+   "state": "Maharashtra",
+   "title": "Mumbai News: 'AI' eye on tourist spots in Mumbai, Municipal Corporation to write to Mumbai Police for pilot project",
+   "summary": "मुंबई : मुंबईतील प्रमुख पर्यटन आणि धार्मिक स्थळांवर होणाऱ्या गर्दीचे नियंत्रण करण्यासाठी कृत्रिम बुद्धिमत्तेचा (एआय) वापर करण्याचा प्रस्ताव महापालिकेकडून पुढे न…",
+   "source": "Howl.Link",
+   "url": "https://t.co/dr4Hu6aZ2T",
+   "image": "https://cf-images.assettype.com/esakal%2F2026-04-08%2Fmrmldcux%2FBMC.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "mr",
+   "title_original": "Mumbai News: मुंबईतील पर्यटनस्थळांवर ‘एआय’ची नजर, महापालिका प्रायोगिक प्रकल्पासाठी मुंबई पोलिसांना पत्र देणार"
   },
   {
    "id": "Rffc6b09c",
@@ -2134,6 +2622,27 @@ window.TRACKER_DATA = {
    ],
    "sector": "Revenue & citizen services",
    "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R70faed7b",
+   "date": "2026-12-30",
+   "date_precision": "day",
+   "state": "Gujarat",
+   "title": "Gujarat CM Leads 53 MoUs Ahead of Vibrant Gujarat Global Summit-2027: 1.25 Lakh Jobs & AI Hub",
+   "summary": "Gujarat CM Leads 53 MoUs Ahead of Vibrant Gujarat Global Summit-2027: 1.25 Lakh Jobs & AI Hub",
+   "source": "CMO Gujarat",
+   "url": "https://cmogujarat.gov.in/en/latest-news/gujarat-cm-53-mous-vibrant-gujarat-global-summit-2027-gandhinagar",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "partnership",
+    "infrastructure"
+   ],
+   "sector": "Industry & startups",
+   "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
   },
@@ -2698,7 +3207,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Cross-cutting",
    "stage": "underway",
-   "n_sources": 27,
+   "n_sources": 32,
    "also_reported_by": [
     "The Hindu",
     "NewsBytes",
@@ -2725,7 +3234,12 @@ window.TRACKER_DATA = {
     "theopenpress.in",
     "Dailyhunt",
     "prameyanews.com",
-    "Urban Acres"
+    "Urban Acres",
+    "Jagran Josh",
+    "digital terminal",
+    "varindia",
+    "DQ",
+    "Indian Startup News"
    ]
   },
   {
@@ -2765,9 +3279,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "Deccan Herald",
+    "Dailyhunt",
     "Free Press Journal",
     "Deccan Chronicle",
     "Udayavani",
@@ -2919,9 +3434,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "Social News XYZ"
+    "Social News XYZ",
+    "thehawk.in"
    ]
   },
   {
@@ -3298,9 +3814,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "decided",
-   "n_sources": 2,
+   "n_sources": 3,
    "also_reported_by": [
-    "Inshorts"
+    "Inshorts",
+    "varindia"
    ]
   },
   {
@@ -3839,27 +4356,6 @@ window.TRACKER_DATA = {
    "title_original": "UP कॉलेज में AI से रिसर्च ट्रेनिंग 150 लोग शामिल: शिक्षण और शोध में AI के सही इस्तेमाल पर जोर, अब शिक्षक बन..."
   },
   {
-   "id": "Rfe57b1b1",
-   "date": "2026-12-26",
-   "date_precision": "day",
-   "state": "Uttar Pradesh",
-   "title": "IPS Kunwar Gyananjay Singh to take command of Magh Mela 2027, know his special AI security plan",
-   "summary": "IPS Kunwar Gyananjay Singh to take command of Magh Mela 2027, know his special AI security plan",
-   "source": "NDTV India",
-   "url": "https://ndtv.in/career/magh-mela-2027-prayagraj-security-ips-kunwar-gyananjay-singh-ai-camera-12515396",
-   "image": "",
-   "category": "deployment",
-   "tags": [
-    "deployment"
-   ],
-   "sector": "Policing & safety",
-   "stage": "announced",
-   "n_sources": 1,
-   "also_reported_by": [],
-   "lang": "hi",
-   "title_original": "IPS कुंवर ज्ञानंजय सिंह संभालेंगे माघ मेला 2027 की कमान, जानें उनका खास AI सुरक्षा प्लान"
-  },
-  {
    "id": "Red2fceb0",
    "date": "2026-12-26",
    "date_precision": "day",
@@ -4284,14 +4780,16 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "announced",
-   "n_sources": 7,
+   "n_sources": 9,
    "also_reported_by": [
     "News18 Hindi",
     "Newstrack",
+    "NDTV India",
     "Hindi Khabar",
     "AajTak",
     "News Watch India",
-    "Hindustan"
+    "Hindustan",
+    "ETV Bharat"
    ],
    "lang": "hi",
    "title_original": "माघ मेला 2027 : मिनी कुंभ की तर्ज पर होगा आयोजन, 450 एआई कैमरों से होगी निगरानी; 10 जनवरी तक पूरी होंगी तैयारियां"
@@ -5439,7 +5937,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 14,
+   "n_sources": 15,
    "also_reported_by": [
     "संजीवनी समाचार संजीवनी समाचार",
     "Prabhat Khabar",
@@ -5453,7 +5951,8 @@ window.TRACKER_DATA = {
     "News18 Hindi",
     "Lokmat News Hindi",
     "JK 24x7 | News",
-    "Elets Technomedia"
+    "Elets Technomedia",
+    "News4Nation"
    ]
   },
   {
@@ -12446,6 +12945,25 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R4d851972",
+   "date": "2026-12-06",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Punjab to Mark 11M Exam Papers With AI Starting 2027",
+   "summary": "Punjab to Mark 11M Exam Papers With AI Starting 2027",
+   "source": "Emergent",
+   "url": "https://emergent.sh/news/punjab-mark-11m-exam-papers-ai-starting-2027",
+   "image": "https://static.emergent.sh/news/articles/punjab-mark-11m-exam-papers-ai-starting-2027-336c9727a2.webp",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R276642d9",
    "date": "2026-12-06",
    "date_precision": "day",
@@ -12914,6 +13432,25 @@ window.TRACKER_DATA = {
     "ABP News",
     "India Today"
    ]
+  },
+  {
+   "id": "Rd9964bf6",
+   "date": "2026-12-04",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "After Rs 100-crore Panchayats dept fraud, Haryana issues advisory on AI-driven cyberattacks",
+   "summary": "After a Rs 100-crore cyber fraud in Panchayats Department, Haryana’s Citizen Resources Information Department (CRID) has issued an advisory to all departments on the use of AI-Driven Agentic Offensive Frameworks (AOFs) to conduct sophisticated cyberattacks.",
+   "source": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/haryana/after-rs-100-crore-panchayats-dept-fraud-haryana-issues-advisory-on-ai-driven-cyberattacks/amp/?utm=relatedarticles",
+   "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWNkZjkxOTQwLWVmZmItMTFmMS1iZjQ2LThmMTIyOWM0OWE3YS5qcGc=",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Policing & safety",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "R58c9076a",
@@ -15466,10 +16003,8 @@ window.TRACKER_DATA = {
    ],
    "sector": "Policing & safety",
    "stage": "underway",
-   "n_sources": 2,
-   "also_reported_by": [
-    "The Tribune"
-   ]
+   "n_sources": 1,
+   "also_reported_by": []
   },
   {
    "id": "Rb845bcbf",
@@ -32573,10 +33108,11 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "decided",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "TheWire.in",
     "Press Trust of India",
+    "The Tribune",
     "The CSR Universe",
     "EdexLive",
     "Elets Technomedia",
@@ -49915,9 +50451,9 @@ window.TRACKER_DATA = {
     "Careers360",
     "NDTV",
     "The Times of India",
+    "ET Education",
     "The Indian Express",
-    "Khalsa Vox",
-    "ET Education"
+    "Khalsa Vox"
    ]
   },
   {
@@ -82181,8 +82717,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Health",
    "stage": "underway",
-   "n_sources": 1,
-   "also_reported_by": []
+   "n_sources": 2,
+   "also_reported_by": [
+    "ET HealthWorld"
+   ]
   },
   {
    "id": "R157ac3fe",
