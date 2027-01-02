@@ -2,9 +2,9 @@
 window.TRACKER_DATA = {
  "meta": {
   "is_mock": false,
-  "generated_at": "2027-01-01T07:09:38+00:00",
+  "generated_at": "2027-01-02T06:57:48+00:00",
   "period_start": "2022-12-01",
-  "period_end": "2027-01-01",
+  "period_end": "2027-01-02",
   "states": [
    {
     "name": "Andhra Pradesh",
@@ -1116,8 +1116,7 @@ window.TRACKER_DATA = {
      "status": "done",
      "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
      "cites": [
-      "R4b4deba7",
-      "Re22154b4"
+      "R4b4deba7"
      ]
     }
    },
@@ -1185,24 +1184,27 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "announced",
-     "text": "District-level special AI cells planned for land-revenue monitoring (2026)",
+     "text": "Special AI cell planned in every district for land-revenue work",
      "cites": [
       "Ra3ee576b"
      ]
     },
     "funding": {
      "status": "done",
-     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission (2026)",
+     "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
      "cites": [
       "R6fdc0aaa",
-      "R68b64920"
+      "R68b64920",
+      "Rc9ad64e3"
      ]
     },
     "infrastructure": {
-     "status": "done",
-     "text": "AI and engineering colleges in Muzaffarpur and Bhagalpur approved by cabinet (2026)",
+     "status": "announced",
+     "text": "Shyama Prasad Mukherjee AI and Computer Science University planned in Bhagalpur",
      "cites": [
-      "Red2e6c19"
+      "R99893b5a",
+      "R9ee25d47",
+      "R1af052d3"
      ]
     }
    },
@@ -1223,19 +1225,18 @@ window.TRACKER_DATA = {
     },
     "funding": {
      "status": "done",
-     "text": "Rs 500 crore approved over five years for Chhattisgarh AI Mission",
+     "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years",
      "cites": [
       "R7cc53f61",
-      "R6a784ca4",
-      "R7c68173d"
+      "Rb555230d"
      ]
     },
     "infrastructure": {
      "status": "done",
-     "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled",
+     "text": "MeitY-IndiaAI Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur",
      "cites": [
-      "Rcc6c8e84",
-      "Recb4eed4"
+      "Rcf15d28b",
+      "Rbc24715a"
      ]
     }
    },
@@ -1374,7 +1375,7 @@ window.TRACKER_DATA = {
     },
     "ai_body": {
      "status": "announced",
-     "text": "Jharkhand Police to form dedicated AI Task Force",
+     "text": "Jharkhand Police to form an AI Task Force",
      "cites": [
       "R25c27df1"
      ]
@@ -1464,7 +1465,7 @@ window.TRACKER_DATA = {
    "Madhya Pradesh": {
     "ai_policy": {
      "status": "done",
-     "text": "State AI Mission launched in 2026",
+     "text": "State AI Mission launched in 2026 for predictive governance",
      "cites": [
       "R1f2ae7f3",
       "Rd4a8d7a0"
@@ -1482,11 +1483,9 @@ window.TRACKER_DATA = {
     },
     "infrastructure": {
      "status": "done",
-     "text": "AI labs set up in Khandwa school and approved for 14 districts",
+     "text": "AI labs approved for 14 districts in 2026",
      "cites": [
-      "R6748f1e9",
-      "R38e59b75",
-      "R09931c73"
+      "R6748f1e9"
      ]
     }
    },
@@ -1923,6 +1922,90 @@ window.TRACKER_DATA = {
  },
  "items": [
   {
+   "id": "Rcf9f3e16",
+   "date": "2027-01-02",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Madhya Pradesh Targets 1 Crore AI Trainees, Records Zero Beneficiaries Under PMKVY Despite ₹16 Lakh",
+   "summary": "Despite Madhya Pradesh’s ambitious target of training one crore youths in artificial intelligence, no candidate has received AI training or certification under PMKVY 4.0 in 2026-27 so far, despite ₹16 lakh being disbursed.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/bhopal/madhya-pradesh-targets-1-crore-ai-trainees-records-zero-beneficiaries-under-pmkvy-despite-16-lakh-disbursement",
+   "image": "https://media.assettype.com/freepressjournal/2027-01-01/8nn1r3xk/iiii.jpg",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "NYOOOZ"
+   ]
+  },
+  {
+   "id": "R8adafd9a",
+   "date": "2027-01-02",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "AI can assist, not replace human mind, rules Telangana HC",
+   "summary": "Ruling that Artificial Intelligence can only assist decision-making and cannot replace the independent application of mind by competent authorities,…",
+   "source": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/states/telangana/2027/Jan/02/ai-can-assist-not-replace-human-mind-rules-telangana-hc",
+   "image": "https://cf-images.assettype.com/newindianexpress%2F2027-01-02%2F19a2kfv5%2FC_32_1_CH1108_78112448.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R5cd89536",
+   "date": "2027-01-02",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "Numaish opens in Hyderabad with 120 AI-enabled surveillance cameras",
+   "summary": "The 86th Numaish opened at Hyderabad’s Nampally Exhibition Grounds with 120 AI-enabled surveillance cameras, firefighting systems and volunteers for visitor safety during the 45-day exhibition featuring more than 1,500 stalls.",
+   "source": "Telangana Today",
+   "url": "https://telanganatoday.com/numaish-opens-in-hyderabad-with-120-ai-enabled-surveillance-cameras",
+   "image": "https://media.telanganatoday.com/wp-content/uploads/2027/01/numaish-opens-in-hyderabad-with-120-ai-enabled-surveillance-cameras-c9b22e42-efda8fbf.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rc32e2278",
+   "date": "2027-01-02",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Bihar students to learn AI basics, closed ICT labs to reopen; education department plan.",
+   "summary": "आठवीं से 12वीं के विद्यार्थियों को चरणबद्ध तरीके से एआई की पढ़ाई कराई जाएगी और पाठ्यक्रम समझने में इसके इस्तेमाल की बारीकियां सिखाई जाएंगी। पहले चरण में विद्यार्थियों में एआई की बुनियादी समझ विकसित करने के लिए कंप्यूटर लैब को विकसित किया जाएगा।, Bihar Hindi News - हिन्दुस्तान…",
+   "source": "Hindustan",
+   "url": "https://www.livehindustan.com/bihar/bihar-students-will-learn-intricacies-of-ai-ict-labs-will-reopen-know-education-department-plan-201798853968821.html",
+   "image": "https://www.livehindustan.com/lh-img/smart/img/2027/01/02/1600x900/logo/Gemini_Generated_Image_c66d44450b578caf_1798854273_1798854288810_Qw6i_1798854288957_Me1z_88159fee-f710-4002-b1b7-90ad55e2a365_Ngml.png",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "infrastructure"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Inshorts"
+   ],
+   "lang": "hi",
+   "title_original": "बिहार के छात्र सीखेंगे एआई की बारीकियां, बंद ICT लैब फिर खुलेंगी; शिक्षा विभाग का प्लान समझिए"
+  },
+  {
    "id": "R5eb7f28b",
    "date": "2027-01-01",
    "date_precision": "day",
@@ -1960,6 +2043,134 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "R4c6e0bdf",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Tripura",
+   "title": "Technology, AI and Capacity Building to Be Key Focus Areas: New Tripura DGP Puneet Rastogi",
+   "summary": "Technology, AI and Capacity Building to Be Key Focus Areas: New Tripura DGP Puneet Rastogi",
+   "source": "Northeast Today",
+   "url": "https://northeasttoday.in/northeast/technology-ai-and-capacity-building-to-be-key-focus-areas-new-tripura-dgp-puneet-rastogi/",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 7,
+   "also_reported_by": [
+    "First Despatch",
+    "The Sentinel - of this Land, for its People",
+    "Hub News",
+    "India Today NE",
+    "Indian Masterminds",
+    "The Assam Tribune"
+   ]
+  },
+  {
+   "id": "Refd33b49",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Chhattisgarh Takes Smart Classrooms to 5,857 Schools, Adds AI Tools",
+   "summary": "Chhattisgarh has smart classrooms in 5,857 schools and uses an AI-based Vidya Samiksha Kendra built with IIT Bhilai to track learning and attendance.",
+   "source": "Elets Technomedia",
+   "url": "https://digitallearning.eletsonline.com/2027/01/chhattisgarh-smart-classrooms-schools/",
+   "image": "https://digitallearning.eletsonline.com/wp-content/uploads/2027/01/chhattisgarh-smart-classrooms.jpg",
+   "category": "deployment",
+   "tags": [
+    "deployment"
+   ],
+   "sector": "Education",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Ra69ecf74",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana to train government officers in cybersecurity, AI threats and digital fraud prevention",
+   "summary": "Stay updated with ThePrint: Preferred Source Google Discover Chandigarh, Jan 1 (PTI) In an initiative to strengthen the security of government digital systems and protect citizens’ personal data, the Haryana government has initiated a statewide cybersecurity and digital safety…",
+   "source": "ThePrint",
+   "url": "https://theprint.in/india/haryana-to-train-government-officers-in-cybersecurity-ai-threats-and-digital-fraud-prevention/3142078/",
+   "image": "",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 2,
+   "also_reported_by": [
+    "GARIMA TIMES"
+   ]
+  },
+  {
+   "id": "R04539e5f",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Karnataka",
+   "title": "Karnataka accounts for nearly 40% of government-certified AI trainees",
+   "summary": "Karnataka accounts for almost two in every five candidates certified in artificial intelligence-related job roles under the Centre's flagship skilling programme…",
+   "source": "EdexLive",
+   "url": "https://www.edexlive.com/news/karnataka-accounts-for-nearly-40-of-government-certified-ai-trainees",
+   "image": "https://cf-images.assettype.com/edexlive%2F2026-12-30%2Fkd7vnkm5%2FANI_20261230111153.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "category": "skilling",
+   "tags": [
+    "skilling"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "R17975742",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Punjab",
+   "title": "Punjab to observe 2027 as the ‘Year of Artificial Intelligence’",
+   "summary": "Punjab to observe 2027 as the ‘Year of Artificial Intelligence’",
+   "source": "Daily Ausaf",
+   "url": "https://dailyausaf.com/en/pakistan/punjab-to-observe-2027-as-the-year-of-artificial-intelligence/",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Cross-cutting",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rb5fa4afc",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Telangana",
+   "title": "Telangana HC Bars Officials from Using AI to Decide Property, Legal Rights",
+   "summary": "The court said AI could be utilised only for improving language, correcting grammatical errors, summarising records and undertaking preliminary research.",
+   "source": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-bars-officials-from-using-ai-to-decide-property-legal-rights-2019256",
+   "image": "https://www.deccanchronicle.com/h-upload/2026/04/02/2118515-telangana-high-court-.jpg",
+   "category": "regulation_ethics",
+   "tags": [
+    "regulation_ethics"
+   ],
+   "sector": "Revenue & citizen services",
+   "stage": "announced",
+   "n_sources": 5,
+   "also_reported_by": [
+    "Urban Acres",
+    "Hyderabad Mail",
+    "The Federal",
+    "The Siasat Daily"
+   ]
   },
   {
    "id": "R6d3769eb",
@@ -2049,19 +2260,18 @@ window.TRACKER_DATA = {
    "title_original": "MP Investment News: AI-डेटा सेंटर और GCC पर फोकस, टेक्नोलॉजी हब बनने की राह पर मध्यप्रदेश"
   },
   {
-   "id": "Ra3288949",
+   "id": "R13c057ed",
    "date": "2027-01-01",
    "date_precision": "day",
    "state": "Haryana",
-   "title": "Haryana's warehouses will be high-tech, preparation to monitor grain using AI cameras",
-   "summary": "Haryana's warehouses will be high-tech, preparation to monitor grain using AI cameras",
+   "title": "Haryana warehouses to be high-tech, preparation to monitor grain using AI cameras",
+   "summary": "Haryana warehouses to be high-tech, preparation to monitor grain using AI cameras",
    "source": "Dainik Bhaskar",
    "url": "https://www.bhaskar.com/local/chandigarh/news/haryana39s-warehouses-will-be-hi-tech-preparations-to-monitor-grains-with-ai-cameras-dbp-140161365.html",
    "image": "",
    "category": "deployment",
    "tags": [
-    "deployment",
-    "infrastructure"
+    "deployment"
    ],
    "sector": "Agriculture",
    "stage": "announced",
@@ -2069,6 +2279,137 @@ window.TRACKER_DATA = {
    "also_reported_by": [],
    "lang": "hi",
    "title_original": "हरियाणा के गोदाम होंगे हाईटेक, एआई कैमरों से अनाज की निगरानी की तैयारी"
+  },
+  {
+   "id": "R21b3e589",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Uttar Pradesh",
+   "title": "New twist in TGT-PGT controversy! Did AI make the paper or not? Aspirants divided.",
+   "summary": "UP TGT-PGT परीक्षा पर विवाद बढ़ गया है। कुछ अभ्यर्थी परीक्षा रद्द करने की मांग कर रहे हैं, तो कुछ इसके विरोध में हैं। प्रशासन ने 13 सूत्रीय मांगों पर 7 दिनों में कार्रवाई का आश्वासन दिया है।…",
+   "source": "Asianet News Hindi",
+   "url": "https://hindi.asianetnews.com/news/up-tgt-pgt-exam-protest-ai-paper-reexam-controversy-prayagraj-aspirants-articleshow-y82tcyg",
+   "image": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mb8ayd22rv5yg6w71cj24vc6,imgname-up-tgt-pgt-exam-controversy-1798797472834.jpg",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy"
+   ],
+   "sector": "Education",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "TGT-PGT विवाद में नया मोड़! AI से पेपर बना या नहीं? अभ्यर्थियों में छिड़ी बड़ी जंग, आमने-सामने दो गुट"
+  },
+  {
+   "id": "R7a667636",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "Accurate detection of intestinal inflammation via AI, research at AIIMS Patna.",
+   "summary": "एम्स पटना में AI तकनीक से आंतों की सूजन (IBD) का होगा सटीक निदान.",
+   "source": "Prabhat Khabar",
+   "url": "https://www.prabhatkhabar.com/state/bihar/patna/patna-aiims-uses-ai-detect-bowel-inflammation",
+   "image": "https://wpmedia.prabhatkhabar.com/uploads/2026/07/18/1784362127118/sizes/patna-aiims-admission-94398d-hero.webp",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "deployment"
+   ],
+   "sector": "Health",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "AI से आंतों की सूजन का होगा सटीक पता, एम्स पटना में शोध"
+  },
+  {
+   "id": "R753aa9ec",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Bihar",
+   "title": "AI cameras to be installed on Nepal-India border, record of every traveler's identity to be kept.",
+   "summary": "AI cameras to be installed on Nepal-India border, record of every traveler's identity to be kept.",
+   "source": "Deshaj Times",
+   "url": "https://deshajtimes.com/news/world/nepal-india-border-security-ai-surveillance-proposal-digital-record/376826/",
+   "image": "",
+   "category": "deployment",
+   "tags": [
+    "deployment",
+    "infrastructure"
+   ],
+   "sector": "Policing & safety",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "नेपाल-भारत सीमा पर लगेंगे AI कैमरे, आने-जाने वाले हर शख्स की पहचान का रखा जाएगा रिकॉर्ड"
+  },
+  {
+   "id": "Rc522ddb1",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Madhya Pradesh",
+   "title": "Bhopal development to speed up: Central Vista, convention center, AI City and Master Plan 2047.",
+   "summary": "भविष्य के भोपाल की नई इबारत लिखने वाली चार बड़ी परियोजनाओं पर काम आगे बढ़ेगा। इनमें सेंट्रल विस्टा, सतगढ़ी कन्वेंशन सेंटर, एआइ सिटी और मास्टर प्लान-2047 का ड्राफ्ट प्रमुख हैं।…",
+   "source": "Nai Dunia",
+   "url": "https://www.naidunia.com/madhya-pradesh/bhopal-bhopals-development-is-set-to-gain-momentum-the-central-vista-a-convention-center-an-ai-city-8487922",
+   "image": "https://img.naidunia.com/naidunia/ndnimg/01012027/01_01_2027-bhopal_development_2027_1jan.jpg",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "strategy_policy"
+   ],
+   "sector": "Urban & transport",
+   "stage": "announced",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "भोपाल के विकास को मिलेगी रफ्तार, सेंट्रल विस्टा, कन्वेंशन सेंटर; AI सिटी और मास्टर प्लान-2047 से बदलेगी तस्वीर"
+  },
+  {
+   "id": "R0ac0a769",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Haryana",
+   "title": "Haryana policing to be high-tech with AI, conference on artificial intelligence and policing at PTC Sunaria",
+   "summary": "साइबर अपराध और डिजिटल फॉरेंसिक पर विशेषज्ञों ने किया मंथन, करीब 1500 पुलिसकर्मियों ने सीखे तकनीक के गुर…",
+   "source": "Cityairnews",
+   "url": "https://www.cityairnews.com/content/haryana-policing-to-become-high-tech-with-ai-conference-on-artificial-intelligence-and-policing-held-at-ptc-sunaria",
+   "image": "https://www.cityairnews.com/uploads/images/image-750x-2027-01-01-02:34:16pm-6b376c10daa46.jpg",
+   "category": "events_outreach",
+   "tags": [
+    "events_outreach",
+    "deployment"
+   ],
+   "sector": "Policing & safety",
+   "stage": "underway",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "एआई से हाईटेक होगी हरियाणा पुलिसिंग, पीटीसी सुनारिया में कृत्रिम बुद्धिमत्ता एवं पुलिसिंग पर सम्मेलन"
+  },
+  {
+   "id": "R698333e3",
+   "date": "2027-01-01",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "Jharkhand News: MoU between JUT and IIT Kharagpur, students will get minor degree in AI",
+   "summary": "झारखंड यूनिवर्सिटी ऑफ टेक्नोलॉजी और आइआइटी खड़गपुर के बीच 5 जनवरी को एमओयू होगा। इसके तहत इंजीनियरिंग विद्यार्थी…",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/jharkhand/jut-iit-kharagpur-mou-january-5-ai-machine-learning-minor-degree-engineering-students-jharkhand-2027-01-01",
+   "image": "https://staticimg.amarujala.com/assets/images/2024/12/06/iit-kharagpur_64e2ac0930e8aa4714f2c8b5085257c6.jpeg?w=1200&dpr=1.0",
+   "category": "partnership",
+   "tags": [
+    "partnership",
+    "skilling"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": [],
+   "lang": "hi",
+   "title_original": "झारखंड न्यूज: जेयूटी और आइआइटी खड़गपुर में समझौता, छात्रों को मिलेगी एआई में माइनर डिग्री"
   },
   {
    "id": "Rc003d23c",
@@ -6828,7 +7169,7 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 8,
+   "n_sources": 21,
    "also_reported_by": [
     "Dainik Bhaskar",
     "Navbharat Live",
@@ -6836,7 +7177,20 @@ window.TRACKER_DATA = {
     "ABP News",
     "Hindustan",
     "Jagran",
-    "The Lallantop"
+    "The Lallantop",
+    "Bharat Samachar",
+    "Khabar Digital",
+    "Lalluram",
+    "Youth India Newspaper",
+    "The Hindu",
+    "The Asian Age",
+    "Free Press Journal",
+    "SMTV India",
+    "Raj Express",
+    "The Indian Express",
+    "India TV News",
+    "Head Topics",
+    "UP Tak"
    ]
   },
   {
@@ -18129,6 +18483,26 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
+   "id": "R91a19742",
+   "date": "2026-11-24",
+   "date_precision": "day",
+   "state": "Andhra Pradesh",
+   "title": "Andhra Pradesh govt. allocates 480 acres for one GW AI data centre by Adani Infra, Google",
+   "summary": "Andhra Pradesh govt.",
+   "source": "Projects Today",
+   "url": "https://www.projectstoday.ai/our-news/andhra-pradesh-govt-allocates-480-acres-for-one-gw-ai-data-centre-by-adani-infra-google",
+   "image": "",
+   "category": "infrastructure",
+   "tags": [
+    "infrastructure",
+    "funding_budget"
+   ],
+   "sector": "Industry & startups",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
    "id": "R3aeda111",
    "date": "2026-11-24",
    "date_precision": "day",
@@ -19468,24 +19842,25 @@ window.TRACKER_DATA = {
    "title_original": "डीएनएलयू जबलपुर में प्रथम 'जस्टेक' राष्ट्रीय सम्मेलन आयोजित: न्यायपालिका में एआई के उपयोग, सीमाओं और न्याय तक पहुँच पर गहन मंथन"
   },
   {
-   "id": "R633dacb5",
+   "id": "Ra1543586",
    "date": "2026-11-20",
    "date_precision": "day",
    "state": "Bihar",
-   "title": "CtrlS Signs MoU with Bihar Government for 150-MW AI-Ready Data Centre",
-   "summary": "Following the Letter of Intent signed with the Government of Bihar last month, CtrlS Datacenters Ltd, Asia’s largest Rated-4 data centre operator, has signed a Memorandum of Understanding (MoU) with the State Government today to invest Rs 10,000 crore to set up a 150 MW…",
-   "source": "CXOToday.com",
-   "url": "https://cxotoday.com/media-coverage/ctrls-signs-mou-with-bihar-government-for-150-mw-ai-ready-data-centre/",
-   "image": "https://cxotoday.com/wp-content/uploads/2026/11/CtrlS-COO-Sudarshan-Malpani-with-Mukul-Kumar-Gupta-Director-of-Industries-Govt-of-Bihar-at-the-MoU-signing-ceremony.jpg",
+   "title": "CtrlS Datacenters signs MoU for 150 MW hyperscale AI data centre in Bihar",
+   "summary": "CtrlS Datacenters signs MoU for 150 MW hyperscale AI data centre in Bihar.",
+   "source": "Projects Today",
+   "url": "https://www.projectstoday.ai/press-release/ctrls-datacenters-signs-mou-for-150-mw-hyperscale-ai-data-centre-in-bihar",
+   "image": "",
    "category": "partnership",
    "tags": [
     "partnership",
     "infrastructure"
    ],
-   "sector": "Cross-cutting",
+   "sector": "Industry & startups",
    "stage": "decided",
-   "n_sources": 17,
+   "n_sources": 18,
    "also_reported_by": [
+    "CXOToday.com",
     "TimesTech",
     "ET Datacenters",
     "W.Media",
@@ -19757,6 +20132,26 @@ window.TRACKER_DATA = {
     "infrastructure"
    ],
    "sector": "Education",
+   "stage": "decided",
+   "n_sources": 1,
+   "also_reported_by": []
+  },
+  {
+   "id": "Rb555230d",
+   "date": "2026-11-20",
+   "date_precision": "day",
+   "state": "Chhattisgarh",
+   "title": "Chhattisgarh govt. approves Rs 500-cr AI Mission, BEML plant",
+   "summary": "Chhattisgarh govt.",
+   "source": "Projects Today",
+   "url": "https://www.projectstoday.ai/our-news/chhattisgarh-govt-approves-rs-500-cr-ai-mission-beml-plant",
+   "image": "",
+   "category": "strategy_policy",
+   "tags": [
+    "strategy_policy",
+    "funding_budget"
+   ],
+   "sector": "Cross-cutting",
    "stage": "decided",
    "n_sources": 1,
    "also_reported_by": []
@@ -47247,26 +47642,6 @@ window.TRACKER_DATA = {
    "also_reported_by": []
   },
   {
-   "id": "R3981d1c3",
-   "date": "2026-07-22",
-   "date_precision": "day",
-   "state": "Jharkhand",
-   "title": "Jharkhand Cabinet Approves 49 Proposals; AI Classrooms, New Zoos & Monsoon Session from August 6",
-   "summary": "Jharkhand Cabinet approves 49 proposals, including AI classrooms, new zoos, degree colleges, helicopter ambulance and Monsoon Session.",
-   "source": "Indian Masterminds",
-   "url": "https://indianmasterminds.com/news/jharkhand-cabinet-approves-49-proposals-ai-classrooms-new-zoos-218554/",
-   "image": "https://indianmasterminds.com/wp-content/uploads/2026/04/cm-hemant-3.jpg",
-   "category": "deployment",
-   "tags": [
-    "deployment",
-    "strategy_policy"
-   ],
-   "sector": "Education",
-   "stage": "decided",
-   "n_sources": 1,
-   "also_reported_by": []
-  },
-  {
    "id": "R2acb7d3c",
    "date": "2026-07-22",
    "date_precision": "day",
@@ -47474,6 +47849,28 @@ window.TRACKER_DATA = {
    "stage": "underway",
    "n_sources": 1,
    "also_reported_by": []
+  },
+  {
+   "id": "Rb7f474a0",
+   "date": "2026-07-21",
+   "date_precision": "day",
+   "state": "Jharkhand",
+   "title": "Jharkhand Cabinet Approves 49 Major Decisions; Air Ambulance AI Classes In 1000 Schools Among Key Announcements",
+   "summary": "The Jharkhand Cabinet led by CM Hemant Soren approved 49 proposals including the restoration of a helicopter ambulance service and the launch of AI-based teleclasses in 1000 schools.Key decisions also covered 7th Pay Commission benefits for university staff relaxed attendance…",
+   "source": "The Daily Jagran",
+   "url": "https://www.thedailyjagran.com/india/jharkhand-cabinet-approves-49-major-decisions-air-ambulance-ai-classes-in-1000-schools-among-key-announcements-10321668",
+   "image": "https://images.thedailyjagran.com/images/2026/07/21/article/image/hemant-pti-1784654488954.webp",
+   "category": "skilling",
+   "tags": [
+    "skilling",
+    "strategy_policy"
+   ],
+   "sector": "Education",
+   "stage": "decided",
+   "n_sources": 2,
+   "also_reported_by": [
+    "Indian Masterminds"
+   ]
   },
   {
    "id": "R68531f5f",
@@ -50446,9 +50843,10 @@ window.TRACKER_DATA = {
    ],
    "sector": "Education",
    "stage": "announced",
-   "n_sources": 7,
+   "n_sources": 8,
    "also_reported_by": [
     "Careers360",
+    "CNBC TV18",
     "NDTV",
     "The Times of India",
     "ET Education",

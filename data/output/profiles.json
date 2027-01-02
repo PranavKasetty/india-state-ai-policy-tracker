@@ -2,9 +2,11 @@
  "Andhra Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "State AI Policy approved by AP Cabinet in December 2026",
+   "text": "AI Policy and Robotics and Physical AI Policy 2026-36 approved by cabinet",
    "cites": [
-    "R20415675"
+    "R20415675",
+    "Rf466bb64",
+    "Re88f3385"
    ]
   },
   "ai_body": {
@@ -21,13 +23,12 @@
    "status": "done",
    "text": "Amaravati Quantum and AI Innovation Centre launched with IBM in 2026",
    "cites": [
-    "R4b4deba7",
-    "Re22154b4"
+    "R4b4deba7"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "52f5dab6705b",
-  "generated_at": "2026-12-31T06:29+00:00"
+  "input_hash": "4fa2cc5075fd",
+  "generated_at": "2027-01-02T06:13+00:00"
  },
  "Arunachal Pradesh": {
   "ai_policy": {
@@ -88,45 +89,50 @@
  "Bihar": {
   "ai_policy": {
    "status": "done",
-   "text": "Bihar AI Policy 2026 approved by state government",
+   "text": "Bihar AI Policy 2026 approved; Bihar AI Mission launched in 2026",
    "cites": [
-    "R493cca37"
+    "R493cca37",
+    "R6fdc0aaa",
+    "Rb70e845b"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "District-level special AI cells planned for land-revenue monitoring (2026)",
+   "text": "Special AI cell planned in every district for land-revenue work",
    "cites": [
     "Ra3ee576b"
    ]
   },
   "funding": {
    "status": "done",
-   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission (2026)",
+   "text": "Rs 190.32 crore approved by cabinet for Bihar AI Mission in 2026",
    "cites": [
     "R6fdc0aaa",
-    "R68b64920"
+    "R68b64920",
+    "Rc9ad64e3"
    ]
   },
   "infrastructure": {
-   "status": "done",
-   "text": "AI and engineering colleges in Muzaffarpur and Bhagalpur approved by cabinet (2026)",
+   "status": "announced",
+   "text": "Shyama Prasad Mukherjee AI and Computer Science University planned in Bhagalpur",
    "cites": [
-    "Red2e6c19"
+    "R99893b5a",
+    "R9ee25d47",
+    "R1af052d3"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "d42ebaf1f461",
-  "generated_at": "2026-12-30T06:27+00:00"
+  "input_hash": "ca1c6891bc9f",
+  "generated_at": "2027-01-02T06:15+00:00"
  },
  "Chhattisgarh": {
   "ai_policy": {
    "status": "done",
-   "text": "Chhattisgarh AI Mission approved and launched with Rs 500 crore over five years",
+   "text": "Chhattisgarh AI Mission approved and launched in 2026",
    "cites": [
     "R7cc53f61",
-    "R35468c34",
-    "Radb54a94"
+    "Rb555230d",
+    "R35468c34"
    ]
   },
   "ai_body": {
@@ -136,24 +142,23 @@
   },
   "funding": {
    "status": "done",
-   "text": "Rs 500 crore approved over five years for Chhattisgarh AI Mission",
+   "text": "Rs 500 crore approved for Chhattisgarh AI Mission over five years",
    "cites": [
     "R7cc53f61",
-    "R6a784ca4",
-    "R7c68173d"
+    "Rb555230d"
    ]
   },
   "infrastructure": {
    "status": "done",
-   "text": "Rs 1,000 crore AI Data Center Park in Nava Raipur unveiled",
+   "text": "MeitY-IndiaAI Chhattisgarh AI Centre of Excellence inaugurated at NIT Raipur",
    "cites": [
-    "Rcc6c8e84",
-    "Recb4eed4"
+    "Rcf15d28b",
+    "Rbc24715a"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "886912b82cde",
-  "generated_at": "2026-12-31T06:32+00:00"
+  "input_hash": "83f9dc4eb732",
+  "generated_at": "2027-01-02T06:16+00:00"
  },
  "Goa": {
   "ai_policy": {
@@ -286,16 +291,15 @@
  "Jharkhand": {
   "ai_policy": {
    "status": "announced",
-   "text": "Draft Jharkhand AI Policy 2026 and AI Vision-2050 roadmap unveiled",
+   "text": "Draft Jharkhand AI Policy 2026 unveiled with five-year incentive framework",
    "cites": [
     "R93418e63",
-    "R927ec078",
     "R7694c76a"
    ]
   },
   "ai_body": {
    "status": "announced",
-   "text": "Jharkhand Police to form dedicated AI Task Force",
+   "text": "Jharkhand Police to form an AI Task Force",
    "cites": [
     "R25c27df1"
    ]
@@ -315,8 +319,8 @@
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "96d514233e32",
-  "generated_at": "2026-12-30T06:33+00:00"
+  "input_hash": "d9a5d16d1765",
+  "generated_at": "2027-01-02T06:43+00:00"
  },
  "Karnataka": {
   "ai_policy": {
@@ -392,7 +396,7 @@
  "Madhya Pradesh": {
   "ai_policy": {
    "status": "done",
-   "text": "State AI Mission launched in 2026",
+   "text": "State AI Mission launched in 2026 for predictive governance",
    "cites": [
     "R1f2ae7f3",
     "Rd4a8d7a0"
@@ -410,16 +414,14 @@
   },
   "infrastructure": {
    "status": "done",
-   "text": "AI labs set up in Khandwa school and approved for 14 districts",
+   "text": "AI labs approved for 14 districts in 2026",
    "cites": [
-    "R6748f1e9",
-    "R38e59b75",
-    "R09931c73"
+    "R6748f1e9"
    ]
   },
   "model": "gemini-4-hydrogen",
-  "input_hash": "9ce39cab9380",
-  "generated_at": "2026-12-30T06:39+00:00"
+  "input_hash": "2cf3184e8757",
+  "generated_at": "2027-01-02T06:45+00:00"
  },
  "Maharashtra": {
   "ai_policy": {
